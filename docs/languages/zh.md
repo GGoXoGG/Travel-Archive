@@ -1,9 +1,7 @@
 <p align="center">
-  <a href="../../README.md" lang="en"><img src="../../assets/travel_book/flags/gb.png" width="18" align="absmiddle" alt="">&nbsp;English</a> &nbsp; <a href="tr.md" lang="tr"><img src="../../assets/travel_book/flags/tr.png" width="18" align="absmiddle" alt="">&nbsp;Türkçe</a> &nbsp; <a href="de.md" lang="de"><img src="../../assets/travel_book/flags/de.png" width="18" align="absmiddle" alt="">&nbsp;Deutsch</a> &nbsp; <a href="es.md" lang="es"><img src="../../assets/travel_book/flags/es.png" width="18" align="absmiddle" alt="">&nbsp;Español</a> &nbsp; <a href="fr.md" lang="fr"><img src="../../assets/travel_book/flags/fr.png" width="18" align="absmiddle" alt="">&nbsp;Français</a> &nbsp; <a href="it.md" lang="it"><img src="../../assets/travel_book/flags/it.png" width="18" align="absmiddle" alt="">&nbsp;Italiano</a><br>
-  <a href="pt.md" lang="pt-BR"><img src="../../assets/travel_book/flags/br.png" width="18" align="absmiddle" alt="">&nbsp;Português</a> &nbsp; <a href="ru.md" lang="ru"><img src="../../assets/travel_book/flags/ru.png" width="18" align="absmiddle" alt="">&nbsp;Русский</a> &nbsp; <a href="ja.md" lang="ja"><img src="../../assets/travel_book/flags/jp.png" width="18" align="absmiddle" alt="">&nbsp;日本語</a> &nbsp; <a href="ko.md" lang="ko"><img src="../../assets/travel_book/flags/kr.png" width="18" align="absmiddle" alt="">&nbsp;한국어</a> &nbsp; <strong lang="zh-CN"><img src="../../assets/travel_book/flags/cn.png" width="18" align="absmiddle" alt="">&nbsp;中文</strong>
+  <a href="../../README.md" lang="en"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/en-dark-link.png"><img src="../showcase/media/shared/languages/en-light-link.png" height="20" align="absmiddle" alt="English"></picture></a> &nbsp; <a href="tr.md" lang="tr"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/tr-dark-link.png"><img src="../showcase/media/shared/languages/tr-light-link.png" height="20" align="absmiddle" alt="Türkçe"></picture></a> &nbsp; <a href="de.md" lang="de"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/de-dark-link.png"><img src="../showcase/media/shared/languages/de-light-link.png" height="20" align="absmiddle" alt="Deutsch"></picture></a> &nbsp; <a href="es.md" lang="es"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/es-dark-link.png"><img src="../showcase/media/shared/languages/es-light-link.png" height="20" align="absmiddle" alt="Español"></picture></a> &nbsp; <a href="fr.md" lang="fr"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/fr-dark-link.png"><img src="../showcase/media/shared/languages/fr-light-link.png" height="20" align="absmiddle" alt="Français"></picture></a> &nbsp; <a href="it.md" lang="it"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/it-dark-link.png"><img src="../showcase/media/shared/languages/it-light-link.png" height="20" align="absmiddle" alt="Italiano"></picture></a><br>
+  <a href="pt.md" lang="pt-BR"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/pt-dark-link.png"><img src="../showcase/media/shared/languages/pt-light-link.png" height="20" align="absmiddle" alt="Português"></picture></a> &nbsp; <a href="ru.md" lang="ru"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/ru-dark-link.png"><img src="../showcase/media/shared/languages/ru-light-link.png" height="20" align="absmiddle" alt="Русский"></picture></a> &nbsp; <a href="ja.md" lang="ja"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/ja-dark-link.png"><img src="../showcase/media/shared/languages/ja-light-link.png" height="20" align="absmiddle" alt="日本語"></picture></a> &nbsp; <a href="ko.md" lang="ko"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/ko-dark-link.png"><img src="../showcase/media/shared/languages/ko-light-link.png" height="20" align="absmiddle" alt="한국어"></picture></a> &nbsp; <strong lang="zh-CN"><picture><source media="(prefers-color-scheme: dark)" srcset="../showcase/media/shared/languages/zh-dark-current.png"><img src="../showcase/media/shared/languages/zh-light-current.png" height="20" align="absmiddle" alt="中文"></picture></strong>
 </p>
-
-# [![Travel Archive · 个人地图册 · 旅行日记 · 旅行书](../showcase/media/zh/store/overview.webp)](https://travelarchive.app/zh/)
 
 **适用于 Android 和 iPhone 的免费开源旅行日记。** 在地图上回看去过的地方，用旧照片和笔记写旅行日记。亲手设计页面，将回忆做成 PDF 旅行书，珍藏或分享。
 
@@ -12,7 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="#个人地图册">个人地图册</a> · <a href="#旅行日记">旅行日记</a> · <a href="#旅行书">旅行书</a> · <a href="#附近">附近</a> · <a href="#从源代码构建">从源代码构建</a>
+  <a href="#从源代码构建">从源代码构建</a> · <a href="../catalog/CATALOG-NOTICE.md">地理目录与许可证</a>
+</p>
+
+# [![Travel Archive · 个人地图册 · 旅行日记 · 旅行书](../showcase/media/zh/store/overview.webp)](https://travelarchive.app/zh/)
+
+<p align="center">
+  <a href="#个人地图册">个人地图册</a> · <a href="#旅行日记">旅行日记</a> · <a href="#旅行书">旅行书</a> · <a href="#附近">附近</a>
 </p>
 
 ## 个人地图册
