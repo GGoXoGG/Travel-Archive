@@ -1,0 +1,97 @@
+name: Release Verification
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-verification-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  android-release:
+    name: Android release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: 3.47.6
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Verify source catalog and example build configuration
+        run: |
+          python3 tool/vnext_package_manifest_smoke.py
+          python3 tool/check_release_defines.py --self-test
+      - name: Build standalone ARM64 release APK
+        env:
+          ORG_GRADLE_PROJECT_localRelease: 'true'
+          ORG_GRADLE_PROJECT_standaloneGeo: 'true'
+        run: >-
+          flutter build apk --release --no-pub --target-platform android-arm64
+          --dart-define-from-file=tool/release_defines.example.json
+      - name: Verify the release APK and catalog bytes
+        run: |
+          mkdir -p release-verification
+          apk=build/app/outputs/flutter-apk/app-release.apk
+          bash tool/inspect_patch6_release_artifacts.sh "$apk" --apk-only release-verification/android-apk.txt
+          python3 tool/check_packaged_catalog.py "$apk" | tee release-verification/android-catalog.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: android-release-${{ github.sha }}
+          path: |
+            build/app/outputs/flutter-apk/app-release.apk
+            release-verification/android-*
+          if-no-files-found: error
+          retention-days: 7
+          compression-level: 0
+
+  ios-release:
+    name: iOS release
+    runs-on: macos-26
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: 3.47.6
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Verify iOS project and source catalog
+        run: |
+          python3 tool/vnext_package_manifest_smoke.py
+          python3 tool/check_ios_source.py
+      - name: Build unsigned iOS release
+        run: >-
+          flutter build ios --release --no-codesign --no-pub
+          --dart-define-from-file=tool/release_defines.example.json
+      - name: Verify the iOS release app, catalog bytes and dependency lock
+        run: |
+          mkdir -p release-verification
+          app=build/ios/iphoneos/Runner.app
+          python3 tool/check_ios_app_bundle.py "$app" | tee release-verification/ios-bundle.json
+          python3 tool/check_packaged_catalog.py "$app" | tee release-verification/ios-catalog.json
+          git diff --exit-code -- ios/Podfile.lock
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: ios-release-verification-${{ github.sha }}
+          path: release-verification/ios-*.json
+          if-no-files-found: error
+          retention-days: 7
