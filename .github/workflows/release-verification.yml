@@ -26,12 +26,14 @@ jobs:
       - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: '21'
       - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
         with:
           flutter-version: 3.47.6
           channel: stable
           cache: true
+      - name: Select the Android build JDK
+        run: flutter config --jdk-dir "$JAVA_HOME"
       - run: flutter pub get --enforce-lockfile
       - name: Verify source catalog and example build configuration
         run: |

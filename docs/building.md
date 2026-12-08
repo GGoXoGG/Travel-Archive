@@ -13,7 +13,7 @@ The checkout includes the full store catalog and all 11 locale packs in the Andr
 
 ### Android
 
-Install Android Studio or the Android command-line tools, an Android SDK for the installed Flutter release, and JDK 17 or newer. Accept the SDK licenses with `flutter doctor --android-licenses`.
+Install Android Studio or the Android command-line tools, an Android SDK for the installed Flutter release, and JDK 21. If `flutter doctor -v` reports a different JDK, point Flutter to JDK 21 with `flutter config --jdk-dir "<path-to-jdk-21>"`. Accept the SDK licenses with `flutter doctor --android-licenses`.
 
 ```sh
 flutter run -d <android-device-id>
