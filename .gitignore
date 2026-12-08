@@ -1,0 +1,62 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Local provider credentials and store release configuration
+/.secrets/
+/tool/release_defines.production.json
+
+# Ref-DB tooling creates these repository-local staging and telemetry caches.
+# Examples: `.tmpbuild/ref_batches_3000_v4/` and `.tmpappdata/.dart-tool/`.
+# They are generated locally; production source, `tool/`, and `assets/` remain tracked.
+/.tmpbuild/
+/.tmpappdata/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Local publication evidence and build outputs
+/.release-review/
+__pycache__/
+test/**/failures/
+/patch6_secret_scan.json
+/tool/globe_bundle/node_modules/

@@ -1,0 +1,119 @@
+name: Quality
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  flutter-android:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: 3.47.6
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Check geographic packages and database schemas
+        run: |
+          python3 tool/vnext_package_manifest_smoke.py
+          python3 tool/vnext_sql_smoke.py
+          python3 tool/vnext_user_db_smoke.py
+          python3 tool/vnext_legacy_audit.py
+      - name: Check translations and generated code
+        run: |
+          dart run tool/check_patch7_l10n.dart
+          flutter gen-l10n
+          git diff --exit-code -- lib/l10n
+      - name: Check formatting and static analysis
+        run: |
+          dart format --output=none --set-exit-if-changed lib test tool integration_test test_driver
+          flutter analyze --no-pub
+      - name: Test Atlas GeoJSON loading
+        run: node test/globe_geojson_loader_test.cjs
+      - name: Check source and dependency notices
+        run: |
+          bash tool/check_patch6_security.sh
+          python3 -m unittest discover -s docs/audit/tools/tests
+          python3 docs/audit/tools/secret_pattern_scan.py . --allowlist docs/audit/tools/secret_scan_allowlist.json > /tmp/travel-archive-secret-scan.json
+          python3 tool/check_source_package_hygiene.py
+          python3 tool/check_release_defines.py --self-test
+          dart run tool/check_catch_contract.dart
+          python3 tool/generate_license_exclusions.py --check
+      - name: Test the catalog preparation tools
+        env:
+          TMPDIR: ${{ runner.temp }}
+          PYTHONPATH: tool/new_catalog_pipeline
+        run: python3 -m unittest discover -s tool/new_catalog_pipeline/tests
+      - name: Build an Android debug APK
+        run: flutter build apk --debug --no-pub
+      - name: Compile a standalone Android release
+        env:
+          ORG_GRADLE_PROJECT_localRelease: 'true'
+          ORG_GRADLE_PROJECT_standaloneGeo: 'true'
+        run: >-
+          flutter build apk --release --no-pub --target-platform android-arm64
+          --dart-define-from-file=tool/release_defines.example.json
+      - name: Build the native smoke test APK
+        run: >-
+          flutter build apk --debug --no-pub --target-platform android-x64
+          --target integration_test/release_launch_smoke_test.dart
+      - name: Native Android startup test
+        uses: reactivecircus/android-emulator-runner@a421e43855164a8197daf9d8d40fe71c6996bb0d # v2
+        with:
+          api-level: 35
+          arch: x86_64
+          script: >-
+            flutter drive --no-pub -d emulator-5554
+            --driver test_driver/release_launch_driver.dart
+            --target integration_test/release_launch_smoke_test.dart
+            --use-application-binary build/app/outputs/flutter-apk/app-debug.apk
+      - name: Flutter tests
+        if: ${{ !cancelled() }}
+        run: flutter test --no-pub --concurrency=2
+
+  ios:
+    runs-on: macos-26
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: subosito/flutter-action@1a449444c387b1966244ae4d4f8c696479add0b2 # v2
+        with:
+          flutter-version: 3.47.6
+          channel: stable
+          cache: true
+      - run: flutter pub get --enforce-lockfile
+      - name: Check iOS project and catalog resources
+        run: |
+          python3 tool/vnext_package_manifest_smoke.py
+          python3 tool/check_ios_source.py
+      - name: Build for the iOS simulator
+        run: flutter build ios --simulator --debug --no-pub
+      - name: Check the iOS simulator app
+        run: python3 tool/check_ios_app_bundle.py build/ios/iphonesimulator/Runner.app
+      - name: Compile the unsigned iOS release
+        run: >
+          flutter build ios --release --no-codesign --no-pub
+          --dart-define-from-file=tool/release_defines.example.json
+      - name: Verify the iOS release app and dependency lock
+        run: |
+          python3 tool/check_ios_app_bundle.py build/ios/iphoneos/Runner.app
+          git diff --exit-code -- ios/Podfile.lock

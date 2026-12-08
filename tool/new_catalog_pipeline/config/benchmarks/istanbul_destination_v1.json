@@ -1,0 +1,19 @@
+{
+  "format": "memory-map-destination-benchmark-v1",
+  "candidate_key": "tr:istanbul",
+  "source": "OpenStreetMap Nominatim lookup responses captured 2026-08-01; IDs and coordinates are evidence fixtures, not final POI records.",
+  "points": [
+    {"name": "Hagia Sophia", "lat": 41.0085046, "lon": 28.9800112, "expected_inside": true},
+    {"name": "Topkapı Palace", "lat": 41.0113440, "lon": 28.9832034, "expected_inside": true},
+    {"name": "Sultan Ahmed Mosque", "lat": 41.0053843, "lon": 28.9768534, "expected_inside": true},
+    {"name": "Grand Bazaar", "lat": 41.0109541, "lon": 28.9680224, "expected_inside": true},
+    {"name": "Galata Tower", "lat": 41.0256406, "lon": 28.9742134, "expected_inside": true},
+    {"name": "Dolmabahçe Palace", "lat": 41.0389605, "lon": 28.9997735, "expected_inside": true},
+    {"name": "Ortaköy Mosque", "lat": 41.0472871, "lon": 29.0267721, "expected_inside": true},
+    {"name": "Maiden's Tower", "lat": 41.0211379, "lon": 29.0040580, "expected_inside": true},
+    {"name": "Kadıköy", "lat": 40.9912955, "lon": 29.0245631, "expected_inside": true},
+    {"name": "Üsküdar", "lat": 41.0265498, "lon": 29.0151321, "expected_inside": true},
+    {"name": "Büyükada", "lat": 40.8563545, "lon": 29.1190366, "expected_inside": true},
+    {"name": "Rumeli Hisarı", "lat": 41.0849171, "lon": 29.0567125, "expected_inside": true}
+  ]
+}

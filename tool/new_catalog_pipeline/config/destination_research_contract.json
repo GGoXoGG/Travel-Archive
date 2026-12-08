@@ -1,0 +1,35 @@
+{
+  "format": "memory-map-destination-research-contract-v1",
+  "model": "research_first_editorial_discovery",
+  "destination_wall_clock_budget_seconds": 1200,
+  "candidate_discovery": {
+    "bulk_osm_poi_ingestion": "forbidden",
+    "bulk_foursquare_poi_ingestion": "forbidden",
+    "foursquare_only_discovery": "forbidden",
+    "accepted_primary_evidence": [
+      "Wikidata exact entity with coordinates or resolvable geometry",
+      "Wikipedia article/list page linked by exact Wikidata identity",
+      "Wikivoyage See/Do content linked by exact page/QID identity",
+      "official tourism, heritage, museum, municipality or operator source",
+      "UNESCO or equivalent heritage authority"
+    ]
+  },
+  "candidate_requirements": [
+    "source-backed identity",
+    "coordinates_or_resolvable_geometry",
+    "reason_for_visit_or_editorial_significance",
+    "source provenance and independence group"
+  ],
+  "selection": {
+    "research_seed_max": 250,
+    "final_poi_max": 150,
+    "final_poi_min": 10,
+    "mandatory_landmark_recall": "all frozen destination benchmark identities must be represented or explicitly rejected with evidence",
+    "low_quality_padding": "forbidden"
+  },
+  "optional_enrichment": {
+    "foursquare": "only after preselection; never creates a candidate",
+    "osm_geometry": "disabled_by_default; may be used only to resolve geometry of an already accepted exact identity"
+  },
+  "failure_policy": "fail_closed; do not substitute nearby, similarly named, component, or generic POIs for a missing mandatory landmark"
+}

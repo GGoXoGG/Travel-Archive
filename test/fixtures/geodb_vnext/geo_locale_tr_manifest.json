@@ -1,0 +1,14 @@
+{
+  "package_contract_version": 3,
+  "schema_revision": "memory-map-geodb-vnext-final-v3",
+  "catalog_revision": "fixture-r1",
+  "build_id": "fixture-b1",
+  "core_revision": "fixture-r1",
+  "locale": "tr",
+  "files": {
+    "geo_locale_tr.db": {
+      "bytes": 90112,
+      "sha256": "08410b1bb8140520d528d4cbfb1f385376592d1eb22bb2ec073ff69c85eb6931"
+    }
+  }
+}

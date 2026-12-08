@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Android crops adaptive foregrounds beyond their safe zone. This padded
+         export preserves the full pin and open-book silhouette on launchers. -->
+    <item>
+        <bitmap
+            android:src="@drawable/ic_memory_map_adaptive_foreground_art"
+            android:gravity="fill" />
+    </item>
+</layer-list>

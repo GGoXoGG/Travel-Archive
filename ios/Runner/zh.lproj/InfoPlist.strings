@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "使用相机为回忆添加照片。";
+"NSLocationWhenInUseUsageDescription" = "使用你的位置将回忆放到地图上并查找附近地点。";
+"NSPhotoLibraryUsageDescription" = "选择要添加到回忆的照片。所选照片只在此设备上处理。";
+"NSPhotoLibraryAddUsageDescription" = "将从 Travel Archive 导出的图片保存到照片图库。";

@@ -1,0 +1,119 @@
+<p align="center">
+  <a href="README.md" lang="en"><img src="assets/travel_book/flags/gb.png" width="18" align="absmiddle" alt="">&nbsp;English</a> &nbsp; <a href="README_TR.md" lang="tr"><img src="assets/travel_book/flags/tr.png" width="18" align="absmiddle" alt="">&nbsp;Türkçe</a> &nbsp; <a href="README_DE.md" lang="de"><img src="assets/travel_book/flags/de.png" width="18" align="absmiddle" alt="">&nbsp;Deutsch</a> &nbsp; <a href="README_ES.md" lang="es"><img src="assets/travel_book/flags/es.png" width="18" align="absmiddle" alt="">&nbsp;Español</a> &nbsp; <a href="README_FR.md" lang="fr"><img src="assets/travel_book/flags/fr.png" width="18" align="absmiddle" alt="">&nbsp;Français</a> &nbsp; <a href="README_IT.md" lang="it"><img src="assets/travel_book/flags/it.png" width="18" align="absmiddle" alt="">&nbsp;Italiano</a><br>
+  <a href="README_PT.md" lang="pt-BR"><img src="assets/travel_book/flags/br.png" width="18" align="absmiddle" alt="">&nbsp;Português</a> &nbsp; <a href="README_RU.md" lang="ru"><img src="assets/travel_book/flags/ru.png" width="18" align="absmiddle" alt="">&nbsp;Русский</a> &nbsp; <strong lang="ja"><img src="assets/travel_book/flags/jp.png" width="18" align="absmiddle" alt="">&nbsp;日本語</strong> &nbsp; <a href="README_KO.md" lang="ko"><img src="assets/travel_book/flags/kr.png" width="18" align="absmiddle" alt="">&nbsp;한국어</a> &nbsp; <a href="README_ZH.md" lang="zh-CN"><img src="assets/travel_book/flags/cn.png" width="18" align="absmiddle" alt="">&nbsp;中文</a>
+</p>
+
+# [![Travel Archive · 自分だけのアトラス · 旅の日記 · 旅の本](docs/showcase/media/ja/store/overview.webp)](https://travelarchive.app/ja/)
+
+**Android と iPhone で使える、無料のオープンソース旅行日記です。** 訪れた場所を地図で振り返り、昔の写真とメモで旅行日記を作りましょう。ページを自分好みに編集して、旅の本をPDFで保存・共有できます。
+
+<p align="center">
+  <strong><a href="https://apps.apple.com/jp/app/travel-archive-trip-diary/id6820233613">App Storeでダウンロード</a> · <a href="https://play.google.com/store/apps/details?id=com.travelarchive.app&amp;hl=ja">Google Playでダウンロード</a></strong>
+</p>
+
+<p align="center">
+  <a href="#自分だけのアトラス">自分だけのアトラス</a> · <a href="#旅の日記">旅の日記</a> · <a href="#旅の本">旅の本</a> · <a href="#近くの場所">近くの場所</a> · <a href="#ソースからビルド">ソースからビルド</a>
+</p>
+
+## 自分だけのアトラス
+
+地理カタログ
+
+![206 国と地域, 3,724 旅先, 67,994 スポット](docs/showcase/media/ja/catalog.svg)
+
+3Dの地球で旅を振り返り、詳しい地図で周辺を見てみましょう。場所を開けば、そこで保存した写真やメモを振り返れます。
+
+<p align="center">
+  <a href="docs/showcase/media/ja/store/atlas.webp"><img src="docs/showcase/media/ja/store/atlas.webp" width="43%" alt="自分だけのアトラス"></a><a href="docs/showcase/media/ja/store/map.webp"><img src="docs/showcase/media/ja/store/map.webp" width="43%" alt="その場所の思い出へ戻る。"></a>
+</p>
+
+**訪問済み · 予定 · 行きたい場所**<br>
+地図は明るいテーマと暗いテーマから選び、正方形または縦長の PNG にして共有できます。
+
+<details>
+<summary>地球儀からパンテオンまでの操作を見る</summary>
+
+<img src="docs/showcase/media/shared/atlas-motion.webp" width="270" alt="地球儀からパンテオンまでの操作を見る">
+
+</details>
+
+## 旅の日記
+
+端末の写真を読み込み、使える位置情報があれば場所の候補を確認できます。最後は自分で確認して決定。位置情報がない場合は手動で場所を選べます。日付とメモを添えて、その日の出来事を残せます。
+
+<p align="center">
+  <a href="docs/showcase/media/ja/import.webp"><img src="docs/showcase/media/ja/import.webp" width="32%" alt="昔の旅も残せます。"></a><a href="docs/showcase/media/ja/memories.webp"><img src="docs/showcase/media/ja/memories.webp" width="32%" alt="思い出"></a><a href="docs/showcase/media/ja/gallery.webp"><img src="docs/showcase/media/ja/gallery.webp" width="32%" alt="旅の日記"></a>
+</p>
+
+立ち寄った場所を旅ごとにまとめ、場所や旅でギャラリーを絞り込めます。「この日」では過去の同じ日に保存した思い出を振り返れます。統計には月ごとの記録、写真の枚数、最長の連続記録が表示されます。
+
+<details>
+<summary>旅の統計と共有用の地図を見る</summary>
+
+<img src="docs/showcase/media/ja/statistics.webp" width="44%" alt="インサイト"> <img src="docs/showcase/media/ja/share-map.webp" width="44%" alt="地図を共有">
+
+</details>
+
+## 旅の本
+
+旅、場所、期間、または選んだ思い出から本を作り始めます。ページの配置と色を選び、完成した本をPDFで保存・共有できます。
+
+<p align="center">
+  <a href="docs/showcase/media/ja/store/book.webp"><img src="docs/showcase/media/ja/store/book.webp" width="33%" alt="旅の本"></a><a href="docs/showcase/media/ja/store/layouts.webp"><img src="docs/showcase/media/ja/store/layouts.webp" width="33%" alt="ページを整える"></a><a href="docs/showcase/media/ja/store/colors.webp"><img src="docs/showcase/media/ja/store/colors.webp" width="33%" alt="色を選ぶ"></a>
+</p>
+
+同じページの中で写真を左右に動かしたり、前後のページへ移したりできます。背景色と文字色を、パレットやカスタムカラーから設定。
+
+<details>
+<summary>本のレイアウトと色を変更する様子を見る</summary>
+
+<img src="docs/showcase/media/shared/book-motion.webp" width="270" alt="本のレイアウトと色を変更する様子を見る">
+
+</details>
+
+## 近くの場所
+
+近くのスポットを地図や一覧で探せます。行き方は地図アプリで確認できます。場所について調べ、訪問を記録し、保存した思い出を見返す。写真と撮影した場所を一緒に残せます。
+
+<p align="center">
+  <a href="docs/showcase/media/ja/store/nearby.webp"><img src="docs/showcase/media/ja/store/nearby.webp" width="43%" alt="近くの場所"></a><a href="docs/showcase/media/ja/store/place.webp"><img src="docs/showcase/media/ja/store/place.webp" width="43%" alt="スポット"></a>
+</p>
+
+## 旅先でも帰宅後も
+
+アカウントを作らずに使えます。思い出と写真は端末に保存され、パスワード付きバックアップも端末上で作られます。
+
+- **オフラインでの利用** 出発前に、対応する目的地の地図をダウンロードできます。保存した思い出とダウンロード済みの地図はオフラインで開けます。
+- **オンラインでの探索** オンライン地図や場所の最新情報にはインターネット接続が必要です。
+- **バックアップと復元** パスワードで暗号化したバックアップファイルを作成し、アーカイブの復元に使えます。
+
+地図データ · OpenFreeMap · OpenMapTiles · [© OpenStreetMap](https://www.openstreetmap.org/copyright)
+
+[プライバシーポリシー](https://travelarchive.app/ja/privacy/) · [地理カタログ](docs/data-sources.md)
+
+## ソースからビルド
+
+Flutter 3.47.6 と対象プラットフォームの開発ツールを使用します。リポジトリには Android と iOS 用の地理カタログと 11 言語の言語パックが含まれます。
+
+```sh
+flutter pub get --enforce-lockfile
+flutter devices
+flutter run -d <device-id>
+```
+
+アプリは Flutter と Riverpod で作られています。アーカイブには Drift/SQLite、地図には MapLibre を使います。
+
+[プラットフォームの設定](docs/building.md) · [アーキテクチャ](docs/architecture.md) · [リリース前の確認](docs/releasing.md)
+
+## プロジェクトへの参加
+
+[貢献ガイド](CONTRIBUTING.md) · [脆弱性の報告](SECURITY.md)
+
+Travel Archive のオリジナルのソースコードは [MPL 2.0](LICENSE) で公開されています。
+
+<details>
+<summary>その他の情報</summary>
+
+[行動規範](CODE_OF_CONDUCT.md) · [お問い合わせ](https://travelarchive.app/ja/support/) · [サードパーティーに関する通知](THIRD_PARTY_NOTICES.md) · [ブランドの使用](TRADEMARK.md)
+
+</details>

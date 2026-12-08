@@ -1,0 +1,33 @@
+version: poi-score-v2
+score_unit: integer_basis_points
+eligibility:
+  minimum_independent_source_groups: 1
+  default_min_score_bp: 4800
+  editorial_exception_min_score_bp: 4300
+  permanently_closed: reject
+components:
+  tourism_evidence: {max_bp: 2500, evidence_domain: tourism_significance}
+  prominence: {max_bp: 1800, evidence_domain: digital_visibility}
+  independent_source_support: {max_bp: 1400, evidence_domain: entity_existence}
+  cultural_natural_significance: {max_bp: 1200, evidence_domain: tourism_significance}
+  visit_intent: {max_bp: 1000, evidence_domain: tourism_significance}
+  identity_confidence: {max_bp: 800, evidence_domain: entity_existence}
+  geometry_confidence: {max_bp: 500, evidence_domain: geometry}
+  permanence_status: {max_bp: 400, evidence_domain: operating_status}
+  content_readability: {max_bp: 400, evidence_domain: content_identity}
+replication:
+  total_bonus_cap_bp: 300
+correlated_caps_bp:
+  digital_visibility: 2200
+  tourism_significance: 3000
+penalties_bp:
+  ordinary_chain: -2500
+  generic_utility_without_tourism_evidence: -3000
+  duplicate_risk_high: -1500
+  approximate_geometry: -800
+  temporary_or_event: reject
+classes:
+  S: {absolute_min_bp: 8200, destination_percentile_max: 0.08, maximum_per_destination: 8}
+  A: {absolute_min_bp: 7000, destination_percentile_max: 0.30}
+  B: {absolute_min_bp: 5800}
+  C: {absolute_min_bp: 4800}

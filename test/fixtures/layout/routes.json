@@ -1,0 +1,278 @@
+[
+  {
+    "route": "/onboarding",
+    "role": "adaptive standalone",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/home",
+    "role": "adaptive feed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/globe",
+    "role": "fullBleed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/memories",
+    "role": "wideCollection",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/nearby",
+    "role": "fullBleed+supportingPane",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/stats",
+    "role": "wideCollection",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/search",
+    "role": "explorer",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/country/:id/map",
+    "role": "fullBleed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/country/:id/info",
+    "role": "wideDetail/readable",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/country/:id",
+    "role": "explorer/list-detail",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/country/:id/destination/:destinationId/map",
+    "role": "fullBleed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/country/:id/destination/:destinationId/info",
+    "role": "wideDetail",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/country/:id/destination/:destinationId",
+    "role": "wideDetail/explorer",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/poi/:id",
+    "role": "wideDetail+supportingPane",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/memory/:id",
+    "role": "wideDetail+supportingPane",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/memory/:id/edit",
+    "role": "form",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/poi/:poiId/memory/new",
+    "role": "form",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/poi/:poiId/memory/quick",
+    "role": "bounded quick flow",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/destination/:destinationId/memory/quick",
+    "role": "bounded quick flow",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/destination/:destinationId/memory/new",
+    "role": "form",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/create-memory",
+    "role": "form/chooser",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/quick-memory",
+    "role": "bounded quick flow",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/first-memory",
+    "role": "bounded create/onboarding",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/destination/:destinationId/poi/new",
+    "role": "form",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/settings",
+    "role": "settings",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/about",
+    "role": "readable",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/trash",
+    "role": "explorer/settings",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/offline-maps",
+    "role": "explorer/settings",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/on-this-day",
+    "role": "explorer/feed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/feed",
+    "role": "explorer/feed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/trips",
+    "role": "wideCollection",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/trip/:tripId",
+    "role": "wideDetail",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/trip/:tripId/book",
+    "role": "editor/wideDetail",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/travel-books",
+    "role": "wideCollection",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/travel-book/new",
+    "role": "form",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/travel-book/new/configure",
+    "role": "form/editor setup",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/travel-book/projects/:projectId",
+    "role": "editor",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/gallery",
+    "role": "wide visual collection",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/gallery/view",
+    "role": "fullBleed",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/photos",
+    "role": "redirect",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/places",
+    "role": "explorer",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/destinations",
+    "role": "explorer",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/countries",
+    "role": "explorer",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/backup",
+    "role": "settings/form",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/import",
+    "role": "form/explorer",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  },
+  {
+    "route": "/share-map",
+    "role": "editor/wide",
+    "compact_smoke": "393x852",
+    "wide_smoke": "1374x866"
+  }
+]

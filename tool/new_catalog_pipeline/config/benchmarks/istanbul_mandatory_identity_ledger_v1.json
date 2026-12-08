@@ -1,0 +1,25 @@
+{
+  "format": "memory-map-mandatory-identity-ledger-v1",
+  "destination_id": "dst:tr:istanbul",
+  "version": "v1",
+  "selection_rule": "Each user-reported missing icon must resolve to its exact Wikidata entity or an explicitly modelled multi-entity area. A nearby, generic, similarly named, or organisational entity is not an acceptable substitute for a visitor-facing landmark.",
+  "records": [
+    {"benchmark_key":"dolmabahce_palace","requested_name":"Dolmabahçe Sarayı","entity_model":"poi","wikidata_qids":["Q274141"],"resolution":"resolved"},
+    {"benchmark_key":"suleymaniye_mosque","requested_name":"Süleymaniye Camii","entity_model":"poi","wikidata_qids":["Q178643"],"resolution":"resolved"},
+    {"benchmark_key":"beylerbeyi_palace","requested_name":"Beylerbeyi Sarayı","entity_model":"poi","wikidata_qids":["Q794349"],"resolution":"resolved"},
+    {"benchmark_key":"ortakoy_mosque","requested_name":"Ortaköy Camii","entity_model":"poi","wikidata_qids":["Q176380"],"resolution":"resolved"},
+    {"benchmark_key":"eyup_sultan_mosque","requested_name":"Eyüp Sultan Camii","entity_model":"poi","wikidata_qids":["Q956677"],"resolution":"resolved"},
+    {"benchmark_key":"fener_balat_historic_area","requested_name":"Fener–Balat tarihî bölgesi","entity_model":"editorial_multi_area","wikidata_qids":["Q985842","Q48796"],"canonical_entity_key":"editorial_area:fener_balat_historic_area","canonical_entity_label_overrides":{"tr":"Fener–Balat tarihî bölgesi","en":"Fener–Balat historic area"},"resolution":"resolved_as_two_component_area","notes":"Fener and Balat are separate neighbourhood identities. They must remain separately geometry-resolved and be rendered as one editorial historic-area destination feature only when a validated MultiPolygon is available."},
+    {"benchmark_key":"pierre_loti_hill","requested_name":"Pierre Loti Tepesi","entity_model":"poi","wikidata_qids":["Q6581129"],"resolution":"resolved"},
+    {"benchmark_key":"emirgan_park","requested_name":"Emirgan Korusu","entity_model":"poi","wikidata_qids":["Q5185642"],"resolution":"resolved"},
+    {"benchmark_key":"spice_bazaar","requested_name":"Mısır Çarşısı","entity_model":"poi","wikidata_qids":["Q78311971"],"resolution":"resolved"},
+    {"benchmark_key":"bosphorus","requested_name":"İstanbul Boğazı","entity_model":"linear_or_area_feature","wikidata_qids":["Q35958"],"resolution":"resolved","notes":"The point coordinate is only an identity anchor. Final geometry must be a validated strait/shoreline representation, never a point substitute."},
+    {"benchmark_key":"camlica_hill","requested_name":"Çamlıca Tepesi","entity_model":"poi","wikidata_qids":["Q2414579"],"resolution":"resolved_as_buyuk_camlica_hill","notes":"The supplied generic hill name is represented by the specific visitor-facing Büyük Çamlıca Tepesi entity; do not silently add Küçük Çamlıca."},
+    {"benchmark_key":"camlica_mosque","requested_name":"Büyük Çamlıca Camii","entity_model":"poi","wikidata_qids":["Q18341384"],"resolution":"resolved"},
+    {"benchmark_key":"santralistanbul","requested_name":"Santralİstanbul","entity_model":"poi","wikidata_qids":["Q2797197"],"resolution":"resolved"},
+    {"benchmark_key":"salt_galata","requested_name":"SALT Galata","entity_model":"poi","wikidata_qids":["Q133490906"],"supporting_organisation_qids":["Q3169139"],"trusted_label_overrides":{"tr":"SALT Galata","en":"SALT Galata"},"resolution":"resolved","notes":"The visitor venue/building identity is Q133490906. The SALT institution Q3169139 is provenance/support only and must not replace the venue."},
+    {"benchmark_key":"borusan_contemporary","requested_name":"Borusan Contemporary","entity_model":"poi","wikidata_qids":["Q132681905"],"resolution":"resolved"},
+    {"benchmark_key":"ecumenical_patriarchate_site","requested_name":"Rum Ortodoks Patrikhanesi","entity_model":"poi","wikidata_qids":["Q1346546"],"supporting_organisation_qids":["Q211004"],"resolution":"resolved","notes":"The visitor-facing site is Aya Yorgi Patrikhane Kilisesi Q1346546. Q211004 is the religious institution and is retained as linked identity evidence only."},
+    {"benchmark_key":"bulgarian_st_stephen_church","requested_name":"Bulgar Sveti Stefan Kilisesi","entity_model":"poi","wikidata_qids":["Q2094950"],"resolution":"resolved"}
+  ]
+}

@@ -1,0 +1,23 @@
+Geography and weather providers
+
+Maps use OpenFreeMap and OpenMapTiles with OpenStreetMap data.
+© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+
+© OpenMapTiles
+https://openmaptiles.org/
+
+Administrative area names, selected city names, and city administrative
+memberships from GeoNames (CC BY 4.0).
+https://www.geonames.org/export/
+
+Small-scale boundaries and coastlines from Natural Earth (public domain).
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Optional historical weather data from Open-Meteo, licensed under CC BY 4.0.
+https://open-meteo.com/
+https://creativecommons.org/licenses/by/4.0/
+
+Online place articles and media are available on Wikimedia services under
+their respective page and file licenses.
+https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="maplibre_attributionsDialogTitle">Sources cartographiques</string>
+    <string name="maplibre_attributionsIconContentDescription">Sources cartographiques</string>
+</resources>

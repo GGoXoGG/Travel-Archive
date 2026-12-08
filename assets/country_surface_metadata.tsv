@@ -1,0 +1,3001 @@
+geoname_id	name	country_code	feature_code	admin1_code	admin1_name	admin2_code	admin2_name
+1796236	Shanghai	CN	PPLA	23	Shanghai	12324204	Shanghai Municipality
+1816670	Beijing	CN	PPLC	22	Beijing	11876380	Beijing
+1795565	Shenzhen	CN	PPLA2	30	Guangdong	4403	Shenzhen
+1809858	Guangzhou	CN	PPLA	30	Guangdong	4401	Guangzhou Shi
+2314302	Kinshasa	CD	PPLC	06	Kinshasa	00	Kinshasa
+745044	Istanbul	TR	PPLA	34	Istanbul		
+2332459	Lagos	NG	PPLA2	05	Lagos		
+1566083	Ho Chi Minh City	VN	PPL	79	Ho Chi Minh City (HCMC)		
+1815286	Chengdu	CN	PPLA	32	Sichuan	5101	Chengdu Shi
+1172451	Lahore	PK	PPLA	04	Punjab	1172449	Lahore District
+1275339	Mumbai	IN	PPLA	16	Maharashtra		
+3448439	São Paulo	BR	PPLA	27	São Paulo		
+3530597	Mexico City	MX	PPLC	09	Mexico City		
+1174872	Karachi	PK	PPLA	05	Sindh		
+1792947	Tianjin	CN	PPLA	28	Tianjin	12324202	Tianjin Municipality
+1273294	Delhi	IN	PPLA	07	Delhi		
+1791247	Wuhan	CN	PPLA	12	Hubei	4201	Wuhan Shi
+524901	Moscow	RU	PPLC	48	Moscow		
+1185241	Dhaka	BD	PPLC	81	Dhaka Division	3026	Dhaka
+1835848	Seoul	KR	PPLC	11	Seoul		
+1850147	Tokyo	JP	PPLC	40	Tokyo		
+1812545	Dongguan	CN	PPLA2	30	Guangdong	4419	Dongguan Shi
+360630	Cairo	EG	PPLC	11	Cairo		
+1790630	Xi’an	CN	PPLA	26	Shaanxi	6101	Xi’an Shi
+993800	Johannesburg	ZA	PPLA	06	Gauteng	JHB	City of Johannesburg Metropolitan Municipality
+1799962	Nanjing	CN	PPLA	04	Jiangsu	3201	Nanjing Shi
+1808926	Hangzhou	CN	PPLA	02	Zhejiang	3301	Hangzhou Shi
+1811103	Foshan	CN	PPLA2	30	Guangdong	4406	Foshan Shi
+2643743	London	GB	PPLC	ENG	England	GLA	Greater London
+5128581	New York City	US	PPL	NY	New York		
+1642911	Jakarta	ID	PPLC	04	Jakarta		
+1277333	Bengaluru	IN	PPLA	19	Karnataka	572	Bangalore Urban
+1581130	Hanoi	VN	PPLC	01	Hanoi		
+1668341	Taipei	TW	PPLC	04	Taiwan	TPE	Taipei City
+3936456	Lima	PE	PPLC	LMA	Lima Province		
+3688689	Bogotá	CO	PPLC	34	Bogota D.C.	11001	Bogotá  D.C.
+1814906	Chongqing	CN	PPLA	33	Chongqing	8739734	Chongqing
+1819729	Hong Kong	HK	PPLC				
+98182	Baghdad	IQ	PPLC	07	Baghdad	9166668	Al Rusafa
+1797929	Qingdao	CN	PPLA2	25	Shandong	3702	Qingdao Shi
+112931	Tehran	IR	PPLC	26	Tehran		
+2034937	Shenyang	CN	PPLA	19	Liaoning	2101	Shenyang Shi
+1269843	Hyderabad	IN	PPLA	40	Telangana	536	Hyderābād
+3451190	Rio de Janeiro	BR	PPLA	21	Rio de Janeiro	3304557	Rio de Janeiro
+1886760	Suzhou	CN	PPLA2	04	Jiangsu	3205	Suzhou Shi
+1279233	Ahmedabad	IN	PPL	09	Gujarat	474	Ahmadābād
+2293538	Abidjan	CI	PPLA	93	Abidjan Autonomous District		
+1880252	Singapore	SG	PPLC				
+2147714	Sydney	AU	PPLA	02	New South Wales		
+160263	Dar es Salaam	TZ	PPLA	23	Dar es Salaam Region	0702	Ilala
+498817	Saint Petersburg	RU	PPLA	66	St.-Petersburg		
+2158177	Melbourne	AU	PPLA	07	Victoria	24600	Melbourne
+361058	Alexandria	EG	PPLA	06	Alexandria		
+2037013	Harbin	CN	PPLA	08	Heilongjiang	2301	Harbin Shi
+1609350	Bangkok	TH	PPLC	40	Bangkok		
+1808722	Hefei	CN	PPLA	01	Anhui	3401	Hefei Shi
+1814087	Dalian	CN	PPL	19	Liaoning	2102	Dalian Shi
+2335204	Kano	NG	PPLA	29	Kano State	20043	Kano Municipal
+3871336	Santiago	CL	PPLC	12	Santiago Metropolitan	131	Provincia de Santiago
+3369157	Cape Town	ZA	PPLA	11	Western Cape	CPT	City of Cape Town
+1168197	Peshawar	PK	PPLA	03	Khyber Pakhtunkhwa	1168195	Peshawar District
+2038180	Changchun	CN	PPLA	05	Jilin	2201	Changchun Shi
+105343	Jeddah	SA	PPL	14	Mecca Region		
+1264527	Chennai	IN	PPLA	25	Tamil Nadu	603	Chennai
+1275004	Kolkata	IN	PPLA	28	West Bengal	342	Kolkata
+1790645	Xiamen	CN	PPLA2	07	Fujian		
+1255364	Surat	IN	PPL	09	Gujarat	492	Sūrat
+1298824	Yangon	MM	PPLA	17	Yangon	MMR013D004	West Yangon District
+13308620	Bao'an	CN	PPLA3	30	Guangdong		
+1138958	Kabul	AF	PPLC	13	Kabul	101	Kabul
+184745	Nairobi	KE	PPLC	05	Nairobi County		
+1790923	Wuxi	CN	PPLA2	04	Jiangsu	3202	Wuxi Shi
+360995	Giza	EG	PPLA	08	Giza		
+1805753	Jinan	CN	PPLA	25	Shandong	3701	Jinan Shi
+1793511	Taiyuan	CN	PPLA	24	Shanxi	1401	Taiyuan Shi
+1784658	Zhengzhou	CN	PPLA	09	Henan	4101	Zhengzhou Shi
+2460596	Bamako	ML	PPLC	01	Bamako		
+108410	Riyadh	SA	PPLC	10	Riyadh Region		
+12908892	New Taipei City	TW	PPL	03	Taipei	TPQ	New Taipei City
+12747063	New Territories	HK	PPLX	00			
+1795270	Shijiazhuang	CN	PPLA	10	Hebei	1301	Shijiazhuang Shi
+1205733	Chattogram	BD	PPLA	84	Chittagong	2015	Chittagong
+344979	Addis Ababa	ET	PPLC	44	Addis Ababa		
+1804651	Kunming	CN	PPLA	29	Yunnan	5301	Kunming Shi
+6986104	Zhongshan	CN	PPLA2	30	Guangdong	4420	Zhongshan Prefecture
+1799869	Nanning	CN	PPLA	16	Guangxi	4501	Nanning Shi
+1795940	Shantou	CN	PPLA2	30	Guangdong	4405	Shantou Shi
+5368361	Los Angeles	US	PPLA2	CA	California	037	Los Angeles County
+1179400	Faisalabad	PK	PPLA2	04	Punjab	1179399	Faisalābād District
+292223	Dubai	AE	PPLA	03	Dubai		
+1848354	Yokohama	JP	PPLA	19	Kanagawa	1848350	Yokohama Shi
+1810821	Fuzhou	CN	PPLA	07	Fujian	3501	Fuzhou Shi
+1799397	Ningbo	CN	PPLA2	02	Zhejiang	3302	Ningbo Shi
+2553604	Casablanca	MA	PPLA	06	Casablanca-Settat	141	Casablanca
+2339354	Ibadan	NG	PPLA	32	Oyo State	31008	Ibadan North West
+1798425	Puyang	CN	PPLA3	02	Zhejiang	3307	Jinhua Shi
+323786	Ankara	TR	PPLC	68	Ankara		
+1794903	Shiyan	CN	PPLA2	12	Hubei	4203	Shiyan Shi
+2950159	Berlin	DE	PPLC	16	State of Berlin	00	
+1793346	Tangshan	CN	PPLA2	10	Hebei	1302	Tangshan Shi
+1166993	Rawalpindi	PK	PPLA2	04	Punjab	1166991	Rawalpindi District
+13512505	Lüliang	CN	PPLA2	24	Shanxi	1411	Lüliang
+1838524	Busan	KR	PPLA	10	Busan		
+1007311	Durban	ZA	PPLA2	02	KwaZulu-Natal	ETH	eThekwini Metropolitan Municipality
+1815456	Changzhou	CN	PPLA2	04	Jiangsu	3204	Changzhou Shi
+3117735	Madrid	ES	PPLC	29	Madrid	M	Provincia de Madrid
+1871859	Pyongyang	KP	PPLC	12	Pyongyang		
+1785286	Zibo	CN	PPL	25	Shandong	3703	Zibo Shi
+1259229	Pune	IN	PPL	16	Maharashtra	521	Pune Division
+750269	Bursa	TR	PPLA	16	Bursa Province	7732338	Osmangazi
+1815577	Changsha	CN	PPLA	11	Hunan	4301	Changsha Shi
+1692192	Quezon City	PH	PPLA2	NCR	National Capital Region	137400000	Eastern Manila District
+1269515	Jaipur	IN	PPLA	24	Rajasthan	110	Jaipur
+1843564	Incheon	KR	PPLA	12	Incheon		
+1809461	Guiyang	CN	PPLA	18	Guizhou	5201	Guiyang Shi
+1529102	Ürümqi	CN	PPLA	13	Xinjiang	6501	Urumqi Shi
+1804430	Lanzhou	CN	PPLA	15	Gansu	6201	Lanzhou Shi
+3646738	Caracas	VE	PPLC	25	Distrito Federal	0101	Municipio Libertador
+311046	İzmir	TR	PPLA	35	İzmir Province		
+1806776	Huizhou	CN	PPLA2	30	Guangdong	4413	Huizhou Shi
+3435910	Buenos Aires	AR	PPLC	07	Buenos Aires F.D.		
+1625822	Surabaya	ID	PPLA	08	East Java	3578	Kota Surabaya
+1809078	Haikou	CN	PPLA	31	Hainan	4601	Haikou Shi
+1668399	Taichung	TW	PPLA2	04	Taiwan	TXG	Taichung City
+1267995	Kanpur	IN	PPL	36	Uttar Pradesh	164	Kānpur
+703448	Kyiv	UA	PPLC	12	Kyiv City		
+6167865	Toronto	CA	PPLA	08	Ontario		
+3652462	Quito	EC	PPLC	18	Pichincha	1701	Quito
+2174003	Brisbane	AU	PPLA	04	Queensland	31000	Brisbane
+2240449	Luanda	AO	PPLC	20	Luanda		
+1853909	Osaka	JP	PPLA	32	Osaka	1853897	Osaka-shi
+1803318	Linyi	CN	PPLA2	25	Shandong	3713	Linyi Shi
+1816971	Baoding	CN	PPLA2	10	Hebei	1306	Baoding Shi
+1673820	Kaohsiung	TW	PPLA	02	Takao	KHH	Kaohsiung
+5110302	Brooklyn	US	PPLA2	NY	New York	047	Kings County
+3657509	Guayaquil	EC	PPLA	10	Guayas	0901	Guayaquil
+3470127	Belo Horizonte	BR	PPLA	15	Minas Gerais	3106200	Belo Horizonte
+3450554	Salvador	BR	PPLA	05	Bahia	2927408	Salvador
+2352778	Abuja	NG	PPLC	11	FCT	15006	Municipal Area Council
+1200109	Gazipur	BD	PPLA2	81	Dhaka Division	3033	Gazipur
+4887398	Chicago	US	PPLA2	IL	Illinois	031	Cook County
+1791388	Wenzhou	CN	PPLA3	02	Zhejiang	3303	Wenzhou Shi
+2253354	Dakar	SN	PPLC	01	Dakar		
+1581298	Haiphong	VN	PPLA	31	Hai Phong		
+1785725	Yunfu	CN	PPLA2	30	Guangdong	4453	Yunfu Shi
+6619347	Navi Mumbai	IN	PPLX	16	Maharashtra	517	Thane
+53654	Mogadishu	SO	PPLC	02	Banaadir		
+1649378	Bekasi	ID	PPL	30	West Java	3275	Kota Bekasi
+2298890	Kumasi	GH	PPLA	02	Ashanti	614	Kumasi
+1177662	Gujranwala	PK	PPLA2	04	Punjab	1177658	Gujrānwāla District
+1797873	Huai'an	CN	PPL	04	Jiangsu	3208	Huai’an Shi
+1264733	Lucknow	IN	PPLA	36	Uttar Pradesh	157	Lucknow District
+1650357	Bandung	ID	PPLA	30	West Java	3273	Kota Bandung
+1214520	Medan	ID	PPLA	26	North Sumatra	1275	Kota Medan
+2357048	Ouagadougou	BF	PPLC	03	Centre	53	Kadiogo Province
+1262180	Nagpur	IN	PPLA2	16	Maharashtra	505	Nagpur Division
+3399415	Fortaleza	BR	PPLA	06	Ceará	2304400	Fortaleza
+3687925	Cali	CO	PPLA	29	Valle del Cauca Department	76001	Cali
+1835329	Daegu	KR	PPLA	15	Daegu		
+2507480	Algiers	DZ	PPLC	01	Algiers		
+1800163	Nanchang	CN	PPLA	03	Jiangxi	3601	Nanchang Shi
+2036892	Hohhot	CN	PPLA	20	Inner Mongolia	1501	Hohhot Shi
+1856057	Nagoya	JP	PPLA	01	Aichi	1856053	Nagoya-shi
+3169070	Rome	IT	PPLC	07	Lazio	RM	Città metropolitana di Roma Capitale
+5133273	Queens	US	PPLA2	NY	New York	081	Queens County
+4699066	Houston	US	PPLA2	TX	Texas	201	Harris County
+2063523	Perth	AU	PPLA	08	Western Australia	57080	Perth
+124665	Mashhad	IR	PPLA	42	Razavi Khorasan		
+1795855	Shaoxing	CN	PPLA3	02	Zhejiang	3306	Shaoxing Shi
+1799722	Nantong	CN	PPLA2	04	Jiangsu	3206	Nantong Shi
+1819609	Kowloon	HK	PPLX	00			
+1787093	Yantai	CN	PPL	25	Shandong	3706	Yantai Shi
+922704	Lubumbashi	CD	PPLA	14	Haut-Katanga	01	Lubumbashi (city)
+3663517	Manaus	BR	PPLA	04	Amazonas	1302603	Manaus
+909137	Lusaka	ZM	PPLC	09	Lusaka Province		
+3469058	Brasília	BR	PPLC	07	Federal District	5300108	Brasília
+1790437	Zhuhai	CN	PPLA2	30	Guangdong	4404	Zhuhai Shi
+3492908	Santo Domingo	DO	PPLC	34	Nacional	0101	Santo Domingo De Guzmán
+2365267	Lomé	TG	PPLC	24	Maritime		
+1169825	Multan	PK	PPLA2	04	Punjab	1169821	Multān District
+3553478	Havana	CU	PPLC	02	Havana		
+2038432	Baotou	CN	PPL	20	Inner Mongolia	1502	Baotou Shi
+1645524	Depok	ID	PPL	30	West Java	3276	Kota Depok
+2988507	Paris	FR	PPLC	11	Île-de-France	75	Paris
+1273865	Coimbatore	IN	PPL	25	Tamil Nadu	632	Coimbatore
+314830	Gaziantep	TR	PPLA	83	Gaziantep		
+12359313	Qingyang	CN	PPLA2	15	Gansu	6210	Qingyang Shi
+2324774	Port Harcourt	NG	PPLA	50	Rivers State	33022	Port-Harcourt
+964137	Pretoria	ZA	PPLC	06	Gauteng	TSH	City of Tshwane Metropolitan Municipality
+3860259	Córdoba	AR	PPLA	05	Cordoba	14014	Departamento de Capital
+209228	Mbuji-Mayi	CD	PPLA	04	East Kasai	01	Mbuji-Mayi City
+170063	Aleppo	SY	PPLA	09	Aleppo		
+1785623	Kunshan	CN	PPLA3	04	Jiangsu	3205	Suzhou Shi
+99071	Al Mawşil al Jadīdah	IQ	PPLX	15	Nineveh	9166649	Mosul
+1791681	Weifang	CN	PPL	25	Shandong	3707	Weifang Shi
+1783621	Zunyi	CN	PPLA2	18	Guizhou	5203	Zunyi Shi
+388349	Al Başrah al Qadīmah	IQ	PPLX	02	Basra	99534	Basrah District
+3911925	La Paz	BO	PPLG	04	La Paz Department		
+10859300	Lianyungang	CN	PPLA2	04	Jiangsu	3207	Lianyungang Shi
+3674962	Medellín	CO	PPLA	02	Antioquia	05001	Medellín
+1269743	Indore	IN	PPL	35	Madhya Pradesh	439	Indore
+2260535	Brazzaville	CG	PPLC	12	Brazzaville		
+1512569	Tashkent	UZ	PPLC	13	Tashkent		
+1810638	Ganzhou	CN	PPLA2	03	Jiangxi	3607	Ganzhou Shi
+1526384	Almaty	KZ	PPLA	02	Almaty		
+379252	Khartoum	SD	PPLC	29	Khartoum		
+2128295	Sapporo	JP	PPLA	12	Hokkaido	2128291	Sapporo-shi
+2306104	Accra	GH	PPLC	01	Greater Accra	304	Accra
+3464975	Curitiba	BR	PPLA	18	Paraná	4106902	Curitiba
+8347664	Ordos	CN	PPL	20	Inner Mongolia	1506	Ordos Shi
+71137	Sanaa	YE	PPLC	26	Amanat Alasimah		
+2422465	Conakry	GN	PPLC	04	Conakry	8335012	Conakry Special Zone
+3981609	Tijuana	MX	PPLA2	02	Baja California	004	Tijuana
+1176734	Hyderabad	PK	PPLA2	05	Sindh	1176733	Hyderabad District
+276781	Beirut	LB	PPLC	04	Beyrouth		
+1625084	Tangerang	ID	PPL	33	Banten	3671	Kota Tangerang
+1797121	Jieyang	CN	PPLA2	30	Guangdong	4452	Jieyang Shi
+2036502	Jilin	CN	PPLA2	05	Jilin	2202	Jilin Shi
+683506	Bucharest	RO	PPLC	10	București	179132	Municipiul Bucureşti
+2422488	Camayenne	GN	PPL	04	Conakry		
+195272	Kakamega	KE	PPLA	20	Kakamega County		
+1800146	Nanchong	CN	PPLA2	32	Sichuan	5113	Nanchong Shi
+1668355	Tainan	TW	PPLA2	04	Taiwan	TNN	Tainan
+2037799	Datong	CN	PPL	24	Shanxi	1402	Datong Shi
+2335727	Kaduna	NG	PPLA	23	Kaduna State	19009	Kaduna North
+365137	Omdurman	SD	PPL	29	Khartoum		
+1715348	Davao	PH	PPLA	11	Davao Region	25	Province of Davao del Sur
+2911298	Hamburg	DE	PPLA	04	Hamburg	00	
+1254661	Thāne	IN	PPL	16	Maharashtra	517	Thane
+3526683	Iztapalapa	MX	PPL	09	Mexico City	007	Iztapalapa
+3904906	Santa Cruz de la Sierra	BO	PPLA	08	Santa Cruz Department		
+1253573	Vadodara	IN	PPL	09	Gujarat	486	Vadodara
+325363	Adana	TR	PPLA	81	Adana		
+1799629	Nanyang	CN	PPLA2	09	Henan	4113	Nanyang Shi
+292968	Abu Dhabi	AE	PPLC	01	Abu Dhabi	101	Abu Dhabi Municipality
+292672	Sharjah	AE	PPLA	06	Sharjah		
+1275841	Bhopal	IN	PPLA	35	Madhya Pradesh	444	Bhopāl
+1806299	Jiangmen	CN	PPLA2	30	Guangdong	4407	Jiangmen Shi
+316541	Diyarbakır	TR	PPLA	21	Diyarbakır Province		
+2347283	Benin City	NG	PPLA	37	Edo State	12012	Oredo
+1815251	Jiangyin	CN	PPLA3	04	Jiangsu	3202	Wuxi Shi
+1810845	Fuyang	CN	PPLA2	01	Anhui	3412	Fuyang Shi
+6077243	Montréal	CA	PPLA2	10	Quebec	06	Montréal
+11838258	Bayan Nur	CN	PPL	20	Inner Mongolia	1508	Bayannur Shi
+3633009	Maracaibo	VE	PPLA	23	Zulia	2313	Municipio Maracaibo
+1815395	Chaozhou	CN	PPLA2	30	Guangdong	4451	Chaozhou Shi
+625144	Minsk	BY	PPLC	04	Minsk City		
+3054643	Budapest	HU	PPLC	05	Budapest		
+1797945	Qingyuan	CN	PPLA2	30	Guangdong	4418	Qingyuan Shi
+1793724	Tai’an	CN	PPLA2	25	Shandong	3709	Tai’an Shi
+1258393	Rasapūdipalem	IN	PPL	02	Andhra Pradesh	544	Vishākhapatnam
+7626690	Pimpri-Chinchwad	IN	PPL	16	Maharashtra	521	Pune Division
+1720151	Caloocan	PH	PPLA2	NCR	National Capital Region	137500000	Northern Manila District
+756135	Warsaw	PL	PPLC	78	Mazovia	1465	Warszawa
+953781	Soweto	ZA	PPL	06	Gauteng	JHB	City of Johannesburg Metropolitan Municipality
+3521081	Puebla	MX	PPLA	21	Puebla	114	Puebla
+2761369	Vienna	AT	PPLC	09	Vienna	900	Wien Stadt
+3128760	Barcelona	ES	PPLA	56	Catalonia	B	Província de Barcelona
+1260086	Patna	IN	PPLA	34	Bihar	230	Patna
+99072	Mosul	IQ	PPLA	15	Nineveh	9166649	Mosul
+12165956	Kallakurichi	IN	PPLA2	25	Tamil Nadu	729	Kallakurichi district
+232422	Kampala	UG	PPLC	C	Central Region	37	Kampala District
+1788852	Xining	CN	PPLA	06	Qinghai	6301	Xining Shi
+7283386	Changshu	CN	PPLA3	04	Jiangsu	3205	Suzhou Shi
+1633070	Palembang	ID	PPLA	32	South Sumatra	1671	Kota Palembang
+1807681	Huainan	CN	PPL	01	Anhui	3404	Huainan Shi
+2538475	Rabat	MA	PPLC	04	Rabat-Salé-Kénitra	421	Rabat
+1627896	Semarang	ID	PPLA	07	Central Java	3374	Kota Semarang
+3390760	Recife	BR	PPLA	30	Pernambuco	2611606	Recife
+5308655	Phoenix	US	PPLA	AZ	Arizona	013	Maricopa County
+1793743	Suzhou	CN	PPLA2	01	Anhui	3413	Suzhou Shi
+3529612	Ecatepec de Morelos	MX	PPLA2	15	México	033	Ecatepec de Morelos
+1802206	Lu’an	CN	PPLA2	01	Anhui	3415	Lu’an Shi
+3625549	Valencia	VE	PPLA	07	Carabobo	0814	Municipio Valencia
+1264728	Ludhiana	IN	PPL	23	Punjab	041	Ludhiana
+1787746	Yancheng	CN	PPLA2	04	Jiangsu	3209	Yancheng Shi
+1496747	Novosibirsk	RU	PPLA	53	Novosibirsk Oblast	1496742	Novosibirskiy Rayon
+95446	Erbil	IQ	PPLA	11	Erbil	95444	Arbil
+1863967	Fukuoka	JP	PPLA	07	Fukuoka	1863955	Fukuoka-shi
+1793505	Taizhou	CN	PPLA3	04	Jiangsu	3212	Taizhou Shi
+2037860	Daqing	CN	PPLA2	08	Heilongjiang	2306	Daqing Shi
+1701668	Manila	PH	PPLC	NCR	National Capital Region	133900000	Capital District
+1791236	Wuhu	CN	PPLA2	01	Anhui	3402	Wuhu Shi
+3991164	Santiago de Querétaro	MX	PPLA	22	Querétaro	014	Querétaro
+1813325	Dazhou	CN	PPLA2	32	Sichuan	5117	Dazhou Shi
+1787227	Yangzhou	CN	PPL	04	Jiangsu	3210	Yangzhou Shi
+3998655	León de los Aldama	MX	PPLA2	11	Guanajuato	020	León
+104515	Makkah	SA	PPLA	14	Mecca Region		
+4560349	Philadelphia	US	PPLA2	PA	Pennsylvania	101	Philadelphia County
+1821306	Phnom Penh	KH	PPLC	22	Phnom Penh		
+1809498	Guilin	CN	PPLA2	16	Guangxi	4503	Guilin Shi
+170654	Damascus	SY	PPLC	13	Damascus Governorate		
+1167528	Quetta	PK	PPLA	02	Balochistan	1167527	Quetta District
+1784853	Zhaoqing	CN	PPLA2	30	Guangdong	4412	Zhaoqing Shi
+2326016	Onitsha	NG	PPLA2	25	Anambra	4017	Onitsha North
+1800627	Mianyang	CN	PPLA3	32	Sichuan	5107	Mianyang Shi
+418863	Isfahan	IR	PPLA	28	Isfahan		
+12358576	Wanzhou	CN	PPLA3	33	Chongqing	8739734	Chongqing
+890299	Harare	ZW	PPLC	10	Harare		
+2274895	Monrovia	LR	PPLC	14	Montserrado County		
+1798449	Putian	CN	PPLA2	07	Fujian	3503	Putian Shi
+1859642	Kawasaki	JP	PPLA2	19	Kanagawa	1859635	Kawasaki-shi
+1783934	Shangqiu	CN	PPL	09	Henan	4114	Shangqiu Shi
+3462377	Goiânia	BR	PPLA	29	Goiás	5208707	Goiânia
+2193733	Auckland	NZ	PPLA	E7	Auckland	076	Auckland
+4726206	San Antonio	US	PPLA2	TX	Texas	029	Bexar County
+1859171	Kobe	JP	PPLA	13	Hyōgo	1859161	Kōbe Shi
+2673730	Stockholm	SE	PPLC	26	Stockholm	0180	Stockholms Kommun
+4013708	Ciudad Juárez	MX	PPLA2	06	Chihuahua	037	Juárez
+1586203	Cần Thơ	VN	PPLA	92	Can Tho City	916	Quận Ninh Kiều
+1336135	Khulna	BD	PPLA	82	Khulna Division	4047	Khulna
+3405870	Belém	BR	PPLA	16	Pará	1501402	Belém
+1486209	Yekaterinburg	RU	PPLA	71	Sverdlovsk Oblast		
+3452925	Porto Alegre	BR	PPLA	23	Rio Grande do Sul	4314902	Porto Alegre
+1786657	Yinchuan	CN	PPLA	21	Ningxia	6401	Yinchuan Shi
+5125771	Manhattan	US	PPLA2	NY	New York	061	New York County
+1261731	Nashik	IN	PPLA2	16	Maharashtra	516	Nashik Division
+8400694	Taizhou	CN	PPLA2	02	Zhejiang	3310	Taizhou Shi
+3439389	Asunción	PY	PPLC	22	Asunción	0000	Asuncion
+1814870	Yiwu	CN	PPLA3	02	Zhejiang	3307	Jinhua Shi
+3979770	Zapopan	MX	PPLA2	14	Jalisco	120	Zapopan
+1835235	Daejeon	KR	PPLA	19	Daejeon		
+2078025	Adelaide	AU	PPLA	05	South Australia	40070	Adelaide
+1797353	Quanzhou	CN	PPLA2	07	Fujian	3505	Quanzhou Shi
+1264521	Madurai	IN	PPLA2	25	Tamil Nadu	623	Madurai
+1805528	Jinhua	CN	PPLA2	02	Zhejiang	3307	Jinhua Shi
+1857910	Kyoto	JP	PPLA	22	Kyoto	1857906	Kyōto Shi
+1806602	Cixi	CN	PPLA3	02	Zhejiang	3302	Ningbo Shi
+1791121	Changde	CN	PPLA3	11	Hunan	4307	Changde Shi
+1735161	Kuala Lumpur	MY	PPLC	14	Kuala Lumpur	0401	WP. Kuala Lumpur
+1804879	Kaifeng	CN	PPL	09	Henan	4102	Kaifeng Shi
+2038632	Anshan	CN	PPL	19	Liaoning	2103	Anshan Shi
+128747	Karaj	IR	PPLA	44	Alborz Province		
+1283240	Kathmandu	NP	PPLC	3	Bagmati Province	12095484	Kathmandu
+10942359	Baoji	CN	PPLA2	26	Shaanxi	6103	Baoji Shi
+1793771	Suqian	CN	PPLA2	04	Jiangsu	3213	Suqian Shi
+1803300	Liuzhou	CN	PPLA2	16	Guangxi	4502	Liuzhou Shi
+1254361	Tirunelveli	IN	PPLA2	25	Tamil Nadu	628	Tirunelveli Kattabo
+308464	Kayseri	TR	PPLA	38	Kayseri		
+706483	Kharkiv	UA	PPLA	07	Kharkivs’ka Oblast’	6312	Kharkiv Raion
+306571	Konya	TR	PPLA	71	Konya		
+1787331	Zhangjiagang	CN	PPLA3	04	Jiangsu	3205	Suzhou Shi
+1279259	Agra	IN	PPLA2	36	Uttar Pradesh	146	Āgra
+113646	Tabriz	IR	PPLA	33	East Azerbaijan		
+1622786	Makassar	ID	PPLA	38	South Sulawesi	7371	Kota Makassar
+1797658	Jinjiang	CN	PPLA3	07	Fujian	3505	Quanzhou Shi
+1271951	Faridabad	IN	PPLA2	10	Haryana	088	Faridabad District
+1816234	Bozhou	CN	PPLA2	01	Anhui	3416	Bozhou
+1797318	Qujing	CN	PPL	29	Yunnan	5303	Qujing Shi
+8581443	South Tangerang	ID	PPL	33	Banten	3674	Kota Tangerang Selatan
+5391811	San Diego	US	PPLA2	CA	California	073	San Diego County
+1784990	Zhanjiang	CN	PPLA2	30	Guangdong	4408	Zhanjiang Shi
+2037355	Fushun	CN	PPLA2	19	Liaoning	2104	Fushun Shi
+1841811	Gwangju	KR	PPLA	18	Gwangju		
+1258847	Rājkot	IN	PPL	09	Gujarat	476	Rājkot
+1801792	Luoyang	CN	PPLA2	09	Henan	4103	Luoyang Shi
+4005539	Guadalajara	MX	PPLA	14	Jalisco	039	Guadalajara
+5110266	The Bronx	US	PPLA2	NY	New York	005	Bronx County
+1802875	Guankou	CN	PPLA3	11	Hunan	4301	Changsha Shi
+1580240	Huế	VN	PPLA	46	Thừa Thiên Huế Province	474	Thành Phố Huế
+3173435	Milan	IT	PPLA	09	Lombardy	MI	Città metropolitana di Milano
+1262111	Najafgarh	IN	PPL	07	Delhi	097	South West Delhi
+2427123	N'Djamena	TD	PPLC	21	N’Djaména		
+1808963	Handan	CN	PPLA2	10	Hebei	1304	Handan Shi
+1183460	Bannu	PK	PPLA2	03	Khyber Pakhtunkhwa	1183459	Bannu District
+1786764	Yichang	CN	PPLA2	12	Hubei	4205	Yichangshi
+1070940	Antananarivo	MG	PPLC	11	Analamanga		
+1808198	Heze	CN	PPLA2	25	Shandong	3717	Heze Shi
+323777	Antalya	TR	PPLA	07	Antalya		
+2293521	Abobo	CI	PPL	93	Abidjan Autonomous District		
+1269300	Jamshedpur	IN	PPL	38	Jharkhand	357	Purba Singhbhum
+2232593	Douala	CM	PPLA	05	Littoral		
+99532	Basrah	IQ	PPLA	02	Basra	99534	Basrah District
+4684888	Dallas	US	PPLA2	TX	Texas	113	Dallas County
+6940394	Saitama	JP	PPLA	34	Saitama	1849187	Saitama-shi
+1270926	Gorakhpur	IN	PPL	10	Haryana	078	Fatehabad District
+2440485	Niamey	NE	PPLC	08	Niamey		
+8533133	Liupanshui	CN	PPL	18	Guizhou	5202	Lupanshui Shi
+1684308	Taguig	PH	PPLA3	NCR	National Capital Region	137600000	Southern Manila District
+1801180	Maoming	CN	PPLA2	30	Guangdong	4409	Maoming Shi
+5913490	Calgary	CA	PPL	01	Alberta	4806016	Calgary
+2210247	Tripoli	LY	PPLC	77	Tripoli		
+3946083	Callao	PE	PPLA	07	Callao	0701	Callao
+109223	Madinah	SA	PPLA	05	Medina Region		
+2220957	Yaoundé	CM	PPLC	11	Centre		
+1797551	Qinzhou	CN	PPLA2	16	Guangxi	4507	Qinzhou Shi
+1801934	Luohe	CN	PPLA2	09	Henan	4111	Luohe Shi
+1790587	Xiangyang	CN	PPLA2	12	Hubei	4206	Xiangyang
+1806408	Yangjiang	CN	PPLA2	30	Guangdong	4417	Yangjiang Shi
+1786760	Yixing	CN	PPLA3	04	Jiangsu	3202	Wuxi Shi
+1259652	Pimpri	IN	PPL	16	Maharashtra	521	Pune Division
+1583992	Da Nang	VN	PPLA	48	Da Nang City		
+250441	Amman	JO	PPLC	16	Amman		
+1723510	Budta	PH	PPL	14	Autonomous Region in Muslim Mindanao	MGN	Maguindanao del Norte
+792680	Belgrade	RS	PPLC	SE	Central Serbia	0	Belgrade
+1587923	Biên Hòa	VN	PPLA	75	Dong Nai	731	Thành Phố Biên Hòa
+3441575	Montevideo	UY	PPLC	10	Montevideo Department	02	Municipio B
+1788046	Xuchang	CN	PPLA2	09	Henan	4110	Xuchang Shi
+1268295	Kalyān	IN	PPL	16	Maharashtra	517	Thane
+1783745	Zigong	CN	PPL	32	Sichuan	5103	Zigong Shi
+2867714	Munich	DE	PPLA	02	Bavaria	091	Upper Bavaria
+520555	Nizhniy Novgorod	RU	PPLA	51	Nizhny Novgorod Oblast		
+1642548	Jepara	ID	PPLA2	07	Central Java	3320	Kabupaten Jepara
+1040652	Maputo	MZ	PPLC	11	Maputo City		
+10630003	Xuzhou	CN	PPLA2	04	Jiangsu	3203	Xuzhou
+110336	Dammam	SA	PPLA	06	Eastern Province		
+268743	Ra’s Bayrūt	LB	PPLX	04	Beyrouth		
+1799491	Neijiang	CN	PPLA3	32	Sichuan	5110	Neijiang Shi
+115019	Shiraz	IR	PPLA	07	Fars	449583	Shahrestān-e Shīrāz
+1808316	Heshan	CN	PPLA2	11	Hunan	4309	Yiyang Shi
+1272423	Dombivali	IN	PPL	16	Maharashtra	517	Thane
+214481	Kananga	CD	PPLA	23	Kasai-Central	01	Kananga City
+551487	Kazan	RU	PPLA	73	Tatarstan Republic	862913	Gorodskoy Okrug Kazan’
+1805518	Jining	CN	PPL	25	Shandong	3708	Jining Shi
+3648522	Barquisimeto	VE	PPLA	13	Lara	1303	Municipio Iribarren
+349076	Shubrā al Khaymah	EG	PPLA2	12	Qalyubia		
+3718426	Port-au-Prince	HT	PPLC	11	Ouest	3718425	Arrondissement de Port-au-Prince
+1788534	Xinyang	CN	PPL	09	Henan	4107	Xinxiang Shi
+1803834	Liaocheng	CN	PPLA2	25	Shandong	3715	Liaocheng Shi
+10942283	Jinzhong	CN	PPLA2	24	Shanxi	1407	Jinzhong Shi
+1263214	Meerut	IN	PPL	36	Uttar Pradesh	138	Meerut
+1253133	Virār	IN	PPL	16	Maharashtra	665	Palghar
+1261162	Nowrangapur	IN	PPLA2	21	Odisha	397	Nabarangpur
+94824	Karbala	IQ	PPLA	12	Karbala	94822	Kerbala District
+1808956	Changzhi	CN	PPLA2	24	Shanxi	1404	Changzhi Shi
+1792892	Tianshui	CN	PPLA3	15	Gansu	6205	Tianshui Shi
+186301	Mombasa	KE	PPLA	37	Mombasa County		
+1311874	Mandalay	MM	PPLA	08	Mandalay Region	MMR010D001	Mandalay District
+1255634	Srinagar	IN	PPLA	12	Jammu and Kashmir	010	Srīnagar
+3689147	Barranquilla	CO	PPLA	04	Atlántico	08001	Barranquilla
+1508291	Chelyabinsk	RU	PPLA	13	Chelyabinsk	1535932	Chelyabinskiy Gorodskoy Okrug
+3523349	Mérida	MX	PPLA	31	Yucatán	050	Mérida
+1862415	Hiroshima	JP	PPLA	11	Hiroshima	1862412	Hiroshima-shi
+3492914	Santiago de los Caballeros	DO	PPLA	25	Santiago Province	2501	Santiago de los Caballeros
+1518980	Shymkent	KZ	PPLA	1537272	Shymkent		
+1791636	Weinan	CN	PPLA2	26	Shaanxi	6105	Weinan Shi
+1271308	Ghāziābād	IN	PPLA2	36	Uttar Pradesh	140	Ghāziābād
+1039854	Matola	MZ	PPLA	04	Maputo Province		
+1272979	Dhanbad	IN	PPLA2	38	Jharkhand	354	Dhānbād
+12747064	Hong Kong Island	HK	PPLX	00			
+2548885	Fes	MA	PPLA	03	Fès-Meknès	231	Fes
+1835553	Suwon	KR	PPLA	13	Gyeonggi-do	31010	Suwon-si
+3514674	Gustavo Adolfo Madero	MX	PPL	09	Mexico City	005	Gustavo A. Madero
+2377450	Nouakchott	MR	PPLC				
+212730	Kisangani	CD	PPLA	30	Tshopo	01	Ville de Kisangani
+1805953	Jiaxing	CN	PPLA2	02	Zhejiang	3304	Jiaxing Shi
+1278149	Aurangabad	IN	PPLA2	16	Maharashtra	515	Aurangabad
+1496153	Omsk	RU	PPLA	54	Omsk Oblast		
+3461786	Guarulhos	BR	PPL	27	São Paulo	3518800	Guarulhos
+1624917	Bandar Lampung	ID	PPLA	15	Lampung	1871	Kota Bandar Lampung
+3067696	Prague	CZ	PPLC	52	Prague		
+1253405	Varanasi	IN	PPL	36	Uttar Pradesh	197	Vārānasi
+6295587	Batam	ID	PPL	37	Riau		
+1805179	Jiujiang	CN	PPLA2	03	Jiangxi	3604	Jiujiang Shi
+499099	Samara	RU	PPLA	65	Samara Oblast		
+2353151	Aba	NG	PPLA2	45	Abia State	1002	Aba South
+1278710	Amritsar	IN	PPL	23	Punjab	049	Amritsar
+2655603	Birmingham	GB	PPLA2	ENG	England	A7	City and Borough of Birmingham
+2618425	Copenhagen	DK	PPLC	17	Capital Region	101	København
+727011	Sofia	BG	PPLC	42	Sofia-Capital	SOF46	Stolichna Obshtina
+1785294	Anyang	CN	PPLA2	09	Henan	4105	Anyang Shi
+616052	Yerevan	AM	PPLC	11	Yerevan		
+13405906	Luohu District	CN	PPLX	30	Guangdong	4403	Shenzhen
+1253184	Vijayawada	IN	PPL	02	Andhra Pradesh	749	NTR
+1816373	Bijie	CN	PPLA2	18	Guizhou	5205	Bijie Diqu
+3995465	Monterrey	MX	PPLA	19	Nuevo León	039	Monterrey
+202061	Kigali	RW	PPLC	12	Kigali	11	Nyarugenge District
+501175	Rostov-na-Donu	RU	PPLA	61	Rostov		
+1783763	Zhuzhou	CN	PPLA2	11	Hunan	4302	Zhuzhou Shi
+1648473	Bogor	ID	PPL	30	West Java	3271	Kota Bogor
+1978681	Malingao	PH	PPL	12	Soccsksargen	57	Cotabato
+2244322	Touba	SN	PPL	03	Diourbel Region		
+479561	Ufa	RU	PPLA	08	Bashkortostan Republic		
+1258526	Ranchi	IN	PPLA	38	Jharkhand	364	Rānchī
+587084	Baku	AZ	PPLC	09	Baki		
+1787858	Shangrao	CN	PPLA2	03	Jiangxi	3611	Shangrao Shi
+927967	Lilongwe	MW	PPLC	C	Central Region	11	Lilongwe District
+1807700	Huaibei	CN	PPLA2	01	Anhui	3406	Huaibei Shi
+2331447	Maiduguri	NG	PPLA	27	Borno State	124	Maiduguri
+1800818	Meishan	CN	PPLA2	32	Sichuan	5114	Meishan Shi
+152224	Mwanza	TZ	PPLA	12	Mwanza	1903	Nyamagana District
+2111149	Sendai	JP	PPLA	24	Miyagi	2111147	Sendai Shi
+1833747	Ulsan	KR	PPLA	21	Ulsan		
+1502026	Krasnoyarsk	RU	PPLA	91	Krasnoyarsk Krai		
+1810820	Fuzhou	CN	PPLA2	03	Jiangxi	3610	Fuzhou Shi
+1809532	Guigang	CN	PPLA2	16	Guangxi	4508	Guigang Shi
+1631761	Pekanbaru	ID	PPLA	37	Riau	1471	Kota Pekanbaru
+3143244	Oslo	NO	PPLC	12	Oslo	0301	Oslo
+1269633	Jabalpur	IN	PPL	35	Madhya Pradesh	451	Jabalpur
+2337639	Ilorin	NG	PPLA	30	Kwara State	24006	Ilorin East
+415189	Aden	YE	PPLA	02	Aden	2407	Craiter
+3530589	Ciudad Nezahualcoyotl	MX	PPL	15	México	058	Ciudad Nezahualcóyotl
+1808370	Hengyang	CN	PPL	11	Hunan	4304	Hengyang Shi
+1278994	Prayagraj	IN	PPL	36	Uttar Pradesh	175	Prayagraj
+1253102	Visakhapatnam	IN	PPLA2	02	Andhra Pradesh	544	Vishākhapatnam
+1842485	Goyang-si	KR	PPLA2	13	Gyeonggi-do	31100	Goyang-si
+1785781	Yulin	CN	PPLA3	16	Guangxi	4509	Yulin Shi
+1268865	Jodhpur	IN	PPL	24	Rajasthan	113	Jodhpur
+1270583	Gwalior	IN	PPL	35	Madhya Pradesh	421	Gwalior
+1805540	Jingzhou	CN	PPLA2	12	Hubei	4210	Jingzhou Shi
+964420	Gqeberha	ZA	PPLA2	05	Eastern Cape	NMA	Nelson Mandela Bay Metropolitan Municipality
+611717	Tbilisi	GE	PPLC	51	Tbilisi		
+472045	Voronezh	RU	PPLA	86	Voronezh Oblast		
+1788572	Xinxiang	CN	PPLA2	09	Henan	4107	Xinxiang Shi
+1786746	Yichun	CN	PPLA2	03	Jiangxi	3609	Yichun Shi
+2335953	Jos	NG	PPLA	49	Plateau State	32005	Jos North
+2322911	Sokoto	NG	PPLA	51	Sokoto	616	Sokoto North
+2530335	Tangier	MA	PPLA	01	Tanger-Tetouan-Al Hoceima	511	Tanger-Assilah
+1254745	Teni	IN	PPLX	25	Tamil Nadu	624	Theni
+1790353	Xianyang	CN	PPLA3	26	Shaanxi	6104	Xianyang Shi
+3996069	Mexicali	MX	PPLA	02	Baja California	002	Mexicali
+2255414	Pointe-Noire	CG	PPLA	15	Pointe-Noire		
+3395981	Maceió	BR	PPLA	02	Alagoas	2704302	Maceió
+3467865	Campinas	BR	PPL	27	São Paulo	3509502	Campinas
+1796556	Sanya	CN	PPLA2	31	Hainan	4602	Sanya Shi
+1185188	Rangpur	BD	PPLA	87	Rangpur Division	5585	Rangpur
+94787	Kirkuk	IQ	PPLA	13	Kirkuk	94786	Kirkuk District
+1185186	Comilla	BD	PPL	84	Chittagong	2019	Cumilla
+1795874	Shaoguan	CN	PPLA2	30	Guangdong	4402	Shaoguan Shi
+1270396	Howrah	IN	PPL	28	West Bengal	341	Hāora
+1258980	Raipur	IN	PPLA	37	Chhattisgarh	410	Raipur
+1846326	Changwon	KR	PPLA	20	Gyeongsangnam-do	38110	Changwon-si
+1802276	Longyan	CN	PPLA2	07	Fujian	3508	Longyan Shi
+2964574	Dublin	IE	PPLC	L	Leinster	33	Dublin City
+1254388	Tiruchirappalli	IN	PPL	25	Tamil Nadu	614	Tiruchirappalli
+1786217	Yongzhou	CN	PPLA2	11	Hunan	4311	Yongzhou
+2800866	Brussels	BE	PPLC	BRU	Brussels Capital	BRU	Bruxelles-Capitale
+1679432	Zamboanga	PH	PPLA2	09	Zamboanga Peninsula	66	Province of Zamboanga del Sur
+6094817	Ottawa	CA	PPLC	08	Ontario	3506	Ottawa
+1806535	Huzhou	CN	PPLA2	02	Zhejiang	3305	Huzhou Shi
+698740	Odesa	UA	PPLA	17	Odesa	5110	Odeskyi Raion
+472757	Volgograd	RU	PPLA	84	Volgograd Oblast		
+379251	Khartoum North	SD	PPL	29	Khartoum		
+5946768	Edmonton	CA	PPLA	01	Alberta	4811061	Edmonton
+1803936	Wuwei	CN	PPLA2	15	Gansu	6206	Wuwei Shi
+4160021	Jacksonville	US	PPLA2	FL	Florida	031	Duval County
+3947322	Arequipa	PE	PPLA	04	Arequipa	0401	Provincia de Arequipa
+4691930	Fort Worth	US	PPLA2	TX	Texas	439	Tarrant County
+1808857	Hanzhong	CN	PPLA2	26	Shaanxi	6107	Hanzhong Shi
+7576887	Hezhou	CN	PPLA2	16	Guangxi	4511	Hezhou Shi
+1266049	Kota	IN	PPL	24	Rajasthan	127	Kota
+7602670	Zhu Cheng City	CN	PPLA3	25	Shandong	3707	Weifang Shi
+6943660	Shivaji Nagar	IN	PPLX	16	Maharashtra	521	Pune Division
+1812101	Dongying	CN	PPLA2	25	Shandong	3705	Dongying Shi
+1801640	Luzhou	CN	PPLA2	32	Sichuan	5105	Luzhou Shi
+5392171	San Jose	US	PPLA2	CA	California	085	Santa Clara County
+1256436	Sholapur	IN	PPL	16	Maharashtra	526	Solapur
+2542997	Marrakesh	MA	PPLA	07	Marrakesh-Safi	351	Marrakech
+3598132	Guatemala City	GT	PPLC	07	Guatemala	101	Municipio de Guatemala
+1800779	Meizhou	CN	PPLA2	30	Guangdong	4414	Meizhou Shi
+1927639	Yueyang	CN	PPL	11	Hunan	4306	Yueyang Shi
+1804591	Laiwu	CN	PPLA3	25	Shandong	3701	Jinan Shi
+2038300	Benxi	CN	PPL	19	Liaoning	2105	Benxi Shi
+511196	Perm	RU	PPLA	90	Perm Krai		
+2317765	Zaria	NG	PPL	23	Kaduna State	19019	Sabon Gari
+2113015	Chiba	JP	PPLA	04	Chiba	2113012	Chiba Shi
+1798827	Pingdingshan	CN	PPLA2	09	Henan	4104	Pingdingshan Shi
+3645528	Ciudad Guayana	VE	PPLA2	06	Bolívar	0701	Municipio Caroní
+1166000	Sargodha	PK	PPLA2	04	Punjab	1165999	Sargodha District
+4671654	Austin	US	PPLA	TX	Texas	453	Travis County
+3617763	Managua	NI	PPLC	10	Managua Department		
+1816440	Bengbu	CN	PPL	01	Anhui	3403	Bengbu Shi
+2537763	Salé	MA	PPL	04	Rabat-Salé-Kénitra	441	Sale
+281184	Jerusalem	IL	PPLA	06	Jerusalem		
+1274746	Chandigarh	IN	PPLA	05	Chandigarh	055	Chandigarh
+709930	Dnipro	UA	PPLA	04	Dnipropetrovsk	1202	Dnipro rural raion
+1717512	Cebu City	PH	PPLA	07	Central Visayas	21	Province of Cebu
+1796823	Sanhe	CN	PPLA3	10	Hebei	1310	Langfang Shi
+2886242	Köln	DE	PPLA2	07	North Rhine-Westphalia	053	Regierungsbezirk Köln
+1254348	Tiruppur	IN	PPL	25	Tamil Nadu	633	Tiruppur
+1271476	Guwahati	IN	PPL	03	Assam	322	Kamrup Metropolitan
+1790492	Xiangtan	CN	PPLA2	11	Hunan	4303	Xiangtan Shi
+1803567	Linfen	CN	PPL	24	Shanxi	1410	Linfen Shi
+1931681	Victoria	HK	PPL	HCW	Central and Western		
+1784642	Zhenjiang	CN	PPLA2	04	Jiangsu	3211	Zhenjiang Shi
+2343279	Enugu	NG	PPLA	47	Enugu State	14004	Enugu North
+3838583	Rosario	AR	PPLA2	21	Santa Fe	82084	Rosario Department
+101760	Sulţānah	SA	PPL	05	Medina Region		
+2036662	Huludao	CN	PPLA2	19	Liaoning	2114	Huludao Shi
+1269920	Hubballi	IN	PPL	19	Karnataka	562	Dharwad
+1859307	Kitakyushu	JP	PPLA2	07	Fukuoka	1859306	Kitakyushu-shi
+70225	Taiz	YE	PPLA	25	Ta‘izz	1520	Salh
+11790342	Setagaya	JP	PPLX	40	Tokyo	1852675	Setagaya-ku
+3489854	Kingston	JM	PPLC	17	Kingston		
+1281673	Baoshan	CN	PPLA2	29	Yunnan	5305	Baoshan Shi
+1797063	Rui’an	CN	PPL	02	Zhejiang	3303	Wenzhou Shi
+4014338	Chihuahua	MX	PPLA	06	Chihuahua	019	Chihuahua
+6611854	Nay Pyi Taw	MM	PPLC	18	Nay Pyi Taw	MMR018D002	Nay Pyi Taw (South)
+1262321	Mysuru	IN	PPLA2	19	Karnataka	577	Mysore
+3691175	Trujillo	PE	PPLA	13	La Libertad	1301	Provincia de Trujillo
+1257629	Salem	IN	PPL	25	Tamil Nadu	608	Salem
+3388368	São Luís	BR	PPLA	13	Maranhão	2111300	São Luís
+1897000	Seongnam-si	KR	PPL	13	Gyeonggi-do	31020	Seongnam-si
+3687238	Cartagena	CO	PPLA	35	Bolívar	13001	Cartagena de Indias
+1730501	Antipolo	PH	PPLA2	40	Calabarzon	53	Province of Rizal
+4509177	Columbus	US	PPLA	OH	Ohio	049	Franklin County
+1164909	Sialkot	PK	PPLA2	04	Punjab	1164908	Sialkot
+4460243	Charlotte	US	PPLA2	NC	North Carolina	119	Mecklenburg County
+1804609	Laibin	CN	PPLA2	16	Guangxi	4513	Laibin Shi
+2319133	Warri	NG	PPLA2	36	Delta	10024	Warri South
+3172394	Naples	IT	PPLA	04	Campania	NA	Napoli
+1633419	Padang	ID	PPLA	24	West Sumatra	1371	Kota Padang
+1790254	Xiaogan	CN	PPLA2	12	Hubei	4209	Xiaogan
+3467747	Campo Grande	BR	PPLA	11	Mato Grosso do Sul	5002704	Campo Grande
+1783683	Ziyang	CN	PPLA2	32	Sichuan	5120	Ziyang Shi
+2362344	Bobo-Dioulasso	BF	PPLA	09	Hauts-Bassins	51	Province du Houet
+1183880	Bahawalpur	PK	PPLA2	04	Punjab	1183876	Bahāwalpur District
+1797264	Quzhou	CN	PPL	02	Zhejiang	3308	Quzhou Shi
+931755	Blantyre	MW	PPLA	S	Southern Region	24	Blantyre District
+709717	Donetsk	UA	PPLA	05	Donetsk	1408	Donetskyi Raion
+100077	Abū Ghurayb	IQ	PPLA2	07	Baghdad	9166542	Abu Ghraib District
+119208	Qom	IR	PPLA	39	Qom Province		
+1528675	Bishkek	KG	PPLC	01	Bishkek		
+1785453	Zaozhuang	CN	PPL	25	Shandong	3704	Zaozhuang Shi
+542420	Krasnodar	RU	PPLA	38	Krasnodar Krai		
+3394023	Natal	BR	PPLA	22	Rio Grande do Norte	2408102	Natal
+1798654	Pingxiang	CN	PPLA2	03	Jiangxi	3603	Pingxiang Shi
+3531673	Cancún	MX	PPL	23	Quintana Roo	005	Benito Juárez
+4259418	Indianapolis	US	PPLA	IN	Indiana	097	Marion County
+1270642	Gurugram	IN	PPLA2	10	Haryana	086	Gurugram district
+1275817	Bhubaneswar	IN	PPLA	21	Odisha	386	Khordha
+1886762	Zhoushan	CN	PPLA3	02	Zhejiang	3309	Zhoushan Shi
+2035265	Qiqihar	CN	PPLA2	08	Heilongjiang	2302	Qiqihar Shi
+98463	Sulaymaniyah	IQ	PPLA	05	Sulaymaniyah	98464	Qaḑā’ as Sulaymānīyah
+2995469	Marseille	FR	PPLA	93	Provence-Alpes-Côte d'Azur	13	Bouches-du-Rhône
+1802940	Puning	CN	PPL	30	Guangdong	4452	Jieyang Shi
+2246678	Pikine	SN	PPL	01	Dakar		
+1275901	Bhiwandi	IN	PPL	16	Maharashtra	517	Thane
+954013	Soshanguve	ZA	PPL	06	Gauteng	TSH	City of Tshwane Metropolitan Municipality
+3386496	Teresina	BR	PPLA	20	Piauí	2211001	Teresina
+1789065	Ankang	CN	PPLA2	26	Shaanxi	6109	Ankang Shi
+1268782	Jalandhar	IN	PPL	23	Punjab	037	Jalandhar
+2747891	Rotterdam	NL	PPL	11	South Holland	0599	Rotterdam
+1804540	Langfang	CN	PPLA2	10	Hebei	1310	Langfang Shi
+1805987	Jiaozuo	CN	PPLA2	09	Henan	4108	Jiaozuo Shi
+12069922	Rohini	IN	PPLX	07	Delhi	091	North Delhi
+1791748	Wanxian	CN	PPLA3	33	Chongqing	8739734	Chongqing
+1799194	Guang’an	CN	PPLA2	32	Sichuan	5116	Guang’an Shi
+1732752	Johor Bahru	MY	PPLA	01	Johor	0102	Daerah Johor Baharu
+1845604	Cheongju-si	KR	PPLA	05	North Chungcheong	33010	Cheongju-si
+7290466	Pasig City	PH	PPLA2	NCR	National Capital Region	137400000	Eastern Manila District
+12501153	Kanayannur	IN	PPL	13	Kerala	595	Ernākulam
+3600949	Tegucigalpa	HN	PPLC	08	Francisco Morazán Department	0801	Distrito Central
+1838716	Bucheon-si	KR	PPL	13	Gyeonggi-do	31050	Bucheon-si
+1566166	Thanh Hóa	VN	PPLA	38	Thanh Hóa Province	380	Thành Phố Thanh Hóa
+3165524	Turin	IT	PPLA	12	Piedmont	TO	Torino
+1636722	Malang	ID	PPL	08	East Java	3573	Kota Malang
+292913	Al Ain City	AE	PPL	01	Abu Dhabi	102	Al Ain Municipality
+2399697	Libreville	GA	PPLC	01	Estuaire		
+498677	Saratov	RU	PPLA	67	Saratov Oblast	498661	Saratovskiy Rayon
+2028462	Ulan Bator	MN	PPLC	20	Ulaanbaatar		
+1791673	Weihai	CN	PPLA2	25	Shandong	3710	Weihai Shi
+1821940	Takeo	KH	PPLA	19	Takeo	2108	Krŏng Doun Kaev
+3919968	Cochabamba	BO	PPLA	02	Cochabamba		
+144448	Ahvaz	IR	PPLA	15	Khuzestan		
+1785412	Zhabei	CN	PPLX	23	Shanghai	12324204	Shanghai Municipality
+1788508	Xinyu	CN	PPLA2	03	Jiangxi	3605	Xinyu
+965301	Pietermaritzburg	ZA	PPLA	02	KwaZulu-Natal	DC22	uMgungundlovu District Municipality
+1786770	Yibin	CN	PPLA3	32	Sichuan	5115	Yibin Shi
+3522790	Naucalpan de Juárez	MX	PPLA2	15	México	057	Naucalpan de Juárez
+1771023	Kampung Baru Subang	MY	PPL	12	Selangor	1707	Petaling
+2290956	Bouaké	CI	PPLA	90	Vallée du Bandama District		
+1629001	Samarinda	ID	PPLA	14	East Kalimantan	6472	Kota Samarinda
+1793703	Taicang	CN	PPLA3	04	Jiangsu	3205	Suzhou Shi
+5391959	San Francisco	US	PPLA2	CA	California	075	City and County of San Francisco
+1853195	Sakai	JP	PPLA2	32	Osaka	1853167	Sakai Shi
+2509954	Valencia	ES	PPLA	60	Valencia	V	Província de València
+3456160	Nova Iguaçu	BR	PPLA2	21	Rio de Janeiro	3303500	Nova Iguaçu
+1815059	Chenzhou	CN	PPLA2	11	Hunan	4310	Prefecture of Chenzhou
+3464374	Duque de Caxias	BR	PPL	21	Rio de Janeiro	3301702	Duque de Caxias
+3397277	João Pessoa	BR	PPLA	17	Paraíba	2507507	João Pessoa
+217831	Bukavu	CD	PPLA	12	South Kivu	01	Bukavu
+3648559	Barcelona	VE	PPLA	02	Anzoátegui	0318	Municipio Simón Bolívar
+2389853	Bangui	CF	PPLC	18	Bangui	7731897	Bangui Sub-Prefecture
+4004898	Hermosillo	MX	PPLA	26	Sonora	030	Hermosillo
+1276014	Bhayandar	IN	PPL	16	Maharashtra	517	Thane
+4012176	Culiacán	MX	PPLA	25	Sinaloa	006	Culiacán
+1735158	Petaling Jaya	MY	PPLA2	12	Selangor	1707	Petaling
+304922	Malatya	TR	PPLA	44	Malatya		
+1817993	Anqing	CN	PPLA2	01	Anhui	3408	Anqing Shi
+3094802	Kraków	PL	PPLA	77	Lesser Poland	1261	Kraków
+2485926	Oran	DZ	PPLA	09	Oran		
+2409306	Freetown	SL	PPLC	04	Western Area		
+3601782	San Pedro Sula	HN	PPLA	06	Cortés Department	0501	San Pedro Sula
+1261809	Narela	IN	PPL	07	Delhi	091	North Delhi
+1788927	Xingtai	CN	PPLA2	10	Hebei	1305	Xingtai County
+1855431	Niigata	JP	PPLA	29	Niigata	1855427	Niigata Shi
+287286	Muscat	OM	PPLC	06	Muscat		
+250090	Zarqa	JO	PPLA	17	Zarqa		
+6955677	Çankaya	TR	PPL	68	Ankara	7732084	Çankaya
+1863289	Hamamatsu	JP	PPLA2	37	Shizuoka	1863288	Hamamatsu Shi
+922773	Kolwezi	CD	PPLA2	22	Lualaba	01	Kolwezi
+1562798	Vinh	VN	PPLA	40	Nghệ An Province	412	Thành Phố Vinh
+315202	Eskişehir	TR	PPLA	26	Eskişehir		
+1254163	Thiruvananthapuram	IN	PPLA	13	Kerala	601	Thiruvananthapuram
+1784841	Zhaotong	CN	PPL	29	Yunnan	5306	Zhaotong Shi
+6929460	Panzhihua	CN	PPLA2	32	Sichuan	5104	Panzhihua Shi
+1814757	Chuzhou	CN	PPLA2	01	Anhui	3411	Chuzhou Shi
+5809844	Seattle	US	PPLA2	WA	Washington	033	King County
+358619	Port Said	EG	PPLA	19	Port Said		
+3685533	Cúcuta	CO	PPLA	21	Norte de Santander Department	54001	Cúcuta
+169577	Homs	SY	PPLA	11	Homs		
+1788081	Xuancheng	CN	PPLA2	01	Anhui	3418	Xuancheng Shi
+74477	Ibb	YE	PPLA	23	Ibb Governorate	1118	Al Mashannah
+1033356	Nampula	MZ	PPLA	06	Nampula		
+1817720	Shangyu	CN	PPL	02	Zhejiang	3306	Shaoxing Shi
+425378	Bujumbura	BI	PPLA	24	Bujumbura Mairie	12237757	Mukaza
+1488754	Tyumen	RU	PPLA	78	Tyumen Oblast		
+315368	Erzurum	TR	PPLA	25	Erzurum		
+1817968	Anshun	CN	PPLA2	18	Guizhou	5204	Anshun Shi
+160196	Dodoma	TZ	PPLC	03	Dodoma	0105	Dodoma Urban District
+1185128	Rajshahi	BD	PPLA	83	Rajshahi Division	5081	Rajshahi
+1180281	Dera Ismail Khan	PK	PPLA2	03	Khyber Pakhtunkhwa	1180282	Dera Ismail Khan
+1790840	Wuzhou	CN	PPLA2	16	Guangxi	4504	Wuzhou Shi
+1734634	Ipoh	MY	PPLA	07	Perak	0906	Daerah Kinta
+1797595	Qinhuangdao	CN	PPLA2	10	Hebei	1303	Qinhuangdao Shi
+88319	Benghazi	LY	PPLA	69	Banghāzī		
+1279017	Alīgarh	IN	PPL	36	Uttar Pradesh	143	Alīgarh
+1816920	Shaoyang	CN	PPLA2	11	Hunan	4305	Shaoyang County
+6183235	Winnipeg	CA	PPLA	03	Manitoba		
+751324	Bağcılar	TR	PPL	34	Istanbul	7732460	Bağcılar
+8469289	Ōta	JP	PPLA2	40	Tokyo	1853655	Ōta-ku
+1514588	Andijon	UZ	PPLA	01	Andijan Region		
+1277013	Bareilly	IN	PPL	36	Uttar Pradesh	150	Bareilly
+107304	Buraydah	SA	PPLA	08	Al-Qassim Region		
+3449344	São Bernardo do Campo	BR	PPL	27	São Paulo	3548708	São Bernardo do Campo
+2036986	Hegang	CN	PPLA2	08	Heilongjiang	2304	Hegang Shi
+3995402	Morelia	MX	PPLA	16	Michoacán	053	Morelia
+456172	Riga	LV	PPLC	25	Riga	0010000	Rīga
+1624647	Tasikmalaya	ID	PPL	30	West Java	3278	Kota Tasikmalaya
+2759794	Amsterdam	NL	PPLC	07	North Holland	0363	Gemeente Amsterdam
+1721080	Cagayan de Oro	PH	PPLA2	10	Northern Mindanao	43	Province of Misamis Oriental
+1801620	Ma’anshan	CN	PPLA2	01	Anhui	3405	Ma’anshan Shi
+1732903	Shah Alam	MY	PPL	12	Selangor	1707	Petaling
+12324556	Shizuishan	CN	PPLA2	21	Ningxia	6402	Shizuishan Shi
+1858421	Kumamoto	JP	PPLA	21	Kumamoto	1858418	Kumamoto Shi
+2325200	Oyo	NG	PPLA2	32	Oyo State	31030	Oyo West
+3981254	Torreón	MX	PPLA2	07	Coahuila	035	Torreón
+1812961	Deyang	CN	PPLA2	32	Sichuan	5106	Deyang Shi
+2352947	Abeokuta	NG	PPLA	16	Ogun State	28002	Abeokuta South
+79415	Al Ḩudaydah	YE	PPLA	08	Al Hudaydah	1821	Al Hawak
+1787351	Yangquan	CN	PPLA2	24	Shanxi	1403	Yangquan Shi
+2350841	Akure	NG	PPLA	48	Ondo State	29006	Akure South
+3448636	São José dos Campos	BR	PPLA2	27	São Paulo	3549904	São José dos Campos
+5419384	Denver	US	PPLA	CO	Colorado	031	Denver County
+3455775	Osasco	BR	PPL	27	São Paulo	3534401	Osasco
+162183	Ashgabat	TM	PPLC	S	Ashgabat		
+3514663	Álvaro Obregón	MX	PPLX	09	Mexico City	010	Álvaro Obregón
+1865689	Aihara	JP	PPL	19	Kanagawa	1853293	Sagamihara-shi
+1004866	Evaton	ZA	PPL	06	Gauteng	DC42	Sedibeng District Municipality
+1645528	Denpasar	ID	PPLA	02	Bali	5171	Kota Denpasar
+1680102	Valenzuela	PH	PPLA3	NCR	National Capital Region	137500000	Northern Manila District
+1169607	Muzaffarābād	PK	PPLA	06	Azad Kashmir	1169606	Muzaffarabad District
+1854383	Okayama	JP	PPLA	31	Okayama	1854380	Okayama Shi
+3985606	San Luis Potosí	MX	PPLA	24	San Luis Potosí	028	San Luis Potosí
+4019233	Aguascalientes	MX	PPLA	01	Aguascalientes	001	Aguascalientes
+1713022	General Santos	PH	PPL	12	Soccsksargen	70	Province of South Cotabato
+1783873	Zhumadian	CN	PPLA2	09	Henan	4117	Zhumadian Shi
+1262801	Morādābād	IN	PPLA2	36	Uttar Pradesh	135	Morādābād
+11611609	Sagamihara	JP	PPLA2	19	Kanagawa	1853293	Sagamihara-shi
+6075357	Mississauga	CA	PPL	08	Ontario	3521	Peel
+702550	Lviv	UA	PPLA	15	Lviv	4606	Lvivskyi Raion
+1513157	Namangan	UZ	PPLA	06	Namangan		
+3451328	Ribeirão Preto	BR	PPLA2	27	São Paulo	3543402	Ribeirão Preto
+687700	Zaporizhzhya	UA	PPLA	26	Zaporizhzhia	2306	Zaporizhzhya Raion
+148730	Zanzibar	TZ	PPLA	25	Zanzibar Urban/West	5302	Mjini
+3988086	Saltillo	MX	PPLA	07	Coahuila	030	Saltillo
+173576	Latakia	SY	PPLA	02	Latakia		
+8504423	Subang Jaya	MY	PPLX	12	Selangor	1707	Petaling
+1252948	Warangal	IN	PPLA2	40	Telangana	686	Hanamkonda
+1694781	Paranaque City	PH	PPLA3	NCR	National Capital Region	137600000	Southern Manila District
+482283	Tolyatti	RU	PPL	65	Samara Oblast		
+3397838	Jaboatão	BR	PPLL	30	Pernambuco	2607901	Jaboatão dos Guararapes
+7874116	Santo Domingo Oeste	DO	PPL	37	Santo Domingo Province	3202	Santo Domingo Oeste
+8601412	Santo Domingo Este	DO	PPLA	37	Santo Domingo Province	3201	Santo Domingo Este
+1272866	Dhārāvi	IN	PPLX	16	Maharashtra	519	Mumbai
+1183105	Battagram	PK	PPLA2	03	Khyber Pakhtunkhwa	8224052	Battagram District
+359796	Suez	EG	PPLA	15	Suez		
+1815463	Changzhi	CN	PPL	24	Shanxi	1408	Yuncheng Shi
+2561668	Agadir	MA	PPLA	09	Souss-Massa	001	Agadir-Ida-ou-Tnan
+11071717	Edogawe	JP	PPLX	40	Tokyo	1864242	Edogawa Ku
+3191281	Sarajevo	BA	PPLC	01	Federation of B&H	3343737	Canton of Sarajevo
+1650527	Balikpapan	ID	PPLA2	14	East Kalimantan	6471	Kota Balikpapan
+10987897	Adachi	JP	PPLX	40	Tokyo	1865750	Adachi Ku
+2347470	Bauchi	NG	PPLA	46	Bauchi	5002	Bauchi
+1851717	Shizuoka	JP	PPLA	37	Shizuoka	1851714	Shizuoka Shi
+2464470	Tunis	TN	PPLC	36	Tunis Governorate		
+2033196	Zhangjiakou	CN	PPLA2	10	Hebei	1307	Zhangjiakou Shi
+1627549	Serang	ID	PPLA	33	Banten	3673	Kota Serang
+4140963	Washington	US	PPLC	DC	District of Columbia	001	
+4644585	Nashville	US	PPLA	TN	Tennessee	037	Davidson County
+2037346	Fuxin	CN	PPL	19	Liaoning	2109	Fuxin Shi
+107968	Ta’if	SA	PPL	14	Mecca Region		
+1796989	Changsha	CN	PPLA3	30	Guangdong	4407	Jiangmen Shi
+1807234	Huangshi	CN	PPLA2	12	Hubei	4202	Huangshi Shi
+2036113	Liaoyang	CN	PPL	19	Liaoning	2110	Liaoyang Shi
+8740157	Hlaingthaya	MM	PPL	17	Yangon	MMR013D001	Yangon (North)
+1052373	Beira	MZ	PPLA	05	Sofala		
+3447399	Sorocaba	BR	PPLA2	27	São Paulo	3552205	Sorocaba
+3104324	Zaragoza	ES	PPLA	52	Aragon	Z	Provincia de Zaragoza
+2510911	Sevilla	ES	PPLA	51	Andalusia	SE	Provincia de Sevilla
+1816269	Baise	CN	PPLA2	16	Guangxi	4510	Baise Shi
+1626801	Situbondo	ID	PPLA2	08	East Java	3512	Kabupaten Situbondo
+1816336	Binzhou	CN	PPLA2	25	Shandong	3716	Binzhou Shi
+4544349	Oklahoma City	US	PPLA	OK	Oklahoma	109	Oklahoma County
+1785738	Yuncheng	CN	PPLA2	24	Shanxi	1408	Yuncheng Shi
+1812955	Dezhou	CN	PPLA2	25	Shandong	3714	Dezhou Shi
+1221874	Dushanbe	TJ	PPLC	04	Dushanbe		
+2394819	Cotonou	BJ	PPLG	14	Littoral		
+5520993	El Paso	US	PPLA2	TX	Texas	141	El Paso County
+1270927	Gorakhpur	IN	PPL	36	Uttar Pradesh	188	Gorakhpur
+4005492	Guadalupe	MX	PPLA2	19	Nuevo León	026	Guadalupe
+3081368	Wrocław	PL	PPLA	72	Lower Silesia	0264	Wrocław
+1270668	Guntur	IN	PPL	02	Andhra Pradesh	548	Guntūr
+2334802	Katsina	NG	PPLA	24	Katsina State	421	Katsina
+1796669	Sanmenxia	CN	PPLA2	09	Henan		
+6642286	E’zhou	CN	PPLA2	12	Hubei	4211	Huanggang Shi
+353225	Madīnat an Naşr	EG	PPLX	11	Cairo		
+101628	Tabuk	SA	PPLA	19	Tabuk Region		
+911148	Kitwe	ZM	PPL	08	Copperbelt		
+894701	Bulawayo	ZW	PPLA	09	Bulawayo		
+2035715	Mudanjiang	CN	PPLA2	08	Heilongjiang	2310	Mudanjiang Shi
+3471872	Aracaju	BR	PPLA	28	Sergipe	2800308	Aracaju
+264371	Athens	GR	PPLC	ESYE31	Attica	99	Nomarchía Athínas
+3186886	Zagreb	HR	PPLC	21	Zagreb		
+1804153	Leshan	CN	PPL	32	Sichuan	5111	Leshan Shi
+3449701	Santo André	BR	PPL	27	São Paulo	3547809	Santo André
+6173331	Vancouver	CA	PPL	02	British Columbia	5915	Metro Vancouver Regional District
+9072919	Rizhao	CN	PPLA2	25	Shandong	3711	Rizhao Shi
+658225	Helsinki	FI	PPLC	01	Uusimaa	011	Helsinki sub-region
+1845759	Cheonan	KR	PPL	17	Chungcheongnam-do	34010	Cheonan-si
+1630789	Pontianak	ID	PPLA	11	West Kalimantan	6171	Kota Pontianak
+3533462	Acapulco de Juárez	MX	PPL	12	Guerrero	001	Acapulco de Juárez
+1650213	Banjarmasin	ID	PPLA2	12	South Kalimantan	6371	Kota Banjarmasin
+1259425	Puducherry	IN	PPLA	22	Puducherry	635	Puducherry
+1793900	Suining	CN	PPLA3	32	Sichuan	5109	Suining Shi
+5907364	Brampton	CA	PPL	08	Ontario	3521	Peel
+9181182	Puyang	CN	PPLA2	09	Henan	4109	Puyang Shi
+3667905	Soacha	CO	PPLA2	33	Cundinamarca	25754	Soacha
+4930956	Boston	US	PPLA	MA	Massachusetts	025	Suffolk County
+3515431	Tlalnepantla	MX	PPL	15	México	104	Tlalnepantla de Baz
+5746545	Portland	US	PPLA2	OR	Oregon	051	Multnomah County
+3981461	Tlaquepaque	MX	PPLA2	14	Jalisco	098	San Pedro Tlaquepaque
+2925533	Frankfurt am Main	DE	PPLA3	05	Hesse	064	Regierungsbezirk Darmstadt
+1821274	Macau	MO	PPLC	02			
+2523920	Palermo	IT	PPLA	15	Sicily	PA	Palermo
+554840	Izhevsk	RU	PPLA	80	Udmurtiya Republic		
+1248991	Colombo	LK	PPLC	36	Western Province	11	Colombo District
+3778045	Maturín	VE	PPLA	16	Monagas	1608	Municipio Maturín
+1278718	Amravati	IN	PPLA2	16	Maharashtra	503	Amravati Division
+4990729	Detroit	US	PPLA2	MI	Michigan	163	Wayne County
+3093133	Łódź	PL	PPLA	74	Łódź Voivodeship	1061	Łódź
+2325590	Osogbo	NG	PPLA	42	Osun State	30030	Osogbo
+1863905	Honchō	JP	PPLX	04	Chiba	1863903	Funabashi-shi
+1275665	Bikaner	IN	PPL	24	Rajasthan	101	Bīkāner
+6317344	Jaboatão dos Guararapes	BR	PPLA2	30	Pernambuco	2607901	Jaboatão dos Guararapes
+5506956	Las Vegas	US	PPLA2	NV	Nevada	003	Clark County
+4645421	New South Memphis	US	PPLX	TN	Tennessee	157	Shelby County
+1843847	Hwaseong-si	KR	PPL	13	Gyeonggi-do	31240	Hwaseong-si
+2165087	Gold Coast	AU	PPL	04	Queensland	33430	Gold Coast
+285839	Al Aḩmadī	KW	PPLA	04	Al Aḩmadī		
+3658666	Cuenca	EC	PPLA	02	Azuay	0101	Cuenca
+618426	Chisinau	MD	PPLC	57	Chișinău Municipality		
+922741	Likasi	CD	PPL	14	Haut-Katanga	06	Likasi
+1808770	Hebi	CN	PPLA2	09	Henan	4106	Hebi Shi
+204953	Tshikapa	CD	PPLA2	18	Kasai	01	Tshikapa City
+1273874	Kochi	IN	PPL	13	Kerala	595	Ernākulam
+4641239	Memphis	US	PPLA2	TN	Tennessee	157	Shelby County
+1805611	Jingmen	CN	PPLA2	12	Hubei	4208	Jingmen Shi
+1510853	Barnaul	RU	PPLA	04	Altai Krai	1535931	Barnaul Urban Okrug
+2037886	Dandong	CN	PPL	19	Liaoning	2106	Dandong Shi
+2825297	Stuttgart	DE	PPLA	01	Baden-Wurttemberg	081	Regierungsbezirk Stuttgart
+1845457	Jeonju	KR	PPLA	03	Jeollabuk-do	35010	Jeonju-si
+1275971	Bhilai	IN	PPL	37	Chhattisgarh	409	Durg
+901344	Ndola	ZM	PPLA	08	Copperbelt		
+3465624	Contagem	BR	PPL	15	Minas Gerais	3118601	Contagem
+479123	Ulyanovsk	RU	PPLA	81	Ulyanovsk	479105	Ulyanovskiy Rayon
+223817	Djibouti	DJ	PPLC	07	Djibouti		
+2648579	Glasgow	GB	PPLA2	SCT	Scotland	V2	Glasgow City
+4299276	Louisville	US	PPLA2	KY	Kentucky	111	Jefferson County
+2023469	Irkutsk	RU	PPLA	20	Irkutsk Oblast	2023464	Irkutskiy Rayon
+1846918	Ansan-si	KR	PPL	13	Gyeonggi-do	31090	Ansan-si
+360761	Al Mansurah	EG	PPLA	01	Dakahlia		
+128226	Kermanshah	IR	PPLA	13	Kermanshah Province		
+2934246	Düsseldorf	DE	PPLA	07	North Rhine-Westphalia	051	Düsseldorf District
+3463478	Feira de Santana	BR	PPL	05	Bahia	2910800	Feira de Santana
+3587902	Villa Nueva	GT	PPLA2	07	Guatemala	115	Municipio de Villa Nueva
+2022890	Khabarovsk	RU	PPLA	30	Khabarovsk	2022887	Khabarovskiy Rayon
+3465038	Cuiabá	BR	PPLA	14	Mato Grosso	5103403	Cuiabá
+161325	Arusha	TZ	PPLA	26	Arusha	0203	Arusha City
+1707174	Las Piñas	PH	PPLA3	NCR	National Capital Region	137600000	Southern Manila District
+3530139	Coyoacán	MX	PPL	09	Mexico City	003	Coyoacán
+468902	Yaroslavl	RU	PPLA	88	Yaroslavl Oblast		
+2711537	Göteborg	SE	PPLA	28	Västra Götaland	1480	Göteborgs stad
+1859730	Kawaguchi	JP	PPLA2	34	Saitama	1859726	Kawaguchi-shi
+13118225	Bukit Rahman Putra	MY	PPL	12	Selangor	1707	Petaling
+1642858	Jambi City	ID	PPLA	05	Jambi	1571	Kota Jambi
+106281	Ha'il	SA	PPLA	13	Ha'il Region		
+1020098	Benoni	ZA	PPL	06	Gauteng	EKU	Ekurhuleni Metropolitan Municipality
+2013348	Vladivostok	RU	PPLA	59	Primorye		
+3515001	Tuxtla	MX	PPLA	05	Chiapas	101	Tuxtla Gutiérrez
+703845	Kryvyy Rih	UA	PPLA2	04	Dnipropetrovsk	1206	Kryvyy Rih Raion
+3347762	Lubango	AO	PPLA	09	Huíla		
+1282898	Pokhara	NP	PPLA	4	Gandaki Pradesh	12095483	Kaski
+64021	Borama	SO	PPL	21	Awdal		
+532096	Makhachkala	RU	PPLA	17	Dagestan		
+1846898	Anyang-si	KR	PPL	13	Gyeonggi-do	31040	Anyang-si
+3348313	Huambo	AO	PPLA	08	Huambo		
+1216265	Samarkand	UZ	PPLA	10	Samarqand Region		
+1860827	Kagoshima	JP	PPLA	18	Kagoshima	1860823	Kagoshima Shi
+78754	Mukalla	YE	PPLA	04	Muhafazat Hadramaout	1929	Al Mukalla City
+118743	Rasht	IR	PPLA	08	Gilan Province		
+3430863	Mar del Plata	AR	PPLA2	01	Buenos Aires	06357	Partido de General Pueyrredón
+2928810	Essen	DE	PPLA3	07	North Rhine-Westphalia	051	Düsseldorf District
+360829	Al Maḩallah al Kubrá	EG	PPL	05	Gharbia		
+2514256	Málaga	ES	PPLA2	51	Andalusia	MA	Provincia de Málaga
+1646448	Cimahi	ID	PPL	30	West Java	3277	Kota Cimahi
+3520339	Reynosa	MX	PPLA2	28	Tamaulipas	032	Reynosa
+12382296	Thuận An	VN	PPLA2	79	Ho Chi Minh City (HCMC)	725	Thành Phố Thuận An
+2935517	Dortmund	DE	PPLA3	07	North Rhine-Westphalia	059	Regierungsbezirk Arnsberg
+11836117	Suginami	JP	PPLX	14	Ibaraki	7452800	Ishioka Shi
+3458449	Londrina	BR	PPLA2	18	Paraná	4113700	Londrina
+4347778	Baltimore	US	PPLA2	MD	Maryland	510	City of Baltimore
+1861321	Itabashi	JP	PPLX	40	Tokyo	1861322	Itabashi-ku
+3489297	New Kingston	JM	PPLX	08	Saint Andrew Parish	15017	New Kingston
+1732747	Pelentong	MY	PPL	01	Johor	0102	Daerah Johor Baharu
+3688465	Bucaramanga	CO	PPLA	26	Santander Department	68001	Bucaramanga
+3176219	Genoa	IT	PPLA	08	Liguria	GE	Provincia di Genova
+1863440	Hachiōji	JP	PPLA2	40	Tokyo	8304375	Hachiōji Shi
+1734759	Malacca	MY	PPLA	04	Melaka	0603	Melaka Tengah
+1572151	Nha Trang	VN	PPLA	56	Khanh Hoa	568	Thành Phố Nha Trang
+2056752	Khabarovsk Vtoroy	RU	PPLX	30	Khabarovsk		
+128234	Kerman	IR	PPLA	29	Kerman		
+121801	Orūmīyeh	IR	PPLA	01	West Azerbaijan		
+7627067	Bahçelievler	TR	PPL	34	Istanbul	7732457	Bahçelievler
+347497	Tanta	EG	PPLA	05	Gharbia		
+10063567	Iskandar Puteri	MY	PPL	01	Johor	0102	Daerah Johor Baharu
+1720681	Calamba	PH	PPLA	40	Calabarzon	33	Province of Laguna
+3515428	Tlalpan	MX	PPL	09	Mexico City	012	Tlalpan
+1140026	Herāt	AF	PPLA	11	Herat	2001	Herat District
+1489425	Tomsk	RU	PPLA	75	Tomsk Oblast	1489419	Tomskiy Rayon
+3459505	Juiz de Fora	BR	PPLA2	15	Minas Gerais	3136702	Juiz de Fora
+738377	Umraniye	TR	PPL	34	Istanbul	7732588	Ümraniye
+4951305	South Boston	US	PPLX	MA	Massachusetts	025	Suffolk County
+184622	Nakuru	KE	PPLA	39	Nakuru County		
+5969782	Hamilton	CA	PPL	08	Ontario	3525	Hamilton
+248946	Irbid	JO	PPLA	18	Irbid		
+2643123	Manchester	GB	PPLA2	ENG	England	I2	Manchester
+1736376	Kota Bharu	MY	PPLA	03	Kelantan	0304	Kota Bharu
+6159905	Surrey	CA	PPL	02	British Columbia	5915	Metro Vancouver Regional District
+2542715	Meknes	MA	PPLA2	03	Fès-Meknès	061	Meknes
+3875024	Puente Alto	CL	PPLA2	12	Santiago Metropolitan	132	Provincia de Cordillera
+369004	Nyala	SD	PPLA	49	Southern Darfur		
+515003	Orenburg	RU	PPLA	55	Orenburg Oblast		
+5454711	Albuquerque	US	PPLA2	NM	New Mexico	001	Bernalillo County
+343300	Asmara	ER	PPLC	05	Maekel	206	South Western Subregion
+3445831	Uberlândia	BR	PPL	15	Minas Gerais	3170206	Uberlândia
+5263045	Milwaukee	US	PPLA2	WI	Wisconsin	079	Milwaukee County
+1585330	Chợ Lớn	VN	PPLX	79	Ho Chi Minh City (HCMC)	775	Quận Sáu
+1877449	Hamhŭng	KP	PPLA	03	South Hamgyong		
+1503901	Kemerovo	RU	PPLA	29	Kuzbass		
+98854	Nasiriyah	IQ	PPLA	09	Dhi Qar	98855	Nassriya District
+1018725	Bloemfontein	ZA	PPLA	03	Free State	MAN	Mangaung Metropolitan Municipality
+2638077	Sheffield	GB	PPLA2	ENG	England	L9	Sheffield
+2935022	Dresden	DE	PPLA	13	Saxony	00	
+3536729	Santiago de Cuba	CU	PPLA	15	Santiago de Cuba Province	3406	Municipio de Santiago de Cuba
+3515807	Cuautitlán Izcalli	MX	PPL	15	México	121	Cuautitlán Izcalli
+3351663	Benguela	AO	PPLA	01	Benguela		
+3698350	Chiclayo	PE	PPLA	14	Lambayeque	1401	Provincia de Chiclayo
+1904564	Bình Thạnh	VN	PPLX	79	Ho Chi Minh City (HCMC)	769	Quận Hai
+1159301	Zahedan	IR	PPLA	04	Sistan and Baluchestan		
+1670029	Banqiao	TW	PPLA2	03	Taipei	TPQ	New Taipei City
+2243271	Cabinda	AO	PPLA	03	Cabinda		
+786714	Pristina	XK	PPLC	10097360	Pristina	20	Komuna e Prishtinës
+3662762	Porto Velho	BR	PPLA	24	Rondônia	1100205	Porto Velho
+3836873	San Miguel de Tucumán	AR	PPLA	24	Tucuman	90084	Departamento de Capital
+1735227	Kuantan	MY	PPLA	06	Pahang	0805	Kuantan
+694423	Sevastopol	UA	PPLA	20	Sevastopol City		
+2944388	Bremen	DE	PPLA	03	City state Bremen	00	
+6847550	Kota Kuala Muda	MY	PPL	02	Kedah	0204	Kuala Muda
+1735498	Sungai Petani	MY	PPL	02	Kedah	0204	Kuala Muda
+11209896	Kotō	JP	PPL	21	Kumamoto	1858418	Kumamoto Shi
+5318313	Tucson	US	PPLA2	AZ	Arizona	019	Pima County
+7795834	Selayang Baru Utara	MY	PPL	12	Selangor	1701	Gombak
+593116	Vilnius	LT	PPLC	65	Vilnius	13	Vilnius
+5350937	Fresno	US	PPLA2	CA	California	019	Fresno County
+154380	Mbeya	TZ	PPLA	09	Mbeya	1208	Mbeya City
+2540483	Oujda	MA	PPLA	02	Oriental	411	Oujda-Angad
+1496990	Novokuznetsk	RU	PPLA2	29	Kuzbass		
+500096	Ryazan’	RU	PPLA	62	Ryazan Oblast		
+304531	Mersin	TR	PPLA	32	Mersin		
+2644688	Leeds	GB	PPLA2	ENG	England	H3	City and Borough of Leeds
+3088171	Poznań	PL	PPLA	86	Greater Poland	3064	Poznań
+1732722	Pasir Gudang	MY	PPL	01	Johor	0102	Daerah Johor Baharu
+580497	Astrakhan	RU	PPLA	07	Astrakhan Oblast	824964	Gorodskoy Okrug Astrakhan’
+10943053	Nansana	UG	PPL	C	Central Region	96	Wakiso District
+1842943	Kimhae	KR	PPL	20	Gyeongsangnam-do	38070	Gimhae-si
+172955	Ar Raqqah	SY	PPLA	04	Raqqa		
+6325494	Québec	CA	PPLA	10	Quebec	03	Capitale-Nationale
+3827409	Cuauhtémoc	MX	PPL	09	Mexico City	015	Cuauhtémoc
+1862627	Himeji	JP	PPLA2	13	Hyōgo	1862625	Himeji Shi
+3680656	Ibagué	CO	PPLA	28	Tolima Department	73001	Ibagué
+2803138	Antwerpen	BE	PPL	VLG	Flanders	VAN	Provincie Antwerpen
+359783	Assiut	EG	PPLA	17	Asyut		
+132144	Hamadān	IR	PPLA	09	Hamadan Province		
+1625812	Surakarta	ID	PPL	07	Central Java	3372	Kota Surakarta
+3583361	San Salvador	SV	PPLC	10	San Salvador Department		
+298117	Van	TR	PPLA	65	Van		
+5389489	Sacramento	US	PPLA	CA	California	067	Sacramento County
+1565019	Thủ Đức	VN	PPLA2	79	Ho Chi Minh City (HCMC)	762	Quận Thủ Đức
+738329	Üsküdar	TR	PPL	34	Istanbul	7732589	Üsküdar
+511565	Penza	RU	PPLA	57	Penza Oblast		
+1138336	Kandahār	AF	PPLA	23	Kandahar	2401	Kandahar District
+1133616	Mazār-e Sharīf	AF	PPLA	30	Balkh	1601	Mazār-e Sharīf
+2996944	Lyon	FR	PPLA	84	Rhône-Alpes	69	Rhône
+3838233	Salta	AR	PPLA	17	Salta	66028	Departamento Capital
+3447779	Serra	BR	PPL	08	Espírito Santo	3205002	Serra
+747340	Esenler	TR	PPL	34	Istanbul	7732467	Esenler
+1568574	Qui Nhon	VN	PPLA	52	Gia Lai	548	Phu Cat District
+361320	Al Fayyum	EG	PPLA	04	Faiyum		
+1849053	Utsunomiya	JP	PPLA	38	Tochigi	1849052	Utsunomiya Shi
+4011743	Victoria de Durango	MX	PPL	10	Durango	005	Durango
+2267057	Lisbon	PT	PPLC	14	Lisbon	1106	Lisbon
+2861650	Nürnberg	DE	PPLA3	02	Bavaria	095	Regierungsbezirk Mittelfranken
+2910831	Hannover	DE	PPLA	06	Lower Saxony	00	
+2650225	Edinburgh	GB	PPLA	SCT	Scotland	U8	City of Edinburgh
+14256	Āzādshahr	IR	PPL	09	Hamadan Province		
+3396016	Macapá	BR	PPLA	03	Amapá	1600303	Macapá
+2972315	Toulouse	FR	PPLA	76	Occitanie	31	Upper Garonne
+949880	Thembisa	ZA	PPL	06	Gauteng	EKU	Ekurhuleni Metropolitan Municipality
+1926099	Matsuyama	JP	PPLA	05	Ehime	1857456	Matsuyama-shi
+3467693	Campos dos Goytacazes	BR	PPLA2	21	Rio de Janeiro	3301009	Campos dos Goytacazes
+4180439	Atlanta	US	PPLA	GA	Georgia	121	Fulton County
+6316406	Aparecida de Goiânia	BR	PPL	29	Goiás	5201405	Aparecida de Goiânia
+3523466	Heroica Matamoros	MX	PPL	28	Tamaulipas	022	Matamoros
+1703417	Makati City	PH	PPLA2	NCR	National Capital Region	137600000	Southern Manila District
+523750	Naberezhnyye Chelny	RU	PPLA2	73	Tatarstan Republic	480620	Tukayevskiy Rayon
+535121	Lipetsk	RU	PPLA	43	Lipetsk Oblast		
+2314705	Kikwit	CD	PPL	20	Kwilu	03	Kikwit
+3463237	Florianópolis	BR	PPLA	26	Santa Catarina	4205407	Florianópolis
+2155472	Newcastle	AU	PPLA2	02	New South Wales	15900	Newcastle
+1818446	Tuen Mun	HK	PPLA	NTM	Tuen Mun		
+548408	Kirov	RU	PPLA	33	Kirov Oblast	548394	Kirovo-Chepetskiy Rayon
+12750654	Mukim Pulai	MY	PPL	01	Johor	0102	Daerah Johor Baharu
+103630	Najrān	SA	PPLA	16	Najran Region		
+2879139	Leipzig	DE	PPLA3	13	Saxony	00	
+8504951	Kalininskiy	RU	PPLX	66	St.-Petersburg		
+2934691	Duisburg	DE	PPLA3	07	North Rhine-Westphalia	051	Düsseldorf District
+143127	Arāk	IR	PPLA	34	Markazi		
+3880980	Maipú	CL	PPL	12	Santiago Metropolitan	131	Provincia de Santiago
+627907	Homyel'	BY	PPLA	02	Homyel’ Voblasc’		
+610611	Aktobe	KZ	PPLA	04	Aktyubinskaya Oblast’	828331	Aktobe Gorodskaya Administratsiya
+1733432	Kota Kinabalu	MY	PPLA	16	Sabah	1206	Kota Kinabalu
+2591976	Talatona	AO	PPL	20	Luanda		
+1732724	Kampung Larkin Lama	MY	PPL	01	Johor	0102	Daerah Johor Baharu
+12514556	Kota Damansara	MY	PPL	12	Selangor	1707	Petaling
+3668605	Santa Marta	CO	PPLA	38	Magdalena Department	47001	Santa Marta
+1857553	Matsudo	JP	PPLA2	04	Chiba	1857552	Matsudo Shi
+1707267	Lapu-Lapu City	PH	PPLA3	07	Central Visayas	21	Province of Cebu
+609655	Karagandy	KZ	PPLA	12	Karaganda	1537266	Karaganda Gorodskaya Administratsiya
+2644210	Liverpool	GB	PPLA2	ENG	England	H8	Liverpool
+11837657	Ichikawa	JP	PPLX	04	Chiba	1861964	Ichikawa Shi
+1818920	Sha Tin	HK	PPLA	NST	Sha Tin		
+1862752	Higashiosaka	JP	PPLA2	32	Osaka	1862751	Higashiōsaka Shi
+569696	Cheboksary	RU	PPLA	16	Chuvash Republic	569698	Cheboksarskiy Rayon
+1839071	Pohang	KR	PPLA2	14	Gyeongsangbuk-do	37010	Pohang-si
+3674453	Montería	CO	PPLA	12	Córdoba	23001	Montería
+181032	Ruiru	KE	PPL	22	Kiambu County		
+3666304	Valledupar	CO	PPLA	10	Cesar Department	20001	Valledupar
+292932	Ajman	AE	PPLA	02	Ajman		
+377039	Port Sudan	SD	PPLA	36	Red Sea		
+3515302	Toluca	MX	PPLA	15	México	106	Toluca
+3532624	Ciudad López Mateos	MX	PPLA2	15	México	013	Atizapán de Zaragoza
+360890	Al Khuşūş	EG	PPLA2	12	Qalyubia		
+1846266	Jeju City	KR	PPLA	01	Jeju-do	39010	Jeju-si
+3099434	Gdańsk	PL	PPLA	82	Pomerania	2261	Gdańsk
+4164138	Miami	US	PPLA2	FL	Florida	086	Miami-Dade County
+5074472	Omaha	US	PPLA2	NE	Nebraska	055	Douglas County
+1855207	Nishinomiya	JP	PPLA2	13	Hyōgo	1855204	Nishinomiya Shi
+2593460	Masina	CD	PPL	06	Kinshasa	00	Kinshasa
+3693528	Piura	PE	PPLA	20	Piura	2001	Provincia de Piura
+1858311	Kurashiki	JP	PPLA2	31	Okayama	1858309	Kurashiki Shi
+1730737	Angeles City	PH	PPL	03	Central Luzon	50	Province of Pampanga
+333795	Jijiga	ET	PPLA	52	Somali		
+480562	Tula	RU	PPLA	76	Tula Oblast		
+98860	Najaf	IQ	PPLA	17	An Najaf	9166629	Kufa
+4487042	Raleigh	US	PPLA	NC	North Carolina	183	Wake County
+1710914	Imus	PH	PPLA3	40	Calabarzon	20	Province of Cavite
+3448639	São José do Rio Preto	BR	PPLA2	27	São Paulo	3549805	São José do Rio Preto
+1833788	Uijeongbu-si	KR	PPL	13	Gyeonggi-do	31030	Uijeongbu-si
+2654675	Bristol	GB	PPLA2	ENG	England	B7	City of Bristol
+1006984	East London	ZA	PPLA2	05	Eastern Cape	BUF	Buffalo City Metropolitan Municipality
+111822	Yazd	IR	PPLA	40	Yazd Province		
+57289	Hargeysa	SO	PPLA	20	Woqooyi Galbeed		
+1854487	Ōita	JP	PPLA	30	Oita	1854480	Ōita-shi
+3457381	Mauá	BR	PPLA2	27	São Paulo	3529401	Mauá
+1667905	Taoyuan	TW	PPLA2	04	Taiwan	TAO	Taoyuan
+198629	Eldoret	KE	PPLA	52	Uasin Gishu County		
+4393217	Kansas City	US	PPL	MO	Missouri	095	Jackson County
+554234	Kaliningrad	RU	PPLA	23	Kaliningrad Oblast	825118	Kaliningradskiy Gorodskoy Okrug
+785842	Skopje	MK	PPLC	F6	Grad Skopje		
+944385	Vereeniging	ZA	PPLA2	06	Gauteng	DC42	Sedibeng District Municipality
+2747373	The Hague	NL	PPLG	11	South Holland	0518	Gemeente Den Haag
+5367929	Long Beach	US	PPL	CA	California	037	Los Angeles County
+1711005	Iloilo	PH	PPLA2	06	Western Visayas	30	Province of Iloilo
+2513416	Murcia	ES	PPLA	31	Murcia	MU	Murcia
+5304391	Mesa	US	PPL	AZ	Arizona	013	Maricopa County
+6324729	Halifax	CA	PPLA	07	Nova Scotia	1209	Halifax Regional Municipality
+153220	Morogoro	TZ	PPLA	10	Morogoro	0505	Morogoro Urban
+1700925	Marikina City	PH	PPL	NCR	National Capital Region	137400000	Eastern Manila District
+2544571	Kenitra	MA	PPLA	04	Rabat-Salé-Kénitra	281	Kenitra Province
+288967	Seeb	OM	PPL	06	Muscat		
+700569	Mykolayiv	UA	PPLA	16	Mykolaiv	4806	Mykolayiv urban raion
+1863917	Fukuyama	JP	PPLA2	11	Hiroshima	1863914	Fukuyama Shi
+5139568	Staten Island	US	PPLA2	NY	New York	085	Richmond County
+3672486	Pereira	CO	PPLA	24	Risaralda Department	66001	Pereira
+4018390	Ciudad Apodaca	MX	PPLA2	19	Nuevo León	006	Apodaca
+3448877	São João de Meriti	BR	PPL	21	Rio de Janeiro	3305109	São João de Meriti
+3470142	Belford Roxo	BR	PPL	21	Rio de Janeiro	3300456	Belford Roxo
+1860243	Kanazawa	JP	PPLA	15	Ishikawa	1860240	Kanazawa-shi
+336014	Gonder	ET	PPL	46	Amhara		
+1701966	Mandaluyong City	PH	PPL	NCR	National Capital Region	137400000	Eastern Manila District
+3592519	Mixco	GT	PPLA2	07	Guatemala	108	Municipio de Mixco
+1562414	Vũng Tàu	VN	PPLA2	79	Ho Chi Minh City (HCMC)	747	Thành Phố Vũng Tàu
+3632998	Maracay	VE	PPLA	04	Aragua	0503	Municipio Girardot
+2294877	Tamale	GH	PPLA	06	Northern	811	Tamale
+1583518	Dĩ An	VN	PPLA2	79	Ho Chi Minh City (HCMC)	724	Thành Phố Dĩ An
+231165	Kira	UG	PPL	C	Central Region	96	Wakiso District
+355449	Esna	EG	PPL	23	Qena		
+3459712	Joinville	BR	PPL	26	Santa Catarina	4209102	Joinville
+170017	Ḩamāh	SY	PPLA	10	Hama		
+1568510	Rạch Giá	VN	PPLA	91	An Giang	899	Thành Phố Rạch Giá
+1865387	Amagasaki	JP	PPLA2	13	Hyōgo	1865383	Amagasaki Shi
+3651297	Santo Domingo de los Colorados	EC	PPLA	26	Santo Domingo de los Tsáchilas	2301	Santo Domingo
+163345	Ţarţūs	SY	PPLA	14	Tartus		
+7701384	Karabağlar	TR	PPL	35	İzmir Province	9543231	Karabağlar
+331180	Mek'ele	ET	PPLA	53	Tigray		
+330186	Nazrēt	ET	PPL	51	Oromiya		
+5417598	Colorado Springs	US	PPLA2	CO	Colorado	041	El Paso County
+3456283	Niterói	BR	PPL	21	Rio de Janeiro	3303302	Niterói
+3939459	Huancayo	PE	PPLA	12	Junin	1201	Provincia de Huancayo
+99347	Al Hillah	IQ	PPLA	06	Babil	99040	Al-Musayab District
+2312895	Mbandaka	CD	PPLA	02	Équateur	01	Mbandaka
+2239862	Malanje	AO	PPLA	12	Malanje	2239859	Malanje Municipality
+1873757	Namp’o	KP	PPLA	14	Nampo		
+4005867	Ciudad General Escobedo	MX	PPLA2	19	Nuevo León	021	General Escobedo
+1729564	Bacolod City	PH	PPLA2	06	Western Visayas	H3	Province of Negros Occidental
+4791259	Virginia Beach	US	PPLA2	VA	Virginia	810	City of Virginia Beach
+1701500	Mansilingan	PH	PPL	06	Western Visayas	H3	Province of Negros Occidental
+158597	Kahama	TZ	PPL	15	Shinyanga	1705	Kahama Town
+1675151	Hsinchu	TW	PPLA2	04	Taiwan	HSQ	Hsinchu
+8469284	Katsushika	JP	PPLA2	40	Tokyo	1859779	Katsushika Ku
+321836	Batman	TR	PPLA	76	Batman	7732202	Batman
+1636544	Manado	ID	PPLA	31	North Sulawesi	7171	Kota Manado
+326282	Warder	ET	PPL	52	Somali		
+1646511	Cilegon	ID	PPL	33	Banten	3672	Kota Cilegon
+449504	Eslamshahr	IR	PPLA2	26	Tehran	9533740	Shahrestān-e Eslāmshahr
+373303	Juba	SS	PPLC	01	Central Equatoria		
+8074174	Muratpaşa	TR	PPLA2	07	Antalya	9535335	Muratpaşa İlçesi
+1591527	Bắc Giang	VN	PPLA2	24	Bac Ninh	213	Thành phố Bắc Giang
+298333	Şanlıurfa	TR	PPLA	63	Şanlıurfa		
+538560	Kursk	RU	PPLA	41	Kursk Oblast		
+1573517	Nam Định	VN	PPLA	37	Ninh Binh	356	Thành Phố Nam Định
+2501152	Constantine	DZ	PPLA	04	Constantine		
+1017780	Boksburg	ZA	PPL	06	Gauteng	EKU	Ekurhuleni Metropolitan Municipality
+4006702	Ensenada	MX	PPLA2	02	Baja California	001	Ensenada
+315808	Elazığ	TR	PPLA	23	Elazığ	7732370	Elazig
+3459462	Jundiaí	BR	PPLA2	27	São Paulo	3525904	Jundiaí
+2057087	Kupang	ID	PPLA	18	East Nusa Tenggara	5371	Kota Kupang
+3514450	Xochimilco	MX	PPL	09	Mexico City	013	Xochimilco
+3728338	Carrefour	HT	PPLX	11	Ouest	3718425	Arrondissement de Port-au-Prince
+1715430	Dasmariñas	PH	PPLA3	40	Calabarzon	20	Province of Cavite
+2286304	Korhogo	CI	PPLA	87	Savanes District	11153169	Poro
+1864092	Fujisawa	JP	PPLA2	19	Kanagawa	1864091	Fujisawa Shi
+2374775	Bissau	GW	PPLC	11	Bissau		
+1734052	Sandakan	MY	PPL	16	Sabah	1218	Bahagian Sandakan
+1308465	Mawlamyine	MM	PPLA	13	Mon	MMR011D001	Mawlamyine District
+6050610	Laval	CA	PPL	10	Quebec	13	Laval
+2512989	Palma	ES	PPLA	07	Balearic Islands	PM	Illes Balears
+1869012	Sunch’ŏn	KP	PPLA3	15	South Pyongan	1869013	Sunch’ŏn-si
+7628416	Sultangazi	TR	PPL	34	Istanbul	8521536	Sultangazi
+3675443	Manizales	CO	PPLA	37	Caldas Department	17001	Manizales
+1841246	Masan	KR	PPL	18	Gwangju	24020	Seo-gu
+1586896	Buôn Ma Thuột	VN	PPLA	66	Dak Lak	643	Thành Phố Buôn Ma Thuột
+3407669	Ananindeua	BR	PPL	16	Pará	1500800	Ananindeua
+487846	Stavropol’	RU	PPLA	70	Stavropol Kray		
+3449433	Santos	BR	PPLA2	27	São Paulo	3548500	Santos
+1859924	Kashiwa	JP	PPLA2	04	Chiba	2112330	Kashiwa Shi
+293397	Tel Aviv	IL	PPLA	05	Tel Aviv		
+216281	Goma	CD	PPLA	11	North Kivu	01	Goma
+3688452	Buenaventura	CO	PPL	29	Valle del Cauca Department	76109	Buenaventura
+940909	Welkom	ZA	PPLA2	03	Free State	DC18	Lejweleputswa District Municipality
+1818953	Sham Shui Po	HK	PPLA	KSS	Sham Shui Po District		
+1857871	Machida	JP	PPLA2	40	Tokyo	1857869	Machida Shi
+3827407	Venustiano Carranza	MX	PPLX	09	Mexico City	017	Venustiano Carranza
+359493	Zagazig	EG	PPLA	14	Sharqia		
+1635882	Mataram	ID	PPLA	17	West Nusa Tenggara	5271	Kota Mataram
+361055	Ismailia	EG	PPLA	07	Ismailia		
+3941584	Cusco	PE	PPLA	08	Cuzco Department	0801	Provincia de Cusco
+3514783	Veracruz	MX	PPLA2	30	Veracruz	193	Veracruz
+7303419	East Jerusalem	PS	PPLX	WE	West Bank	7870654	Al Quds
+571476	Bryansk	RU	PPLA	10	Bryansk Oblast	571467	Bryanskiy Rayon
+741763	Maltepe	TR	PPL	34	Istanbul	7733238	Maltepe
+1734705	Kuala Terengganu	MY	PPLA	13	Terengganu	1505	Kuala Terengganu
+1849814	Toyota	JP	PPLA2	01	Aichi	1849809	Toyota-shi
+2313002	Matadi	CD	PPLA	08	Bas-Congo	01	Matadi
+109353	Al Kharj	SA	PPL	10	Riyadh Region		
+1818304	Wong Tai Sin	HK	PPLA	KWT	Wong Tai Sin District		
+13118244	Mandaluyong	PH	PPL	NCR	National Capital Region	137400000	Eastern Manila District
+3526617	Xalapa de Enríquez	MX	PPLA	30	Veracruz	087	Xalapa
+2591949	Cazenga	AO	PPL	20	Luanda		
+3060972	Bratislava	SK	PPLC	02	Bratislava Region		
+12557764	Taman Petaling	MY	PPL	14	Kuala Lumpur	0401	WP. Kuala Lumpur
+1852139	Shinagawa	JP	PPL	05	Ehime	6691622	Kamiukena-gun
+173811	Al Ḩasakah	SY	PPLA	01	Al-Hasakah		
+360502	Luxor	EG	PPLA	28	Luxor		
+6058560	London	CA	PPL	08	Ontario	3539	Middlesex County
+343137	Awasa	ET	PPLA	SI	Sidama Region	10376725	Awasa Zuria
+1049261	Chimoio	MZ	PPLA	10	Manica		
+2290486	Daloa	CI	PPLA	96	Sassandra-Marahoué		
+2234974	Bamenda	CM	PPLA	07	North-West		
+480060	Tver	RU	PPLA	77	Tver Oblast		
+1566319	Thái Nguyên	VN	PPLA	19	Thai Nguyen	164	Thành Phố Thái Nguyên
+3664980	Boa Vista	BR	PPLA	25	Roraima	1400100	Boa Vista
+3662574	Rio Branco	BR	PPLA	01	Acre	1200401	Rio Branco
+5378538	Oakland	US	PPLA2	CA	California	001	Alameda County
+1851100	Takamatsu	JP	PPLA	17	Kagawa	1851095	Takamatsu Shi
+1819607	Kowloon City	HK	PPL	KKC	Kowloon City		
+3183875	Tirana	AL	PPLC	50	Tirana	10944420	Bashkia Tiranë
+4568127	San Juan	PR	PPLC	127	San Juan	7268975	San Juan Antiguo Barrio
+1736309	Alor Setar	MY	PPLA	02	Kedah	0203	Daerah Kota Setar
+1694611	Pasay	PH	PPL	NCR	National Capital Region	137600000	Southern Manila District
+3522551	Nuevo Laredo	MX	PPL	28	Tamaulipas	027	Nuevo Laredo
+1849876	Toyama	JP	PPLA	42	Toyama	1849870	Toyama Shi
+2528910	Tétouan	MA	PPLA2	01	Tanger-Tetouan-Al Hoceima	571	Tetouan
+2657896	Zürich	CH	PPLA	ZH	Zurich	112	Bezirk Zürich
+1562820	Việt Trì	VN	PPLA	25	Phu Tho	227	Thành Phố Việt Trì
+3532497	Azcapotzalco	MX	PPL	09	Mexico City	002	Azcapotzalco
+4174757	Tampa	US	PPLA2	FL	Florida	057	Hillsborough County
+3456814	Montes Claros	BR	PPL	15	Minas Gerais	3143302	Montes Claros
+234179	Bunamwaya	UG	PPL	C	Central Region	96	Wakiso District
+532288	Magnitogorsk	RU	PPLA2	13	Chelyabinsk	825030	Magnitogorskiy Gorodskoy Okrug
+4553433	Tulsa	US	PPLA2	OK	Oklahoma	143	Tulsa County
+1818506	Tseung Kwan O	HK	PPL	NSK	Sai Kung District		
+3645532	Ciudad Bolívar	VE	PPLA	06	Bolívar	0705	Municipio Heres
+1762110	Kampung Kangkar Teberau	MY	PPL	01	Johor	0102	Daerah Johor Baharu
+2285853	Koumassi	CI	PPL	93	Abidjan Autonomous District		
+3985241	San Nicolás de los Garza	MX	PPL	19	Nuevo León	046	San Nicolás de los Garza
+2192362	Christchurch	NZ	PPLA	E9	Canterbury	060	Christchurch City
+2911285	Wandsbek	DE	PPLX	04	Hamburg	00	
+5037649	Minneapolis	US	PPLA2	MN	Minnesota	053	Hennepin County
+143083	Ardabīl	IR	PPLA	32	Ardabil Province		
+281133	Gaza	PS	PPLA	GZ	Gaza Strip	11184609	Gaza
+1848313	Yokosuka	JP	PPLA2	19	Kanagawa	1848308	Yokosuka Shi
+353802	Kom Ombo	EG	PPL	16	Aswan		
+1856177	Nagasaki	JP	PPLA	27	Nagasaki	1856152	Nagasaki Shi
+3981369	Tonalá	MX	PPLA2	14	Jalisco	101	Tonalá
+3703443	Panamá	PA	PPLC	08	Panamá	0808	Distrito de Panamá
+3453643	Piracicaba	BR	PPLA2	27	São Paulo	3538709	Piracicaba
+204405	Uvira	CD	PPL	12	South Kivu	08	Uvira
+1862540	Hirakata	JP	PPLA2	32	Osaka	1862538	Hirakata Shi
+555312	Ivanovo	RU	PPLA	21	Ivanovo Oblast	825094	Gorodskoy Okrug Ivanovo
+3644768	Cumaná	VE	PPLA	19	Sucre	1914	Municipio Sucre
+971421	Newcastle	ZA	PPLA2	02	KwaZulu-Natal	DC25	Amajuba District Municipality
+1842225	Gumi	KR	PPLA2	14	Gyeongsangbuk-do	37050	Gumi-si
+2082600	Jayapura	ID	PPLA	36	Papua	9471	Kota Jayapura
+1735634	Kuching	MY	PPLA	11	Sarawak	1311	Bahagian Kuching
+1863641	Gifu	JP	PPLA	09	Gifu	1863639	Gifu Shi
+3402655	Caruaru	BR	PPLA2	30	Pernambuco	2604106	Caruaru
+6696918	Taoyuan City	TW	PPL	04	Taiwan	TAO	Taoyuan
+1682812	Tarlac City	PH	PPLA2	03	Central Luzon	63	Province of Tarlac
+1849837	Toyonaka	JP	PPLA2	32	Osaka	7391701	Toyonaka Shi
+372753	Kassala	SD	PPLA	52	Kassala		
+1856717	Miyazaki	JP	PPLA	25	Miyazaki	1856706	Miyazaki-shi
+3899539	Antofagasta	CL	PPLA	03	Antofagasta	21	Provincia de Antofagasta
+292261	Dayrah	AE	PPLX	03	Dubai		
+7498240	West Jerusalem	IL	PPLX	06	Jerusalem		
+6722148	Saltivka	UA	PPLX	07	Kharkivs’ka Oblast’	6312	Kharkiv Raion
+217695	Bunia	CD	PPLA	17	Ituri	01	Bunia
+9645085	Quận Mười	VN	PPLA2	79	Ho Chi Minh City (HCMC)	771	Quận Mười
+191245	Kisumu	KE	PPLA	26	Kisumu County		
+702658	Luhansk	UA	PPLA	14	Luhansk	4406	Luhanskyi Raion
+3648546	Barinas	VE	PPLA	05	Barinas	0604	Municipio Barinas
+4281730	Wichita	US	PPLA2	KS	Kansas	173	Sedgwick County
+2558545	Al Hoceïma	MA	PPLA2	01	Tanger-Tetouan-Al Hoceima	051	Al-Hoceima
+3083829	Szczecin	PL	PPLA	87	West Pomerania	3262	Szczecin
+3445026	Vila Velha	BR	PPL	08	Espírito Santo	3205200	Vila Velha
+3181928	Bologna	IT	PPLA	05	Emilia-Romagna	BO	Bologna
+11523293	Sejong	KR	PPLA	22	Sejong-si	29010	Sejong-Si
+740264	Samsun	TR	PPLA	55	Samsun		
+588409	Tallinn	EE	PPLC	01	Harjumaa	0784	Tallinn
+149606	Tanga	TZ	PPLA	18	Tanga	0404	Tanga
+379003	El Obeid	SD	PPLA	56	North Kordofan		
+3464739	Diadema	BR	PPL	27	São Paulo	3513801	Diadema
+145531	Saurimo	AO	PPLA	18	Lunda Sul		
+3688928	Bello	CO	PPLA3	02	Antioquia	05088	Bello
+3672778	Pasto	CO	PPLA	20	Nariño	52001	Pasto
+3836277	Santa Fe	AR	PPLA	21	Santa Fe	82063	Departamento de La Capital
+2282006	San-Pédro	CI	PPLA	76	Bas-Sassandra District		
+2294915	Takoradi	GH	PPL	09	Western	105	Secondi Takoradi
+1606590	Samut Prakan	TH	PPLA	42	Samut Prakan	1101	Amphoe Mueang Samut Prakan
+4671240	Arlington	US	PPL	TX	Texas	439	Tarrant County
+105072	Khamis Mushait	SA	PPL	11	'Asir Region		
+3660689	Ambato	EC	PPLA	19	Tungurahua Province	1801	Ambato
+3466998	Carapicuíba	BR	PPLA2	27	São Paulo	3510609	Carapicuíba
+3392242	Petrolina	BR	PPL	30	Pernambuco	2611101	Petrolina
+3827598	Ojo de Agua	MX	PPL	15	México	081	Tecámac
+3352136	Windhoek	NA	PPLC	21	Khomas Region		
+2395914	Abomey-Calavi	BJ	PPL	09	Atlantique	7874152	Commune of Abomey-Calavi
+2947416	Bochum	DE	PPLA3	07	North Rhine-Westphalia	059	Regierungsbezirk Arnsberg
+1851483	Suita	JP	PPLA2	32	Osaka	1851482	Suita Shi
+6957079	Benito Juárez	MX	PPLX	09	Mexico City	014	Benito Juárez
+11048319	Sector 3	RO	PPLX	10	București	179132	Municipiul Bucureşti
+310859	Kahramanmaraş	TR	PPLA	46	Kahramanmaraş		
+11962371	Grajaú	BR	PPLX	27	São Paulo	3550308	São Paulo
+1854376	Okazaki	JP	PPLA2	01	Aichi	1854373	Okazaki Shi
+3514519	Xico	MX	PPLA2	15	México	122	Valle de Chalco Solidaridad
+3526700	Iztacalco	MX	PPL	09	Mexico City	006	Iztacalco
+3470044	Betim	BR	PPL	15	Minas Gerais	3106705	Betim
+2515270	Las Palmas de Gran Canaria	ES	PPLA	53	Canary Islands	GC	Provincia de Las Palmas
+1716771	Cotabato	PH	PPLA	14	Autonomous Region in Muslim Mindanao	B8	
+288764	Bawshar	OM	PPL	06	Muscat		
+3726786	Delmas	HT	PPL	11	Ouest	3718425	Arrondissement de Port-au-Prince
+2179537	Wellington	NZ	PPLC	G2	Wellington Region	047	Wellington City
+3996322	Mazatlán	MX	PPLA2	25	Sinaloa	012	Mazatlán
+3466537	Caxias do Sul	BR	PPL	23	Rio Grande do Sul	4305108	Caxias do Sul
+520494	Nizhny Tagil	RU	PPL	71	Sverdlovsk Oblast		
+4004330	Irapuato	MX	PPLA2	11	Guanajuato	017	Irapuato
+1861949	Ichinomiya	JP	PPLA2	01	Aichi	1861940	Ichinomiya Shi
+359792	Aswān	EG	PPLA	16	Aswan		
+3078610	Brno	CZ	PPLA	78	South Moravian	0642	Město Brno
+3470279	Bauru	BR	PPLA2	27	São Paulo	3506003	Bauru
+675810	Iaşi	RO	PPLA	23	Iași County	95060	Municipiul Iaşi
+986822	Krugersdorp	ZA	PPLA3	06	Gauteng	DC48	West Rand District Municipality
+3696183	Iquitos	PE	PPLA	16	Loreto	1601	Provincia de Maynas
+1849846	Toyohashi	JP	PPLA2	01	Aichi	7369802	Toyohashi Shi
+2745912	Utrecht	NL	PPLA	09	Utrecht	0344	Gemeente Utrecht
+1852383	Minato	JP	PPL	43	Wakayama	1848936	Wakayama Shi
+1749822	Puchong	MY	PPL	12	Selangor	1707	Petaling
+958724	Rustenburg	ZA	PPLA3	10	North West	DC37	Bojanala Platinum District Municipality
+5325738	Bakersfield	US	PPLA2	CA	California	029	Kern County
+1649150	Bengkulu	ID	PPLA	03	Bengkulu	1771	Kota Bengkulu
+1621177	Yogyakarta	ID	PPLA	10	Yogyakarta	3471	Kota Yogyakarta
+939270	Emalahleni	ZA	PPLA3	07	Mpumalanga	DC31	Nkangala District Municipality
+2235189	Bafoussam	CM	PPLA	08	West		
+1633034	Palu	ID	PPLA	21	Central Sulawesi	7271	Kota Palu
+1565022	Thủ Dầu Một	VN	PPLA	79	Ho Chi Minh City (HCMC)	718	Thành Phố Thủ Dầu Một
+1851002	Takasaki	JP	PPLA2	10	Gunma	1850994	Takasaki Shi
+1734810	Seremban	MY	PPLA	05	Negeri Sembilan	0706	Seremban
+3827408	Miguel Hidalgo	MX	PPL	09	Mexico City	016	Miguel Hidalgo
+1856215	Nagano	JP	PPLA	26	Nagano	1856209	Nagano Shi
+1734199	Tawau	MY	PPL	16	Sabah	1222	Bahagian Tawau
+2653822	Cardiff	GB	PPLA	WLS	Wales	X5	Cardiff
+8616121	Đống Đa	VN	PPLA2	01	Hanoi	006	Quận Đống Đa
+1106542	Chitungwiza	ZW	PPL	10	Harare		
+145459	Abadan	IR	PPL	15	Khuzestan		
+10627325	Ingombota	AO	PPLX	20	Luanda	2240445	Luanda Municipality
+3629672	Puerto La Cruz	VE	PPLA2	02	Anzoátegui	0308	Municipio Juan Antonio Sotillo
+689558	Vinnytsya	UA	PPLA	23	Vinnytsia	0502	Vinnytsya Raion
+298299	Uşak	TR	PPLA	64	Uşak	7732999	Usak
+1283613	Bharatpur	NP	PPL	3	Bagmati Province	12095461	Chitwan
+3460644	Itaquaquecetuba	BR	PPL	27	São Paulo	3523107	Itaquaquecetuba
+353219	6th of October City	EG	PPL	08	Giza		
+2644668	Leicester	GB	PPLA2	ENG	England	H4	City of Leicester
+13546519	Desna	UA	PPLX	12	Kyiv City		
+11048323	Sector 6	RO	PPLX	10	București	179132	Municipiul Bucureşti
+2172517	Canberra	AU	PPLC	01	Australian Capital Territory		
+1855612	Nara-shi	JP	PPLA	28	Nara	1855604	Nara-shi
+3176959	Florence	IT	PPLA	16	Tuscany	FI	Province of Florence
+3393536	Olinda	BR	PPL	30	Pernambuco	2609600	Olinda
+2654993	Bradford	GB	PPLA2	ENG	England	B4	Bradford
+1703320	Malabon	PH	PPLA3	NCR	National Capital Region	137500000	Northern Manila District
+5150529	Cleveland	US	PPLA2	OH	Ohio	035	Cuyahoga County
+5950268	Etobicoke	CA	PPL	08	Ontario	3520	Toronto county
+1838343	Pyeongtaek	KR	PPL	13	Gyeonggi-do	31070	Pyeongtaek
+3630297	Petare	VE	PPLA2	15	Miranda	1519	Municipio Sucre
+1588060	Bến Cát	VN	PPL	79	Ho Chi Minh City (HCMC)	721	Thị Xã Bến Cát
+324190	Alanya	TR	PPLA2	07	Antalya	7732185	Alanya
+379062	Al Qadarif	SD	PPLA	39	Al Qaḑārif		
+1647003	Cibinong	ID	PPLA2	30	West Java	3201	Kabupaten Bogor
+4335045	New Orleans	US	PPLA2	LA	Louisiana	071	Orleans Parish
+1678228	Keelung	TW	PPLA2	04	Taiwan	KEE	Keelung
+2692969	Malmö	SE	PPLA	27	Skåne	1280	Malmö
+2187404	Manukau City	NZ	PPL	E7	Auckland	076	Auckland
+3469968	Blumenau	BR	PPLA2	26	Santa Catarina	4202404	Blumenau
+2441291	Maradi	NE	PPLA	04	Maradi Region	2441290	Ville de Maradi
+6947637	Ataşehir	TR	PPL	34	Istanbul	8521529	Ataşehir
+627904	Hrodna	BY	PPLA	03	Grodnenskaya		
+2805753	Wuppertal	DE	PPLA3	07	North Rhine-Westphalia	051	Düsseldorf District
+1626381	Sukabumi	ID	PPL	30	West Java	3272	Kota Sukabumi
+2014407	Ulan-Ude	RU	PPLA	11	Buryatiya Republic	2050912	Ivolginskiy Rayon
+932505	Maseru	LS	PPLC	14	Maseru District		
+5412347	Aurora	US	PPL	CO	Colorado	001	Adams County
+584923	Sumqayıt	AZ	PPLA	54	Sumqayit		
+3463011	Franca	BR	PPLA2	27	São Paulo	3516200	Franca
+620127	Vitebsk	BY	PPLA	07	Vitebsk		
+1516905	Taraz	KZ	PPLA	17	Zhambyl		
+1832828	Yangsan	KR	PPLA2	20	Gyeongsangnam-do	38100	Yangsan-si
+3347939	Lobito	AO	PPL	01	Benguela		
+13546518	Dniprovskyi	UA	PPLX	12	Kyiv City		
+1689395	San Jose del Monte	PH	PPLA3	03	Central Luzon	13	Province of Bulacan
+1948005	Gwangmyeong	KR	PPL	13	Gyeonggi-do	31060	Gwangmyeong-si
+111453	Zanjan	IR	PPLA	36	Zanjan		
+3673899	Neiva	CO	PPLA	16	Huila Department	41001	Neiva
+2112539	Iwaki	JP	PPLA2	08	Fukushima	2112535	Iwaki-shi
+473247	Vladimir	RU	PPLA	83	Vladimir Oblast		
+1026014	Tete	MZ	PPLA	08	Tete		
+1729524	Bacoor	PH	PPLA3	40	Calabarzon	20	Province of Cavite
+1926004	Wakayama	JP	PPLA	43	Wakayama	1848936	Wakayama Shi
+1673816	Fengshan	TW	PPLA2	02	Takao	KHH	Kaohsiung
+3402429	Caucaia	BR	PPL	06	Ceará	2303709	Caucaia
+2214846	Misratah	LY	PPLA	72	Mişrātah		
+3348078	Cuíto	AO	PPLA	02	Bíe		
+3827406	Benito Juarez	MX	PPL	09	Mexico City	014	Benito Juárez
+1519922	Kyzylorda	KZ	PPLA	14	Qyzylorda		
+1859740	Kawagoe	JP	PPLA2	34	Saitama	1859739	Kawagoe Shi
+1850910	Takatsuki	JP	PPLA2	32	Osaka	1850907	Takatsuki Shi
+3516266	Tapachula	MX	PPLA2	05	Chiapas	089	Tapachula
+3514670	Villahermosa	MX	PPLA	27	Tabasco	004	Centro
+3466954	Cariacica	BR	PPL	08	Espírito Santo	3201308	Cariacica
+1735162	Setapak	MY	PPL	12	Selangor		
+625665	Mahilyow	BY	PPLA	06	Mogilev		
+141681	Bandar Abbas	IR	PPLA	11	Hormozgan		
+1512296	Yunusobod	UZ	PPLX	13	Tashkent		
+291074	Ras Al Khaimah	AE	PPLA	05	Ras Al Khaimah		
+3647651	Cabimas	VE	PPLA2	23	Zulia	2303	Municipio Cabimas
+5856195	Honolulu	US	PPLA	HI	Hawaii	003	Honolulu County
+5323810	Anaheim	US	PPL	CA	California	059	Orange County
+299817	Tarsus	TR	PPLA2	32	Mersin	7732939	Tarsus
+342884	Bahir Dar	ET	PPLA	46	Amhara		
+99100	Al Maḩmūdīyah	IQ	PPLA2	07	Baghdad	99101	Mahmudiya District
+8764562	Diepsloot	ZA	PPLX	06	Gauteng	JHB	City of Johannesburg Metropolitan Municipality
+3452465	Praia Grande	BR	PPL	27	São Paulo	3541000	Praia Grande
+1028434	Quelimane	MZ	PPLA	09	Zambezia Province		
+581049	Arkhangel’sk	RU	PPLA	06	Arkhangelskaya	505262	Primorskiy Rayon
+11790353	Shinjuku	JP	PPLX	40	Tokyo	1852083	Shinjuku-ku
+2451185	Sikasso	ML	PPLA	06	Sikasso		
+117574	Sanandaj	IR	PPLA	16	Kurdistan Province		
+2025339	Chita	RU	PPLA	93	Zabaykalskiy (Transbaikal) Kray		
+1688749	San Pedro	PH	PPLA3	40	Calabarzon	33	Province of Laguna
+3403642	Campina Grande	BR	PPL	17	Paraíba	2504009	Campina Grande
+2521978	Alicante	ES	PPLA2	60	Valencia	A	Provincia de Alicante
+2388873	Bimbo	CF	PPLA	17	Ombella-M'Poko	7731896	Bimbo Sub-Prefecture
+1321218	Kalemyo	MM	PPL	10	Sagaing Region	MMR005D005	Kale District
+2655984	Belfast	GB	PPLA	NIR	Northern Ireland	N09000003	City of Belfast
+1564064	Long Bien	VN	PPLA2	01	Hanoi	004	Quận Long Biên
+3566067	Camagüey	CU	PPLA	05	Camagüey	3008	Municipio de Camagüey
+3128026	Bilbao	ES	PPLA2	59	Basque Country	BI	Bizkaia
+1651531	Ambon	ID	PPLA	28	Maluku	8171	Kota Ambon
+8310663	Central Coast	AU	PPL	02	New South Wales	11650	Central Coast (NSW)
+10630449	Sunshine Coast	AU	PPLA2	04	Queensland	36720	Sunshine Coast
+3435217	Corrientes	AR	PPLA	06	Corrientes	18021	Departamento de Capital
+1877030	Hŭngnam	KP	PPL	03	South Hamgyong		
+1526273	Astana	KZ	PPLC	05	Astana		
+1858729	Koshigaya	JP	PPLA2	34	Saitama	1858728	Koshigaya Shi
+2652221	Coventry	GB	PPLA2	ENG	England	C7	Coventry
+578072	Belgorod	RU	PPLA	09	Belgorod Oblast	578070	Belgorodskiy Rayon
+1640344	Kendari	ID	PPLA	22	Southeast Sulawesi	7471	Kota Kendari
+1053384	Toamasina	MG	PPLA	31	Atsinanana	31301	Toamasina I
+7281838	Logan City	AU	PPL	04	Queensland	34590	Logan
+1853574	Ōtsu	JP	PPLA	35	Shiga	1853552	Ōtsu Shi
+371760	Kosti	SD	PPL	41	White Nile		
+290030	Doha	QA	PPLC	01	Baladīyat ad Dawḩah		
+8715035	Nakano	JP	PPLA2	40	Tokyo	1855848	Nakano-ku
+3625829	Turmero	VE	PPLA2	04	Aragua	0511	Municipio Santiago Mariño
+629634	Brest	BY	PPLA	01	Brest		
+1850181	Tokorozawa	JP	PPLA2	34	Saitama	1850180	Tokorozawa-shi
+1721906	Cabanatuan City	PH	PPL	03	Central Luzon	47	Province of Nueva Ecija
+13580095	Darnytsya	UA	PPLX	12	Kyiv City		
+338832	Dire Dawa	ET	PPLA	48	Dire Dawa		
+2506999	Annaba	DZ	PPLA	37	Annaba		
+2990440	Nice	FR	PPLA2	93	Provence-Alpes-Côte d'Azur	06	Alpes-Maritimes
+1711084	Iligan	PH	PPLA3	10	Northern Mindanao	34	Province of Lanao del Norte
+3667849	Soledad	CO	PPLA2	04	Atlántico	08758	Soledad
+2529013	Temara	MA	PPLA3	04	Rabat-Salé-Kénitra	501	Skhirate-Temara
+3392740	Paulista	BR	PPL	30	Pernambuco	2610707	Paulista
+1646170	Cirebon	ID	PPL	30	West Java	3274	Kota Cirebon
+96994	Dihok	IQ	PPLA	08	Duhok	97269	Dohuk District
+553915	Kaluga	RU	PPLA	25	Kaluga Oblast		
+13405933	Bắc Từ Liêm	VN	PPLA2	01	Hanoi	021	Quảng trường Ba Đình
+13535747	Svyatoshyn	UA	PPLX	12	Kyiv City		
+4014875	Celaya	MX	PPLA2	11	Guanajuato	007	Celaya
+2411989	Serekunda	GM	PPL	01	Banjul		
+308988	Karşıyaka	TR	PPLA2	35	İzmir Province	8632424	Karşıyaka İlçesi
+356436	Ḩadā’iq al Qubbah	EG	PPLX	11	Cairo		
+702320	Makiivka	UA	PPLA2	05	Donetsk	1408	Donetskyi Raion
+4498303	West Raleigh	US	PPLX	NC	North Carolina	183	Wake County
+3529947	Cuernavaca	MX	PPLA	17	Morelos	007	Cuernavaca
+6066513	Markham	CA	PPL	08	Ontario	3519	York
+1876373	Kaesŏng	KP	PPLA	19	Kaesong		
+3445839	Uberaba	BR	PPL	15	Minas Gerais	3170107	Uberaba
+8504952	Krasnogvargeisky	RU	PPLX	66	St.-Petersburg		
+963241	Randburg	ZA	PPL	06	Gauteng	JHB	City of Johannesburg Metropolitan Municipality
+2537881	Safi	MA	PPLA2	07	Marrakesh-Safi	431	Safi
+693805	Simferopol	UA	PPLA2	11	Crimea	0116	Simferopol Raion
+765876	Lublin	PL	PPLA	75	Lublin	0663	Lublin
+586523	Ganja	AZ	PPLA	20	Gǝncǝ		
+3621849	San José	CR	PPLC	08	San José	101	San José
+4167147	Orlando	US	PPLA2	FL	Florida	095	Orange County
+3868121	Viña del Mar	CL	PPL	01	Valparaíso	51	Provincia de Valparaíso
+119505	Qazvin	IR	PPLA	38	Qazvin Province		
+2130629	Asahikawa	JP	PPLA2	12	Hokkaido	2130628	Asahikawa-shi
+3981941	Tepic	MX	PPLA	18	Nayarit	017	Tepic
+1833105	Wŏnju	KR	PPL	06	Gangwon-do	32020	Wonju-si
+364103	Wad Medani	SD	PPLA	38	Al Jazirah		
+9645084	Quận Mười Một	VN	PPLA2	79	Ho Chi Minh City (HCMC)	772	Quận Mười Một
+601294	Nukus	UZ	PPLA	09	Karakalpakstan		
+306641	Konak	TR	PPL	35	İzmir Province	7732725	Konak
+1857843	Maebashi	JP	PPLA	10	Gunma	1857842	Maebashi Shi
+8469285	Kita	JP	PPLA2	40	Tokyo	1859308	Kita-ku
+3530580	Ciudad Victoria	MX	PPLA	28	Tamaulipas	041	Victoria
+3982912	Soledad de Graciano Sánchez	MX	PPLA2	24	San Luis Potosí	035	Soledad de Graciano Sánchez
+1859146	Kochi	JP	PPLA	20	Kochi	1859127	Kōchi Shi
+2949186	Bielefeld	DE	PPLA4	07	North Rhine-Westphalia	057	Regierungsbezirk Detmold
+1645133	Dumai	ID	PPL	37	Riau	1473	Kota Dumai
+2503769	Blida	DZ	PPLA	20	Blida		
+1819595	Kwai Chung	HK	PPL	NKT	Kwai Tsing District		
+1701947	Mandaue City	PH	PPLA3	07	Central Visayas	21	Province of Cebu
+127319	Khorramshahr	IR	PPLA2	15	Khuzestan		
+2946447	Bonn	DE	PPLA3	07	North Rhine-Westphalia	053	Regierungsbezirk Köln
+3102014	Bydgoszcz	PL	PPLA	73	Kujawsko-Pomorskie	0461	Bydgoszcz
+491687	Smolensk	RU	PPLA	69	Smolensk Oblast		
+608668	Oral	KZ	PPLA	07	Batys Qazaqstan		
+3448136	São Vicente	BR	PPL	27	São Paulo	3551009	São Vicente
+127349	Khorramabad	IR	PPLA	23	Lorestan Province		
+3451353	Ribeirão das Neves	BR	PPL	15	Minas Gerais	3154606	Ribeirão das Neves
+3583096	Soyapango	SV	PPL	10	San Salvador Department		
+2595778	Guédiawaye	SN	PPL	01	Dakar	9180011	Guédiawaye Department
+3448632	São José dos Pinhais	BR	PPL	18	Paraná	4125506	São José dos Pinhais
+728193	Plovdiv	BG	PPLA	51	Plovdiv	PDV22	Obshtina Plovdiv
+4013704	Ciudad Obregón	MX	PPLA2	26	Sonora	018	Cajeme
+1866923	Wŏnsan	KP	PPLA	09	Kangwŏn-do		
+2654789	Brent	GB	PPLX	ENG	England	GLA	Greater London
+1520240	Pavlodar	KZ	PPLA	11	Pavlodar Region		
+3467467	Canoas	BR	PPL	23	Rio Grande do Sul	4304606	Canoas
+2112141	Kōriyama	JP	PPLA2	08	Fukushima	2112139	Kōriyama Shi
+491422	Sochi	RU	PPLA2	38	Krasnodar Krai	6695246	Sochi City
+918702	Chipata	ZM	PPLA	03	Eastern Province		
+2044757	Chongjin	KP	PPLA	17	North Hamgyong		
+936374	Roodepoort	ZA	PPL	06	Gauteng	JHB	City of Johannesburg Metropolitan Municipality
+3693345	Pucallpa	PE	PPLA	25	Ucayali	2501	Provincia de Coronel Portillo
+3457001	Mogi das Cruzes	BR	PPL	27	São Paulo	3530607	Mogi das Cruzes
+2519240	Córdoba	ES	PPLA2	51	Andalusia	CO	Province of Córdoba
+2655613	Birkenhead	GB	PPL	ENG	England	Q1	Metropolitan Borough of Wirral
+2990969	Nantes	FR	PPLA	52	Pays de la Loire	44	Loire-Atlantique
+660158	Espoo	FI	PPLA3	01	Uusimaa	011	Helsinki sub-region
+192126	Kikuyu	KE	PPL	22	Kiambu County		
+1732811	Kluang	MY	PPL	01	Johor	0103	Daerah Keluang
+2641170	Nottingham	GB	PPLA2	ENG	England	J8	Nottingham
+99608	Al ‘Amārah	IQ	PPLA	14	Maysan	99610	Amara District
+472231	Volzhsky	RU	PPL	84	Volgograd Oblast		
+6173577	Vaughan	CA	PPL	08	Ontario	3519	York
+3461789	Guarujá	BR	PPLA2	27	São Paulo	3518701	Guarujá
+2236568	Uíge	AO	PPLA	15	Uíge		
+3526682	Ixtapaluca	MX	PPLA2	15	México	039	Ixtapaluca
+1527534	Osh	KG	PPLA	08	Osh Region		
+3652941	Portoviejo	EC	PPLA	14	Manabí	1301	Portoviejo
+3665900	Villavicencio	CO	PPLA	19	Meta Department	50001	Villavicencio
+1874533	Man’gyŏngdae-ri	KP	PPL	12	Pyongyang		
+3701329	San Miguelito	PA	PPLA2	08	Panamá	0810	Distrito de San Miguelito
+3454244	Pelotas	BR	PPL	23	Rio Grande do Sul	4314407	Pelotas
+4297983	Lexington	US	PPLA2	KY	Kentucky	067	Fayette County
+3472287	Anápolis	BR	PPL	29	Goiás	5201108	Anápolis
+1876401	Kaech’ŏn	KP	PPL	15	South Pyongan		
+2646003	Islington	GB	PPLA3	ENG	England	GLA	Greater London
+3556969	Holguín	CU	PPLA	12	Holguín Province	3206	Municipio de Holguín
+1520316	Ust-Kamenogorsk	KZ	PPLA	15	East Kazakhstan		
+2239888	Maianga	AO	PPLX	20	Luanda		
+1818209	Tsuen Wan	HK	PPLA	NTW	Tsuen Wan		
+2437798	Zinder	NE	PPLA	07	Zinder Region	11996011	Ville de Zinder
+498698	Saransk	RU	PPLA	46	Mordoviya Republic		
+99762	Al Diwaniyah	IQ	PPLA	04	Al-Qadisiyah	99763	Qada Diwaniya
+726050	Varna	BG	PPLA	61	Varna	VAR06	Obshtina Varna
+12278193	Marne La Vallée	FR	PPL	11	Île-de-France		
+358448	Damanhur	EG	PPLA	03	Beheira		
+3671916	Popayán	CO	PPLA	09	Cauca Department	19001	Popayán
+2639577	Reading	GB	PPLA2	ENG	England	K7	Reading
+159908	Geita	TZ	PPLA	28	Geita	2501	Geita
+3446682	Taubaté	BR	PPLA2	27	São Paulo	3554102	Taubaté
+680963	Constanţa	RO	PPLA	14	Constanța County	60419	Municipiul Constanţa
+734077	Thessaloníki	GR	PPLA	ESYE12	Central Macedonia	13	Nomós Thessaloníkis
+2244802	Thiès	SN	PPLA2	07	Thiès		
+1856035	Naha	JP	PPLA	47	Okinawa	1856030	Naha Shi
+1631766	Pekalongan	ID	PPL	07	Central Java	3375	Kota Pekalongan
+8519916	Obolon	UA	PPLX	12	Kyiv City		
+5387877	Riverside	US	PPLA2	CA	California	065	Riverside County
+3698304	Chimbote	PE	PPLA3	02	Ancash	0218	Provincia de Santa
+3182351	Bari	IT	PPLA	13	Apulia	BA	Bari
+3470353	Barueri	BR	PPL	27	São Paulo	3505708	Barueri
+4683416	Corpus Christi	US	PPLA2	TX	Texas	355	Nueces County
+569223	Cherepovets	RU	PPL	85	Vologda Oblast		
+3658192	Eloy Alfaro	EC	PPLA2	10	Guayas	0907	Durán
+8354626	Hamburg-Nord	DE	PPLX	04	Hamburg	00	
+99131	Al-Kut	IQ	PPLA	16	Wasit	99132	Kut District
+1732869	Muar	MY	PPL	01	Johor	0108	Daerah Muar
+739549	Şişli	TR	PPL	34	Istanbul	8521538	Şişli
+3445451	Várzea Grande	BR	PPL	14	Mato Grosso	5108402	Várzea Grande
+4297999	Lexington-Fayette	US	PPL	KY	Kentucky	067	Fayette County
+2228373	Maroua	CM	PPLA	12	Far North		
+2645425	Kingston upon Hull	GB	PPLA2	ENG	England	G6	City of Kingston upon Hull
+2639912	Preston	GB	PPLA2	ENG	England	H2	Lancashire
+317109	Denizli	TR	PPLA	20	Denizli		
+8134081	Al Qāhirah al Jadīdah	EG	PPLX	00			
+7799991	New Cairo	EG	PPL	11	Cairo		
+3444924	Vitória	BR	PPLA	08	Espírito Santo	3205309	Vitória
+3673164	Palmira	CO	PPLA2	29	Valle del Cauca Department	76520	Palmira
+472459	Vologda	RU	PPLA	85	Vologda Oblast		
+1711082	Iligan City	PH	PPL	12	Soccsksargen	34	
+3457671	Maringá	BR	PPLA2	18	Paraná	4115200	Maringá
+2525068	Catania	IT	PPLA2	15	Sicily	CT	Catania
+11962408	Jardim Angela	BR	PPLX	27	São Paulo	3550308	São Paulo
+4508722	Cincinnati	US	PPLA2	OH	Ohio	061	Hamilton County
+1214189	Percut	ID	PPL	26	North Sumatra	1212	Kabupaten Deli Serdang
+3530517	Coatzacoalcos	MX	PPL	30	Veracruz	039	Coatzacoalcos
+5392900	Santa Ana	US	PPLA2	CA	California	059	Orange County
+1870883	Sariwŏn-si	KP	PPLA	07	North Hwanghae		
+1016670	Botshabelo	ZA	PPL	03	Free State	MAN	Mangaung Metropolitan Municipality
+1722186	Butuan	PH	PPLA	13	Caraga	02	Province of Agusan del Norte
+143860	Shahrīār	IR	PPLA2	26	Tehran		
+120292	Shahr-e Qods	IR	PPLA2	26	Tehran		
+9871722	Gia Lâm	VN	PPL	01	Hanoi	018	Huyện Gia Lâm
+1501321	Kurgan	RU	PPLA	40	Kurgan Oblast		
+3516355	Tampico	MX	PPLA2	28	Tamaulipas	038	Tampico
+1721281	Cabuyao	PH	PPLA3	40	Calabarzon	33	Province of Laguna
+149658	Tabora	TZ	PPLA	17	Tabora	1406	Tabora Urban
+1859891	Kasugai	JP	PPLA2	01	Aichi	1859890	Kasugai-shi
+1594308	An Nhơn	VN	PPLA2	52	Gia Lai	549	Thị Xã An Nhơn
+4003757	Ciudad Benito Juárez	MX	PPLA2	19	Nuevo León	031	Juárez
+2873891	Mannheim	DE	PPLA3	01	Baden-Wurttemberg	082	Karlsruhe Region
+1641134	Karawang	ID	PPLA2	30	West Java	3215	Kabupaten Karawang
+2113126	Akita	JP	PPLA	02	Akita	2113122	Akita Shi
+3447212	Suzano	BR	PPL	27	São Paulo	3552502	Suzano
+1846052	Chinju	KR	PPL	20	Gyeongsangnam-do	38030	Jinju-si
+1843491	Iksan	KR	PPL	03	Jeollabuk-do	35030	Iksan-si
+3474574	Palmas	BR	PPLA	31	Tocantins	1721000	Palmas
+473249	Vladikavkaz	RU	PPLA	68	North Ossetia–Alania		
+3718420	Port-de-Paix	HT	PPLA	03	Nord-Ouest	3718419	Arrondissement de Port-de-Paix
+358048	Damietta	EG	PPLA	20	Damietta		
+3429886	Posadas	AR	PPLA	14	Misiones	54028	Departamento de Capital
+1016181	Brakpan	ZA	PPL	06	Gauteng	EKU	Ekurhuleni Metropolitan Municipality
+5399020	Stockton	US	PPLA2	CA	California	077	San Joaquin County
+1848373	Yokkaichi	JP	PPLA2	23	Mie	1848370	Yokkaichi-shi
+3515463	Tláhuac	MX	PPL	09	Mexico City	011	Tláhuac
+5206379	Pittsburgh	US	PPLA2	PA	Pennsylvania	003	Allegheny County
+3689560	Armenia	CO	PPLA	23	Quindío Department	63001	Armenia
+3984583	Santa Catarina	MX	PPL	19	Nuevo León	048	Santa Catarina
+149703	Sumbawanga	TZ	PPLA	24	Rukwa	1504	Sumbawanga Urban
+515012	Orël	RU	PPLA	56	Oryol oblast		
+1847966	Akashi	JP	PPLA2	13	Hyōgo	1865470	Akashi Shi
+8616127	Hai Bà Trưng	VN	PPLA2	01	Hanoi	007	Quận Hai Bà Trưng
+1858088	Kurume	JP	PPLA2	07	Fukuoka	1858087	Kurume Shi
+2778067	Graz	AT	PPLA	06	Styria	601	Graz Stadt
+5045360	Saint Paul	US	PPLA	MN	Minnesota	123	Ramsey County
+1572532	Nghi Sơn	VN	PPL	38	Thanh Hóa Province	407	Huyện Tĩnh Gia
+3439101	Ciudad del Este	PY	PPLA	01	Alto Paraná Department	1001	Ciudad Del Este
+350203	Rosetta	EG	PPL	03	Beheira		
+8572994	Toshima	JP	PPLX	40	Tokyo	1859308	Kita-ku
+897045	Solwezi	ZM	PPLA	06	North-Western		
+2911288	Hamburg-Mitte	DE	PPLX	04	Hamburg	00	
+3106672	Valladolid	ES	PPLA	55	Castille and León	VA	Provincia de Valladolid
+1738050	Miri	MY	PPL	11	Sarawak	1319	Bahagian Miri
+1490624	Surgut	RU	PPLA2	32	Khanty-Mansia		
+2636432	Swansea	GB	PPLA2	WLS	Wales	Z1	City and County of Swansea
+1688830	San Pablo	PH	PPL	40	Calabarzon	33	Province of Laguna
+2641673	Newcastle upon Tyne	GB	PPLA2	ENG	England	I7	Newcastle upon Tyne
+5959974	Gatineau	CA	PPL	10	Quebec	07	Outaouais
+1725115	Biñan	PH	PPLA3	40	Calabarzon	33	Province of Laguna
+363807	Winejok	SS	PPL	05	Northern Bahr al Ghazal		
+442301	Batikent	TR	PPLX	68	Ankara	7732184	Yenimahalle
+3632308	Mérida	VE	PPLA	14	Mérida	1412	Municipio Libertador
+3980760	Uruapan	MX	PPLA2	16	Michoacán	102	Uruapan
+1282931	Pātan	NP	PPL	3	Bagmati Province	12095487	Lalitpur
+1514019	Fergana	UZ	PPLA	03	Fergana		
+3865086	Bahía Blanca	AR	PPLA2	01	Buenos Aires	06056	Partido de Bahía Blanca
+1687687	Santol	PH	PPL	03	Central Luzon	50	Province of Pampanga
+2250805	Kaolack	SN	PPLA	10	Kaolack		
+1642588	Jember	ID	PPLA2	08	East Java	3509	Kabupaten Jember
+2130658	Aomori	JP	PPLA	03	Aomori	2130654	Aomori Shi
+558418	Grozny	RU	PPLA	12	Chechnya	11497700	Grozny Urban Okrug
+2316702	Boma	CD	PPL	08	Bas-Congo	02	Boma (city)
+8461573	Mwene	CD	PPL	22	Lualaba	06	Sandoa
+776069	Białystok	PL	PPLA	81	Podlasie	2061	Białystok
+2246512	Rufisque	SN	PPL	01	Dakar		
+524305	Murmansk	RU	PPLA	49	Murmansk		
+2637433	Southend-on-Sea	GB	PPLA2	ENG	England	M5	Southend-on-Sea
+5072006	Lincoln	US	PPLA	NE	Nebraska	109	Lancaster County
+8531735	Phu Quoc	VN	PPL	91	An Giang	911	Thành Phố Phú Quốc
+2112923	Fukushima	JP	PPLA	08	Fukushima	2112921	Fukushima Shi
+3161732	Bergen	NO	PPLA	46	Vestland	4601	Bergen
+484646	Tambov	RU	PPLA	72	Tambov Oblast		
+3105976	Vigo	ES	PPLA3	58	Galicia	PO	Provincia de Pontevedra
+1633118	Palangkaraya	ID	PPLA	13	Central Kalimantan	6271	Kota Palangka Raya
+8616118	Thanh Xuân	VN	PPLA2	01	Hanoi	009	Quận Thanh Xuân
+109571	Al Hufūf	SA	PPL	06	Eastern Province		
+3530757	Cholula	MX	PPL	21	Puebla	140	San Pedro Cholula
+1519422	Semey	KZ	PPLA	12510143	Abai Region		
+8616113	Cầu Giấy	VN	PPLA2	01	Hanoi	005	Quận Cầu Giấy
+3453186	Ponta Grossa	BR	PPL	18	Paraná	4119905	Ponta Grossa
+3458575	Limeira	BR	PPL	27	São Paulo	3526902	Limeira
+946877	Kariega	ZA	PPL	05	Eastern Cape	NMA	Nelson Mandela Bay Metropolitan Municipality
+109101	Al Mubarraz	SA	PPL	06	Eastern Province		
+3429577	Resistencia	AR	PPLA	03	Chaco	22140	Departamento de San Fernando
+2111834	Morioka	JP	PPLA	16	Iwate	2111833	Morioka Shi
+610529	Atyrau	KZ	PPLA	06	Atyrau Oblisi		
+11048318	Sector 2	RO	PPLX	10	București	179132	Municipiul Bucureşti
+3628473	San Cristóbal	VE	PPLA	20	Táchira	2023	Municipio San Cristóbal
+6174041	Victoria	CA	PPLA	02	British Columbia	5917	Capital Regional District
+5879400	Anchorage	US	PPLA2	AK	Alaska	020	Anchorage Municipality
+2505572	Batna City	DZ	PPLA	03	Batna		
+598316	Kaunas	LT	PPLA	57	Kaunas	19	Kaunas
+3654533	Machala	EC	PPLA	08	El Oro	0701	Machala
+737071	Zeytinburnu	TR	PPL	34	Istanbul	7732593	Zeytinburnu
+4300488	Meads	US	PPL	KY	Kentucky	019	Boyd County
+916095	Kabwe	ZM	PPLA	02	Central Province		
+1646494	Cileungsir	ID	PPL	30	West Java	3201	Kabupaten Bogor
+2040893	Sinŭiju	KP	PPLA	11	P'yŏngan-bukto	2039624	Uiju County
+11790374	Meguro	JP	PPLX	40	Tokyo	1857420	Meguro-ku
+11048320	Sector 4	RO	PPLX	10	București	179132	Municipiul Bucureşti
+1851454	Sumida	JP	PPLX	40	Tokyo	1851451	Sumida-ku
+1862033	Ibaraki	JP	PPLA2	32	Osaka	1862032	Ibaraki Shi
+1591449	Bắc Ninh	VN	PPLA	24	Bac Ninh	256	Thành Phố Bắc Ninh
+2911287	Marienthal	DE	PPLX	04	Hamburg	00	
+1570357	Phú Mỹ	VN	PPL	79	Ho Chi Minh City (HCMC)	754	Thị Xã Phú Mỹ
+3466489	Ceilândia	BR	PPL	07	Federal District	5300108	Brasília
+3096472	Katowice	PL	PPLA	83	Silesia	2469	Katowice
+752850	Adapazarı	TR	PPLA	54	Sakarya	9549335	Adapazarı
+7628419	Sultanbeyli	TR	PPL	34	Istanbul	7732583	Sultanbeyli
+681290	Cluj-Napoca	RO	PPLA	13	Cluj County	54975	Municipiul Cluj-Napoca
+1842030	Gunpo	KR	PPL	13	Gyeonggi-do	31160	Gunpo-si
+877401	Songea	TZ	PPLA	14	Ruvuma	1004	Songea Municipal
+217562	Butembo	CD	PPLA3	11	North Kivu	10	Butembo
+3928128	Tacna	PE	PPLA	23	Tacna	2301	Provincia de Tacna
+3447259	Sumaré	BR	PPLA2	27	São Paulo	3552403	Sumaré
+1575627	Long Xuyên	VN	PPLA	91	An Giang	883	Long Xuyên City
+1845136	Chuncheon	KR	PPLA	06	Gangwon-do	32010	Chuncheon-si
+98993	Al Qurnah	IQ	PPLA2	02	Basra	98994	Al-Qurna District
+5505411	Henderson	US	PPL	NV	Nevada	003	Clark County
+11808941	Sekondi	GH	PPLA2	09	Western	105	Secondi Takoradi
+10858926	Kyengera	UG	PPL	C	Central Region	96	Wakiso District
+4469146	Greensboro	US	PPL	NC	North Carolina	081	Guilford County
+294801	Haifa	IL	PPLA	04	Haifa		
+2624652	Århus	DK	PPLA2	18	Central Jutland	751	Aarhus Kommune
+3445156	Viamão	BR	PPL	23	Rio Grande do Sul	4323002	Viamão
+710735	Chernihiv	UA	PPLA	02	Chernihiv	7410	Chernihiv Raion
+3487903	Alto Barinas	VE	PPL	05	Barinas	0604	Municipio Barinas
+2248477	Mbour	SN	PPL	07	Thiès		
+2892794	Karlsruhe	DE	PPLA2	01	Baden-Wurttemberg	082	Karlsruhe Region
+2088122	Port Moresby	PG	PPLC	20	National Capital		
+3450083	Santa Maria	BR	PPLA2	23	Rio Grande do Sul	4316907	Santa Maria
+706448	Kherson	UA	PPLA	08	Kherson	6510	Khersonskyi Raion
+360686	Minya	EG	PPLA	10	Minya		
+4719457	Plano	US	PPL	TX	Texas	085	Collin County
+2112664	Ichihara	JP	PPLA2	04	Chiba	2112663	Ichihara Shi
+696643	Poltava	UA	PPLA	18	Poltava	5308	Poltava Raion
+1720840	Cainta	PH	PPLA3	40	Calabarzon	53	Province of Rizal
+3719028	Pétionville	HT	PPL	11	Ouest	3718425	Arrondissement de Port-au-Prince
+2165798	Geelong	AU	PPL	07	Victoria	22750	Greater Geelong
+1624494	Tegal	ID	PPL	07	Central Java	3376	Kota Tegal
+1588129	Ba Vì	VN	PPL	01	Hanoi	271	Huyện Ba Vì
+3868626	Valparaíso	CL	PPLA	01	Valparaíso	51	Provincia de Valparaíso
+3938527	Ica	PE	PPLA	11	Ica	1101	Provincia de Ica
+1818558	Tin Shui Wai	HK	PPL	NYL	Yuen Long		
+5101798	Newark	US	PPLA2	NJ	New Jersey	013	Essex County
+3680450	Itagüí	CO	PPLA2	02	Antioquia	05360	Itagui
+3522732	Nicolás Romero	MX	PPLA2	15	México	060	Nicolás Romero
+747014	Gebze	TR	PPLA2	41	Kocaeli	7732636	Gebze
+1043893	Lichinga	MZ	PPLA	07	Niassa Province		
+2467454	Sfax	TN	PPLA	32	Sfax Governorate	3451	Sfax Ville
+3513966	Zumpango	MX	PPL	15	México	120	Zumpango
+13546520	Solomyansk	UA	PPLX	12	Kyiv City		
+11238838	Merkezefendi	TR	PPLA2	20	Denizli	9538816	Merkezefendi İlçesi
+5261457	Madison	US	PPLA	WI	Wisconsin	025	Dane County
+1217662	Bukhara	UZ	PPLA	02	Bukhara		
+2171507	Wollongong	AU	PPLA2	02	New South Wales	18450	Wollongong
+3444876	Volta Redonda	BR	PPL	21	Rio de Janeiro	3306305	Volta Redonda
+3068799	Ostrava	CZ	PPLA	85	Moravskoslezský	0806	Okres Ostrava-město
+4407066	St. Louis	US	PPLA2	MO	Missouri	510	City of Saint Louis
+1215355	Binjai	ID	PPLA2	26	North Sumatra	1276	Kota Binjai
+509820	Petrozavodsk	RU	PPLA	28	Karelia		
+484907	Taganrog	RU	PPL	61	Rostov		
+3627047	Santa Teresa del Tuy	VE	PPLA2	15	Miranda	1511	Municipio Independencia
+6697759	South Dublin	IE	PPLX	L	Leinster	39	South Dublin
+2809346	Wiesbaden	DE	PPLA	05	Hesse	064	Regierungsbezirk Darmstadt
+1568770	Quảng Ngãi	VN	PPLA	51	Quang Ngai	522	Thành Phố Quảng Ngãi
+1216311	Qarshi	UZ	PPLA	08	Qashqadaryo		
+3530569	Coacalco	MX	PPLA2	15	México	020	Coacalco
+3667983	Sincelejo	CO	PPLA	27	Sucre Department	70001	Sincelejo
+418710	Khomeynī Shahr	IR	PPLA2	28	Isfahan		
+543878	Kostroma	RU	PPLA	37	Kostroma Oblast	543869	Kostromskoy Rayon
+2654710	Brighton	GB	PPL	ENG	England	B6	Brighton and Hove
+2288829	Gagnoa	CI	PPLA	95	Gôh-Djiboua		
+1884382	Bedok New Town	SG	PPL	04			
+1880159	Ulu Bedok	SG	PPL	00			
+1835648	Suncheon	KR	PPLA2	16	Jeollanam-do	36030	Suncheon-si
+2021851	Komsomolsk-on-Amur	RU	PPLA2	30	Khabarovsk		
+2130188	Hakodate	JP	PPLA2	12	Hokkaido	2130184	Hakodate Shi
+2279755	Yamoussoukro	CI	PPLC	81	Lacs District		
+2505854	Bab Ezzouar	DZ	PPL	01	Algiers	2500886	Daïra de Dar el Beïda
+2973783	Strasbourg	FR	PPLA	44	Grand Est	67	Bas-Rhin
+1214204	Pematangsiantar	ID	PPL	26	North Sumatra	1273	Kota Pematang Siantar
+706369	Khmelnytskyi	UA	PPLA	09	Khmelnytskyi	6804	Khmelnytskyy Raion
+1671467	Neihu	TW	PPL	04	Taiwan	TPE	Taipei City
+1849796	Tsu	JP	PPLA	23	Mie	1849544	Tsu-shi
+3654667	Loja	EC	PPLA	12	Loja	1101	Loja
+1818673	Tai Po	HK	PPLA	NTP	Tai Po		
+1514896	Isfara	TJ	PPLA2	03	Sughd		
+3347719	Luena	AO	PPLA	14	Moxico		
+1632228	Pasarkemis	ID	PPL	30	West Java		
+3447186	Taboão da Serra	BR	PPLA2	27	São Paulo	3552809	Taboão da Serra
+1220253	Istaravshan	TJ	PPLA2	03	Sughd	8216028	Istaravshan District
+1848522	Yao	JP	PPLA2	32	Osaka	1848519	Yao-shi
+359173	Banī Suwayf	EG	PPLA	18	Beni Suweif		
+3557689	Guantánamo	CU	PPLA	10	Guantánamo Province	3509	Municipio de Guantánamo
+1728930	Baguio	PH	PPLA	15	Cordillera	10	Province of Benguet
+3454031	Petrópolis	BR	PPL	21	Rio de Janeiro	3303906	Petrópolis
+710791	Cherkasy	UA	PPLA	01	Cherkasy	7108	Cherkasy Raion
+289888	Ar Rayyān	QA	PPLA	06	Baladīyat ar Rayyān		
+965289	Polokwane	ZA	PPLA	09	Limpopo	DC35	Capricorn District Municipality
+3196359	Ljubljana	SI	PPLC	61	Ljubljana		
+1139715	Jalālābād	AF	PPLA	18	Nangarhar	801	Jalālābād
+170794	Deir ez-Zor	SY	PPLA	07	Deir ez-Zor		
+3121424	Gijón	ES	PPLA3	34	Asturias	O	Province of Asturias
+106297	Hafar Al-Batin	SA	PPL	06	Eastern Province		
+1860704	Kakogawachō-honmachi	JP	PPL	13	Hyōgo	1860702	Kakogawa Shi
+11048322	Sector 5	RO	PPLX	10	București	179132	Municipiul Bucureşti
+9645072	Quận Sáu	VN	PPLA2	79	Ho Chi Minh City (HCMC)	775	Quận Sáu
+11962376	Capao Redondo	BR	PPLX	27	São Paulo	3550308	São Paulo
+1574023	Mỹ Tho	VN	PPLA	82	Dong Thap	815	Thành Phố Mỹ Tho
+2111901	Mito	JP	PPLA	14	Ibaraki	2111899	Mito Shi
+2651347	Derby	GB	PPLA2	ENG	England	D2	Derby
+339219	Dessie	ET	PPL	46	Amhara		
+3448744	São José	BR	PPL	26	Santa Catarina	4216602	São José
+2867543	Münster	DE	PPLA2	07	North Rhine-Westphalia	055	Regierungsbezirk Münster
+1580410	Hạ Long	VN	PPLA	22	Quảng Ninh	193	Hạ Long District
+2921466	Gelsenkirchen	DE	PPLA3	07	North Rhine-Westphalia	055	Regierungsbezirk Münster
+1702540	Malolos	PH	PPLA2	03	Central Luzon	13	Province of Bulacan
+2637487	Southampton	GB	PPLA2	ENG	England	M4	Southampton
+1732901	Kapar	MY	PPL	12	Selangor	1704	Klang
+748879	Çorum	TR	PPLA	19	Çorum	7732348	Corum
+2911293	Eimsbüttel	DE	PPLX	04	Hamburg	00	
+3430697	Merlo	AR	PPLA2	01	Buenos Aires	06539	Partido de Merlo
+1884138	Yeosu	KR	PPLA2	16	Jeollanam-do	36020	Yeosu-si
+1841066	Mokpo	KR	PPLA2	16	Jeollanam-do	36010	Mokpo-si
+1283581	Birgañj	NP	PPL	2	Madhesh	12095502	Parsa
+466806	Yoshkar-Ola	RU	PPLA	45	Mariy-El Republic		
+7838895	Russeifa	JO	PPL	17	Zarqa		
+349158	Shibīn al Kawm	EG	PPLA	09	Monufia		
+6317872	Parauapebas	BR	PPL	16	Pará	1505536	Parauapebas
+3682385	Floridablanca	CO	PPLA2	26	Santander Department	68276	Floridablanca
+1850158	Tokushima	JP	PPLA	39	Tokushima	1850156	Tokushima Shi
+487495	Sterlitamak	RU	PPLA2	08	Bashkortostan Republic		
+325330	Adıyaman	TR	PPLA	02	Adıyaman Province	7732069	Adıyaman
+3392998	Parnamirim	BR	PPLA2	22	Rio Grande do Norte	2403251	Parnamirim
+1841598	Gyeongsan-si	KR	PPLA2	14	Gyeongsangbuk-do	37100	Gyeongsan-si
+347796	Sohag	EG	PPLA	24	Sohag		
+1856199	Nagaoka	JP	PPLA2	29	Niigata	1856195	Nagaoka Shi
+6318632	Sapopemba	BR	PPLX	27	São Paulo	3550308	São Paulo
+6544100	Eixample	ES	PPLX	56	Catalonia	B	Província de Barcelona
+6141256	Saskatoon	CA	PPL	11	Saskatchewan	4711066	Saskatoon
+2500017	Djelfa	DZ	PPLA	22	Djelfa		
+5336899	Chula Vista	US	PPL	CA	California	073	San Diego County
+1852225	Shimonoseki	JP	PPL	45	Yamaguchi	1852222	Shimonoseki Shi
+5174035	Toledo	US	PPLA2	OH	Ohio	095	Lucas County
+710719	Chernivtsi	UA	PPLA	03	Chernivtsi	7306	Chernivetskyi Raion
+158027	Kibaha	TZ	PPLA	02	Pwani	0607	Kibaha Town
+1880216	Tampines Estate	SG	PPLX	00			
+3031582	Bordeaux	FR	PPLA	75	Nouvelle-Aquitaine	33	Gironde
+3247449	Aachen	DE	PPLA3	07	North Rhine-Westphalia	053	Regierungsbezirk Köln
+2797656	Gent	BE	PPL	VLG	Flanders	VOV	Provincie Oost-Vlaanderen
+3462089	Gravataí	BR	PPLA2	23	Rio Grande do Sul	4309209	Gravataí
+1701472	Mantampay	PH	PPL	10	Northern Mindanao	34	Province of Lanao del Norte
+4004886	Nogales	MX	PPL	26	Sonora	043	Nogales
+380148	El Daein	SD	PPLA	60	Eastern Darfur		
+36618	Dezfūl	IR	PPL	15	Khuzestan		
+1842025	Gunsan	KR	PPL	03	Jeollabuk-do	35020	Gunsan-si
+3394682	Mossoró	BR	PPL	22	Rio Grande do Norte	2408003	Mossoró
+2392087	Porto-Novo	BJ	PPLC	16	Ouémé		
+5099836	Jersey City	US	PPLA2	NJ	New Jersey	017	Hudson County
+3654410	Manta	EC	PPLA2	14	Manabí	1308	Manta
+5511077	Reno	US	PPLA2	NV	Nevada	031	Washoe County
+2389422	Bégoua	CF	PPL	17	Ombella-M'Poko	7731896	Bimbo Sub-Prefecture
+3652350	Riobamba	EC	PPLA	06	Chimborazo Province	0601	Riobamba
+300619	Sivas	TR	PPLA	58	Sivas	7732989	Sivas
+2633691	Wolverhampton	GB	PPLA2	ENG	England	Q3	Wolverhampton
+1819873	Fanling	HK	PPL	NNO	North District		
+1678836	Chiayi City	TW	PPLA2	04	Taiwan	CYI	Chiayi
+11611632	Fuchū	JP	PPLA2	40	Tokyo	1864148	Fuchū-shi
+1881953	Jurong Town	SG	PPL	05			
+124878	Marāgheh	IR	PPL	42	Razavi Khorasan		
+124877	Marāgheh	IR	PPLA2	33	East Azerbaijan		
+3429652	Quilmes	AR	PPLA2	01	Buenos Aires	06658	Partido de Quilmes
+1863985	Fukui-shi	JP	PPLA	06	Fukui	1863982	Fukui-shi
+2869894	Mönchengladbach	DE	PPLA3	07	North Rhine-Westphalia	051	Düsseldorf District
+13060482	Bagong Silang	PH	PPLA4	NCR	National Capital Region	137500000	Northern Manila District
+686967	Zhytomyr	UA	PPLA	27	Zhytomyr	1804	Zhytomyr Raion
+11962429	Sacomã	BR	PPLX	27	São Paulo	3550308	São Paulo
+13546341	Rangel	AO	PPLX	20	Luanda	2240445	Luanda Municipality
+161218	Bariadi	TZ	PPLA3	31	Simiyu	2401	Bariadi
+1069166	Antsirabe	MG	PPLA	12	Vakinankaratra	12108	Antsirabe I District
+5289282	Chandler	US	PPL	AZ	Arizona	013	Maricopa County
+363619	Yei	SS	PPL	01	Central Equatoria		
+1514230	Chilanzar	UZ	PPLX	13	Tashkent		
+634963	Tampere	FI	PPLA	06	Pirkanmaa	064	Tampere
+1062663	Mahajanga	MG	PPLA	41	Boeny	41401	Mahajanga I
+13353696	Minato City	JP	PPLA2	40	Tokyo	1857091	Minato-ku
+4920423	Fort Wayne	US	PPLA2	IN	Indiana	003	Allen County
+2640194	Plymouth	GB	PPLA2	ENG	England	K4	Plymouth
+1701053	Marawi City	PH	PPLA2	14	Autonomous Region in Muslim Mindanao	35	Province of Lanao del Sur
+1882115	Tampines New Town	SG	PPLX	00			
+1512979	Qo‘qon	UZ	PPL	03	Fergana		
+692194	Sumy	UA	PPLA	21	Sumy	5908	Sumskyi Raion
+11962427	Jardim Sao Luis	BR	PPLX	27	São Paulo	3550308	São Paulo
+1684712	Tacloban	PH	PPLA2	08	Eastern Visayas	37	Province of Leyte
+2954172	Augsburg	DE	PPLA2	02	Bavaria	097	Swabia
+3450909	Rondonópolis	BR	PPL	14	Mato Grosso	5107602	Rondonópolis
+2185964	North Shore	NZ	PPLX	E7	Auckland	076	Auckland
+293703	Rishon LeTsiyyon	IL	PPL	02	Central District		
+1862462	Hiratsuka	JP	PPLA2	19	Kanagawa	1862461	Hiratsuka Shi
+2636841	Stoke-on-Trent	GB	PPLA2	ENG	England	N4	Stoke-on-Trent
+3463030	Foz do Iguaçu	BR	PPLA2	18	Paraná	4108304	Foz do Iguaçu
+5110629	Buffalo	US	PPLA2	NY	New York	029	Erie County
+3164527	Verona	IT	PPLA2	20	Veneto	VR	Provincia di Verona
+1584071	Ðà Lạt	VN	PPLA	68	Lam Dong	672	Thành Phố Đà Lạt
+3836564	San Salvador de Jujuy	AR	PPLA	10	Jujuy	38021	Departamento de Doctor Manuel Belgrano
+4464368	Durham	US	PPLA2	NC	North Carolina	063	Durham County
+1881955	Jurong West	SG	PPL	00			
+3104499	Gasteiz / Vitoria	ES	PPLA	59	Basque Country	VI	Araba / Álava
+4005775	Gómez Palacio	MX	PPLA2	10	Durango	007	Gómez Palacio
+3466779	Cascavel	BR	PPL	18	Paraná	4104808	Cascavel
+4171563	St. Petersburg	US	PPL	FL	Florida	103	Pinellas County
+3120619	L'Hospitalet de Llobregat	ES	PPL	56	Catalonia	B	Província de Barcelona
+3099424	Gdynia	PL	PPL	82	Pomerania	2262	Gdynia
+1646559	Cilacap	ID	PPLA2	07	Central Java	3301	Kabupaten Cilacap
+5359777	Irvine	US	PPL	CA	California	059	Orange County
+5992996	Kitchener	CA	PPLA2	08	Ontario	3530	Regional Municipality of Waterloo
+6544489	Latina	ES	PPLX	29	Madrid	M	Provincia de Madrid
+3997479	Los Mochis	MX	PPLA2	25	Sinaloa	001	Ahome
+2051523	Bratsk	RU	PPLA2	20	Irkutsk Oblast	11749372	Bratsk Urban Okrug
+3522210	Pachuca de Soto	MX	PPLA	13	Hidalgo	048	Pachuca de Soto
+919009	Chingola	ZM	PPLA2	08	Copperbelt	919006	Chingola District
+2642465	Milton Keynes	GB	PPLA2	ENG	England	I6	Milton Keynes
+3461311	Indaiatuba	BR	PPLA2	27	São Paulo	3520509	Indaiatuba
+4705349	Laredo	US	PPLA2	TX	Texas	479	Webb County
+1002108	Germiston	ZA	PPLA2	06	Gauteng	EKU	Ekurhuleni Metropolitan Municipality
+3878431	Ñuñoa	CL	PPLX	12	Santiago Metropolitan	131	Provincia de Santiago
+2392204	Parakou	BJ	PPLA	10	Borgou		
+215771	Isiro	CD	PPLA	16	Haut-Uele	01	Isiro
+116996	Sari	IR	PPLA	35	Māzandarān		
+1882316	Woodlands	SG	PPL	03			
+1215502	Banda Aceh	ID	PPLA	01	Aceh	1171	Kota Banda Aceh
+3522507	Oaxaca	MX	PPLA	20	Oaxaca	067	Oaxaca de Juárez
+3347019	Mossamedes	AO	PPLA	13	Namibe		
+99106	Al Madīnah	IQ	PPLA2	02	Basra	9166563	Al-Midaina District
+1897007	Hanam	KR	PPL	13	Gyeonggi-do	31180	Hanam-si
+1608133	Mueang Nonthaburi	TH	PPLA	38	Nonthaburi	1201	Amphoe Mueang Nonthaburi
+1626542	Sorong	ID	PPLA	PD	Southwest Papua	9171	Kota Sorong
+2246452	Saint-Louis	SN	PPLA	14	Saint-Louis		
+1735166	Batu Caves	MY	PPL	12	Selangor	1701	Gombak
+3456068	Novo Hamburgo	BR	PPL	23	Rio Grande do Sul	4313409	Novo Hamburgo
+6544493	Carabanchel	ES	PPLX	29	Madrid	M	Provincia de Madrid
+3465284	Cotia	BR	PPLA2	27	São Paulo	3513009	Cotia
+293918	Petaẖ Tiqva	IL	PPL	02	Central District		
+1513243	Marg‘ilon	UZ	PPL	03	Fergana		
+2394092	Godomè	BJ	PPL	09	Atlantique	7874152	Commune of Abomey-Calavi
+683844	Braşov	RO	PPLA	09	Brașov County	40198	Municipiul Braşov
+1560565	Xuân Lộc	VN	PPL	75	Dong Nai	732	Thị Xã Long Khánh
+3444914	Vitória da Conquista	BR	PPL	05	Bahia	2933307	Vitória da Conquista
+962367	Richards Bay	ZA	PPLA2	02	KwaZulu-Natal	DC28	uThungulu District Municipality
+350550	Qina	EG	PPLA	23	Qena		
+632453	Vantaa	FI	PPLA3	01	Uusimaa	011	Helsinki sub-region
+2735943	Porto	PT	PPLA	17	Porto	1312	Porto
+2163355	Hobart	AU	PPLA	06	Tasmania	62810	Hobart
+379555	El Fasher	SD	PPLA	55	Northern Darfur		
+2244799	Thiès Nones	SN	PPL	07	Thiès		
+3633622	Los Teques	VE	PPLA	15	Miranda	1510	Municipio Guaicaipuro
+3835869	Santiago del Estero	AR	PPLA	22	Santiago del Estero	86049	Departamento de Capital
+2481700	Sétif	DZ	PPLA	12	Sétif		
+140044	Borūjerd	IR	PPLA2	23	Lorestan Province		
+32767	Qarchak	IR	PPLA2	26	Tehran		
+325303	Afyonkarahisar	TR	PPLA	03	Afyonkarahisar Province	7732070	Afyonkarahisar
+311111	İskenderun	TR	PPLA2	31	Hatay	437928	İskenderun İlçesi
+3928245	Santiago de Surco	PE	PPLX	15	Lima region	1501	Lima
+179330	Thika	KE	PPL	05	Nairobi County		
+1690039	San Fernando	PH	PPLA	03	Central Luzon	50	Province of Pampanga
+3347353	Menongue	AO	PPLA	04	Cuando Cobango		
+13535744	Holosiyiv	UA	PPLX	12	Kyiv City		
+248583	Ḩayy Khildā	JO	PPLX	16	Amman		
+333772	Jimma	ET	PPL	51	Oromiya		
+3462315	Governador Valadares	BR	PPL	15	Minas Gerais	3127701	Governador Valadares
+665087	Timişoara	RO	PPLA	36	Timiș County	155243	Municipiul Timişoara
+3464305	Embu das Artes	BR	PPL	27	São Paulo	3515004	Embu das Artes
+3537906	Santa Clara	CU	PPLA	16	Villa Clara Province	2609	Municipio de Santa Clara
+3119841	A Coruña	ES	PPLA3	58	Galicia	C	Provincia da Coruña
+1706684	Libertad	PH	PPL	13	Caraga	02	Province of Agusan del Norte
+2911296	Altona	DE	PPLX	04	Hamburg	00	
+4000900	La Paz	MX	PPLA	03	Baja California Sur	003	La Paz
+95005	Kelar	IQ	PPLA2	05	Sulaymaniyah	9166600	Kalar District
+7280708	Colonia del Valle	MX	PPLX	09	Mexico City	014	Benito Juárez
+787657	Niš	RS	PPLA2	SE	Central Serbia	20	Nišava
+366847	Singa	SD	PPLA	58	Sennar		
+3872348	San Bernardo	CL	PPLA2	12	Santiago Metropolitan	134	Provincia de Maipo
+1851604	Sōka	JP	PPLA2	34	Saitama	7464123	Sōka Shi
+925475	Mzuzu	MW	PPLA	N	Northern Region	15	Mzimba District
+5911606	Burnaby	CA	PPLA3	02	British Columbia	5915	Metro Vancouver Regional District
+5525577	Lubbock	US	PPLA2	TX	Texas	303	Lubbock County
+2110556	Yamagata	JP	PPLA	44	Yamagata	2110552	Yamagata Shi
+3516109	Tehuacán	MX	PPLA2	21	Puebla	156	Tehuacán
+2992166	Montpellier	FR	PPLA2	76	Occitanie	34	Hérault
+3100946	Częstochowa	PL	PPLA3	83	Silesia	2464	Częstochowa
+1321937	Insein	MM	PPL	17	Yangon	MMR013D001	Yangon (North)
+2940132	Chemnitz	DE	PPLA3	13	Saxony	00	
+324496	Aksaray	TR	PPLA	75	Aksaray	7732073	Aksaray
+3841956	Paraná	AR	PPLA	08	Entre Rios	30084	Departamento de Paraná
+3583446	San Miguel	SV	PPLA	09	San Miguel Department		
+514734	Orsk	RU	PPLA2	55	Orenburg Oblast		
+944986	Vanderbijlpark	ZA	PPLA3	06	Gauteng	DC42	Sedibeng District Municipality
+3645213	Coro	VE	PPLA	11	Falcón	1114	Municipio Miranda
+2891122	Kiel	DE	PPLA	10	Schleswig-Holstein	00	
+3465927	Colombo	BR	PPLA2	18	Paraná	4105805	Colombo
+933773	Gaborone	BW	PPLC	14	Gaborone		
+353229	Al ‘Āshir min Ramaḑān	EG	PPL	14	Sharqia		
+3874960	Puerto Montt	CL	PPLA	14	Los Lagos Region	101	Provincia de Llanquihue
+2641430	Northampton	GB	PPLA2	ENG	England	WNH	West Northamptonshire
+3937513	Juliaca	PE	PPLA3	21	Puno	2111	Provincia de San Román
+1864134	Fuji	JP	PPLA2	37	Shizuoka	1864089	Fuji Shi
+695594	Rivne	UA	PPLA	19	Rivne	5606	Rivne Raion
+2281606	Sinfra	CI	PPL	92	Zanzan District		
+485239	Syktyvkar	RU	PPLA	34	Komi	485241	Syktyvdinskiy Rayon
+132892	Gorgān	IR	PPLA	37	Golestan		
+1497543	Nizhnevartovsk	RU	PPLA2	32	Khanty-Mansia		
+2755251	Groningen	NL	PPLA	04	Groningen	0014	Gemeente Groningen
+1283582	Biratnagar	NP	PPL	1	Koshi	12095492	Morang
+2945024	Braunschweig	DE	PPLA3	06	Lower Saxony	00	
+3625542	Valera	VE	PPLA2	21	Trujillo	2120	Municipio Valera
+1300466	Bago	MM	PPLA	16	Bago Region	MMR007D001	Bago District
+738648	Trabzon	TR	PPLA	61	Trabzon	9549891	Ortahisar
+304827	Manisa	TR	PPLA	45	Manisa		
+1852899	Sasebo	JP	PPLA2	27	Nagasaki	1852895	Sasebo Shi
+2027667	Angarsk	RU	PPLA2	20	Irkutsk Oblast		
+1864624	Chigasaki	JP	PPLA2	19	Kanagawa	1864622	Chigasaki Shi
+1864518	Chōfu	JP	PPLA2	40	Tokyo	1864514	Chōfu-shi
+64435	Berbera	SO	PPL	20	Woqooyi Galbeed		
+2284647	Man	CI	PPLA	78	Montagnes		
+518255	Novorossiysk	RU	PPLA2	38	Krasnodar Krai		
+2110681	Tsukuba	JP	PPLA2	14	Ibaraki	7452809	Tsukuba Shi
+3899361	Arica	CL	PPLA	16	Arica y Parinacota Region	151	Provincia de Arica
+1581326	Hải Dương	VN	PPLA2	31	Hai Phong	288	Thành Phố Hải Dương
+4499612	Winston-Salem	US	PPLA2	NC	North Carolina	067	Forsyth County
+1857519	Matsumoto	JP	PPLA2	26	Nagano	1857516	Matsumoto Shi
+3457692	Marília	BR	PPLA2	27	São Paulo	3529005	Marília
+3688451	Buenaventura	CO	PPLA2	29	Valle del Cauca Department	76109	Buenaventura
+147622	Lankaran	AZ	PPLA	29	Lənkəran		
+3645527	Ciudad Ojeda	VE	PPLA2	23	Zulia	2310	Municipio Lagunillas
+32900	Golestān	IR	PPLA2	26	Tehran	9533739	Shahrestān-e Bahārestān
+550280	Khimki	RU	PPLA2	47	Moscow Oblast	550279	Khimki Urban Okrug
+707753	Horlivka	UA	PPLA2	05	Donetsk	1406	Horlivskyi Raion
+1035025	Nacala	MZ	PPL	06	Nampula		
+523523	Nalchik	RU	PPLA	22	Kabardino-Balkariya Republic	825098	Nalchik Urban Okrug
+2998324	Lille	FR	PPLA	32	Hauts-de-France	59	Département du Nord
+1697018	Ormoc	PH	PPLA3	08	Eastern Visayas	37	Province of Leyte
+2224827	Ngaoundéré	CM	PPLA	10	Adamaoua		
+707471	Ivano-Frankivsk	UA	PPLA	06	Ivano-Frankivsk	2604	Ivano-Frankivskyi Raion
+322165	Balıkesir	TR	PPLA	10	Balıkesir		
+3870011	Temuco	CL	PPLA	04	Araucanía	91	Provincia de Cautín
+4776222	Norfolk	US	PPLA2	VA	Virginia	710	City of Norfolk
+2884509	Krefeld	DE	PPLA3	07	North Rhine-Westphalia	051	Düsseldorf District
+1329221	Amarapura	MM	PPLA3	08	Mandalay Region	MMR010D001	Mandalay District
+109435	Al Jubayl	SA	PPL	06	Eastern Province		
+2641022	Oldham	GB	PPLA2	ENG	England	K1	Borough of Oldham
+1328421	Pathein	MM	PPLA	03	Ayeyarwady	MMR017D001	Pathein District
+4693003	Garland	US	PPL	TX	Texas	113	Dallas County
+3193044	Podgorica	ME	PPLC	16	Podgorica		
+4700168	Irving	US	PPL	TX	Texas	113	Dallas County
+2874545	Magdeburg	DE	PPLA	14	Saxony-Anhalt	00	
+2756253	Eindhoven	NL	PPL	06	North Brabant	0772	Gemeente Eindhoven
+5586437	Boise	US	PPLA	ID	Idaho	001	Ada County
+2013159	Yakutsk	RU	PPLA	63	Sakha	8617188	Yakutsk
+4752186	Chesapeake	US	PPLA2	VA	Virginia	550	City of Chesapeake
+8594709	Thành Phố Bà Rịa	VN	PPLA	79	Ho Chi Minh City (HCMC)	748	Thành Phố Bà Rịa
+3378644	Georgetown	GY	PPLC	12	Demerara-Mahaica		
+55671	Kismayo	SO	PPLA	09	Lower Juba		
+1219649	Türkmenabat	TM	PPLA	04	Lebap		
+2518559	Elche	ES	PPLA3	60	Valencia	A	Provincia de Alicante
+212902	Kindu	CD	PPLA	10	Maniema	01	Kindu
+521118	Nizhnekamsk	RU	PPLA2	73	Tatarstan Republic		
+680332	Craiova	RO	PPLA	17	Dolj	69900	Municipiul Craiova
+2517117	Granada	ES	PPLA2	51	Andalusia	GR	Provincia de Granada
+1853303	Saga	JP	PPLA	33	Saga	1853274	Saga Shi
+563708	Dzerzhinsk	RU	PPLA2	51	Nizhny Novgorod Oblast		
+1028918	Pemba	MZ	PPLA	01	Cabo Delgado Province		
+149879	Singida	TZ	PPLA	16	Singida	1304	Singida Urban District
+157738	Kigoma	TZ	PPLA	05	Kigoma	1604	Kigoma Ujiji Municipal
+5350734	Fremont	US	PPL	CA	California	001	Alameda County
+3843123	Neuquén	AR	PPLA	15	Neuquen	58035	Departamento de Confluencia
+12076997	José C. Paz	AR	PPLA2	01	Buenos Aires	06412	Partido de José C. Paz
+54225	Marka	SO	PPLA	14	Lower Shabeelle		
+1859884	Kasukabe	JP	PPLA2	34	Saitama	8304213	Kasukabe Shi
+5811696	Spokane	US	PPLA2	WA	Washington	063	Spokane County
+266826	Tripoli	LB	PPLA	09	Liban-Nord		
+6059891	Longueuil	CA	PPLA2	10	Quebec	16	Montérégie
+741100	Ordu	TR	PPLA	52	Ordu	9548904	Altınordu
+3805673	San Fernando de Apure	VE	PPLA	03	Apure	0407	Municipio San Fernando
+3727135	Croix-des-Bouquets	HT	PPLA2	11	Ouest	3727134	Arrondissement de Croix des Bouquets
+1705357	Lucena	PH	PPLA2	40	Calabarzon	H2	Province of Quezon
+1571058	Phan Thiết	VN	PPLA	68	Lam Dong	593	Thành Phố Phan Thiết
+294071	Netanya	IL	PPL	02	Central District		
+3571824	Nassau	BS	PPLC	23	New Providence		
+3437056	San Lorenzo	PY	PPL	06	Central Department	1114	San Lorenzo
+2983990	Rennes	FR	PPLA	53	Brittany	35	Ille-et-Vilaine
+2542051	Mohammedia	MA	PPLA3	06	Casablanca-Settat	371	Mohammedia
+1624863	Tanjung Pinang	ID	PPLA2	40	Riau Islands	2172	Kota Tanjung Pinang
+4315588	Baton Rouge	US	PPLA	LA	Louisiana	033	East Baton Rouge Parish
+1517945	Turkestan	KZ	PPLA	10	Turkistan		
+709932	Kamyanske	UA	PPLA2	04	Dnipropetrovsk	1204	Kamianskyi Raion
+295629	Ashdod	IL	PPL	01	Southern District		
+760778	Radom	PL	PPLA2	78	Mazovia	1463	Radom
+4781708	Richmond	US	PPLA	VA	Virginia	760	City of Richmond
+1679136	Chang-hua	TW	PPLA2	04	Taiwan	CHA	Changhua
+1851012	Takarazuka	JP	PPLA2	13	Hyōgo	1851011	Takarazuka Shi
+2416969	Nzérékoré	GN	PPLA	N	Nzérékoré Region	38	Nzerekore Prefecture
+1176615	Islamabad	PK	PPLC	08	Islamabad		
+1268159	Kanchipuram	IN	PPL	25	Tamil Nadu	604	Kancheepuram
+1259385	Port Blair	IN	PPLA	01	Andaman and Nicobar	640	South Andaman
+1256523	Shillong	IN	PPLA	18	Meghalaya	298	East Khāsi Hills
+1253952	Udupi	IN	PPL	19	Karnataka	569	Udupi
+3164603	Venice	IT	PPLA	20	Veneto	VE	Provincia di Venezia
+1274040	Chittorgarh	IN	PPL	24	Rajasthan	126	Chittaurgarh
+1275812	Bhuj	IN	PPLA2	09	Gujarat	468	Kutch
+3098722	Gorzów Wielkopolski	PL	PPLA	76	Lubusz	0861	Gorzów Wielkopolski
+1261481	New Delhi	IN	PPLC	07	Delhi	094	New Delhi
+1274987	Kannur	IN	PPL	13	Kerala	589	Kannur
+616530	Vanadzor	AM	PPLA	06	Lori	13156280	Vanadzor Municipality
+460413	Daugavpils	LV	PPLA	06	Daugavpils		
+733191	Blagoevgrad	BG	PPLA	38	Blagoevgrad	BLG03	Obshtina Blagoevgrad
+1271631	Gangtok	IN	PPLA	29	Sikkim	244	Gangtok
+1169372	Nankana Sahib	PK	PPL	04	Punjab	7419159	Nankāna Sāhib District
+146268	Nicosia	CY	PPLC	04	Nicosia		
+1651944	Vientiane	LA	PPLC	24	Vientiane Prefecture		
+294098	Nazareth	IL	PPLA	03	Northern District		
+1518542	Taldykorgan	KZ	PPLA	12510144	Jetisu Region		
+594739	Šiauliai	LT	PPLA	61	Siauliai	29	Šiauliai
+729794	Kardzhali	BG	PPLA	44	Kardzhali	KRZ16	Obshtina Kardzhali
+1153669	Chiang Rai	TH	PPLA	03	Chiang Rai	5701	Amphoe Mueang Chiang Rai
+3109642	Santiago de Compostela	ES	PPLA	58	Galicia	C	Provincia da Coruña
+934154	Port Louis	MU	PPLC	18	Port Louis		
+1645457	Dili	TL	PPLC	DI	Dili Municipality	601	Vera Cruz
+290340	Manama	BH	PPLC	16	Manama		
+686578	Alba Iulia	RO	PPLA	01	Alba County	1017	Municipiul Alba Iulia
+782756	Korçë	AL	PPLA	46	Korçë County	10944402	Bashkia Korçë
+1272832	Dharamsala	IN	PPL	11	Himachal Pradesh	024	Kāngra
+726174	Targovishte	BG	PPLA	60	Targovishte	TGV35	Obshtina Targovishte
+728378	Pazardzhik	BG	PPLA	48	Pazardzhik	PAZ19	Obshtina Pazardzhik
+2661552	Bern	CH	PPLC	BE	Bern	246	Bern-Mittelland District
+3413829	Reykjavík	IS	PPLC	39	Capital Region	0000	Reykjavíkurborg
+726418	Dobrich	BG	PPLA	40	Dobrich	DOB28	Obshtina Dobrich
+3080165	Zielona Góra	PL	PPLA	76	Lubusz	0862	Zielona Góra
+1252416	Thimphu	BT	PPLC	20	Thimphu District		
+2987914	Perpignan	FR	PPLA2	76	Occitanie	66	Pyrénées-Orientales
+3029241	Caen	FR	PPLA2	28	Normandy	14	Calvados
+2702979	Jönköping	SE	PPLA	08	Jönköping	0680	Jönköpings Kommun
+3038334	Ajaccio	FR	PPLA	94	Corsica	2A	South Corsica
+3035681	Avignon	FR	PPLA2	93	Provence-Alpes-Côte d'Azur	84	Département du Vaucluse
+2960316	Luxembourg	LU	PPLC	LU	Luxembourg	2960317	Ville de Luxembourg
+2766429	Sankt Pölten	AT	PPLA	03	Lower Austria	302	Sankt Pölten Stadt
+3903987	Sucre	BO	PPLC	01	Chuquisaca Department		
+1655559	Luang Prabang	LA	PPLA	17	Luang Prabang Province		
+1515007	Uliastay	MN	PPLA	09	Dzabkhan		
+783148	Gjirokastër	AL	PPLA	45	Gjirokastër County	10944394	Bashkia Gjirokastër
+1820906	Bandar Seri Begawan	BN	PPLC	02	Brunei-Muara District		
+616627	Ijevan	AM	PPLA	09	Tavush	13156181	Ijevan Municipality
+3382160	Cayenne	GF	PPLC	GF	Guyane	973	Guyane
+1177042	Hasilpur	PK	PPL	04	Punjab	1183876	Bahāwalpur District
+3074967	Hradec Králové	CZ	PPLA	82	Královéhradecký kraj	0521	Okres Hradec Králové
+285787	Kuwait City	KW	PPLC	02	Al Asimah		
+2549263	Essaouira	MA	PPLA3	07	Marrakesh-Safi	211	Essaouira
+2653941	Cambridge	GB	PPLA2	ENG	England	C3	Cambridgeshire
+3006787	La Rochelle	FR	PPLA2	75	Nouvelle-Aquitaine	17	Charente-Maritime
+3570675	Fort-de-France	MQ	PPLC	MQ	Martinique	972	Martinique
+2410763	São Tomé	ST	PPLC	02	São Tomé Island	11203920	Água Grande District
+3083955	Świnoujście	PL	PPLA2	87	West Pomerania	3263	Świnoujście
+3044774	Székesfehérvár	HU	PPLA	08	Fejér		
+749780	Çanakkale	TR	PPLA	17	Canakkale	7732344	Canakkale
+1151254	Phuket	TH	PPLA	62	Phuket	8301	Amphoe Mueang Phuket
+1216187	Shahrisabz	UZ	PPL	08	Qashqadaryo		
+3573890	Port of Spain	TT	PPLC	05	Port of Spain		
+3582677	Belize City	BZ	PPLA	01	Belize District		
+1278094	Ayodhya	IN	PPL	36	Uttar Pradesh	177	Ayodhya
+2805615	Würzburg	DE	PPLA2	02	Bavaria	096	Regierungsbezirk Unterfranken
+2800931	Brugge	BE	PPL	VLG	Flanders	VWV	Provincie West-Vlaanderen
+2520611	Cáceres	ES	PPLA2	57	Extremadura	CC	Provincia de Cáceres
+2520600	Cadiz	ES	PPLA2	51	Andalusia	CA	Provincia de Cádiz
+3133895	Tromsø	NO	PPLA	18	Troms	5501	Tromsø
+1608527	Nakhon Sawan	TH	PPLA	16	Nakhon Sawan	6001	Amphoe Mueang Nakhon Sawan
+2413876	Banjul	GM	PPLC	01	Banjul		
+1278667	Anantnag	IN	PPL	12	Jammu and Kashmir	014	Anantnāg
+3374333	Praia	CV	PPLC	14	Praia		
+934985	Mbabane	SZ	PPLC	01	Hhohho Region		
+3118150	Logroño	ES	PPLA	27	La Rioja	LO	Provincia de La Rioja
+3020686	Dunkerque	FR	PPLA3	32	Hauts-de-France	59	Département du Nord
+332288	Lalibela	ET	PPL	46	Amhara		
+2172797	Cairns	AU	PPL	04	Queensland	32080	Cairns
+1264976	Leh	IN	PPL	41	Ladakh	003	Leh
+1303351	Nyaung-U	MM	PPL	08	Mandalay Region	MMR010D005	Nyaung-U District
+615860	Akhaltsikhe	GE	PPLA	72	Samtskhe-Javakheti	615856	Akhaltsikhe Municipality
+1265873	Kozhikode	IN	PPLA2	13	Kerala	591	Kozhikode
+1529376	Korla	CN	PPLA2	13	Xinjiang	6528	Bayinguoleng Menggu Zizhizhou
+601594	Türkmenbaşy	TM	PPL	02	Balkan		
+2633352	York	GB	PPLA2	ENG	England	Q5	City of York
+2032054	Choibalsan	MN	PPLA	06	East Aimak		
+1280849	Kashgar	CN	PPLA2	13	Xinjiang	6531	Kashi Diqu
+2510409	Toledo	ES	PPLA	54	Castille-La Mancha	TO	Province of Toledo
+330546	Massawa	ER	PPLA	06	Northern Red Sea	304	Massawa Subregion
+2661169	Chur	CH	PPLA	GR	Grisons	1848	Region Plessur
+241131	Victoria	SC	PPLC	26	La Rivière Anglaise		
+667268	Sibiu	RO	PPLA	33	Sibiu County	143450	Municipiul Sibiu
+1256949	Sawai Madhopur	IN	PPL	24	Rajasthan	108	Sawāi Mādhopur
+378699	An Nuhūd	SD	PPL	62	West Kordofan		
+344797	Adwa	ET	PPL	53	Tigray		
+1253200	Vidisha	IN	PPL	35	Madhya Pradesh	443	Vidisha
+2994160	Metz	FR	PPLA2	44	Grand Est	57	Moselle
+4795467	Charlotte Amalie	VI	PPLC	030	Saint Thomas Island	17200	Charlotte Amalie
+6324733	St. John's	CA	PPLA	05	Newfoundland and Labrador	1001519	St. John's
+2177091	Ballarat	AU	PPL	07	Victoria	20570	Ballarat
+1273313	Dehradun	IN	PPLA	39	Uttarakhand	060	Dehradun
+1264154	Malappuram	IN	PPL	13	Kerala	592	Malappuram
+1314759	Lashio	MM	PPL	11	Shan State	MMR015D001	Lashio District
+1251081	Anuradhapura	LK	PPLA	30	North Central Province		
+1260728	Palakkad	IN	PPL	13	Kerala	593	Palakkad district
+3383330	Paramaribo	SR	PPLC	16	Paramaribo District		
+2041702	Puryŏng-ŭp	KP	PPL	17	North Hamgyong		
+2659811	Luzern	CH	PPLA	LU	Lucerne	311	Lucerne-Stadt District
+2151437	Rockhampton	AU	PPL	04	Queensland	36370	Rockhampton
+1816080	Cangzhou	CN	PPLA2	10	Hebei	1309	Cangzhou Shi
+292878	Fujairah	AE	PPLA	04	Fujairah		
+3042929	Veszprém	HU	PPLA	23	Veszprém		
+2171085	Coffs Harbour	AU	PPL	02	New South Wales	11800	Coffs Harbour
+1123004	Taloqan	AF	PPLA	26	Takhar	1201	Tāluqān
+729559	Lovech	BG	PPLA	46	Lovech	LOV18	Obshtina Lovech
+596128	Panevėžys	LT	PPLA	60	Panevėžys	27	Panevėžys City
+678817	Drobeta-Turnu Severin	RO	PPLA	26	Mehedinți County	109773	Municipiul Drobeta-Turnu Severin
+2663536	Växjö	SE	PPLA	12	Kronoberg	0780	Växjö Kommun
+2611396	Tórshavn	FO	PPLC	ST	Streymoy	29	Tórshavn
+1527004	Balykchy	KG	PPL	07	Issyk-Kul		
+3160881	Bodø	NO	PPLA	09	Nordland	1804	Bodø
+1288322	Pangkham	MM	PPL	11	Shan State	MMR015D007	Matman
+2781503	Bregenz	AT	PPLA	08	Vorarlberg	802	Politischer Bezirk Bregenz
+3031133	Boulogne-sur-Mer	FR	PPLA3	32	Hauts-de-France	62	Pas-de-Calais
+3443013	Colonia del Sacramento	UY	PPLA	04	Colonia		
+2706767	Helsingborg	SE	PPLA2	27	Skåne	1283	Helsingborg
+3073803	Karlovy Vary	CZ	PPLA	81	Karlovarský kraj	0412	Okres Karlovy Vary
+1529660	Aqsu	CN	PPLA2	13	Xinjiang	6529	Aksu Diqu
+665010	Târgu Jiu	RO	PPLA	19	Gorj County	77812	Municipiul Târgu Jiu
+2758401	Breda	NL	PPL	06	North Brabant	0758	Gemeente Breda
+712160	Bilhorod-Dnistrovskyi	UA	PPLA2	17	Odesa	5104	Bilhorod-Dnistrovskyy Raion
+3174051	Mantova	IT	PPLA2	09	Lombardy	MN	Provincia di Mantova
+2688368	Norrköping	SE	PPLA2	16	Östergötland	0581	Norrköpings Kommun
+3582672	Belmopan	BZ	PPLC	02	Cayo District		
+1279186	Aizawl	IN	PPLA	31	Mizoram	283	Aizawl
+735640	Komotiní	GR	PPLA	ESYE11	East Macedonia and Thrace	02	Nomós Rodópis
+172408	As-Suwayda	SY	PPLA	05	Suwayda		
+667873	Satu Mare	RO	PPLA	32	Satu Mare County	136483	Municipiul Satu Mare
+2986495	Poitiers	FR	PPLA2	75	Nouvelle-Aquitaine	86	Vienne
+1270647	Gurdaspur	IN	PPL	23	Punjab	035	Gurdaspur
+1785018	Zhangzhou	CN	PPLA2	07	Fujian	3506	Zhangzhou Shi
+2658761	Schaffhausen	CH	PPLA	SH	Schaffhausen	1403	Bezirk Schaffhausen
+2918987	Görlitz	DE	PPLA3	13	Saxony	00	
+1276783	Basavakalyan	IN	PPL	19	Karnataka	558	Bīdar
+2168305	Dubbo	AU	PPL	02	New South Wales	18230	Dubbo
+2154219	Orange	AU	PPL	02	New South Wales	16150	Orange
+6119109	Regina	CA	PPLA	11	Saskatchewan	4706027	Regina
+2026609	Blagoveshchensk	RU	PPLA	05	Amur Oblast		
+1182682	Bhawana	PK	PPL	04	Punjab	11886901	Chiniot
+1308910	Mohnyin	MM	PPL	04	Kachin State	MMR001D002	Mohnyin District
+3893894	Concepción	CL	PPLA	06	Biobío	81	Provincia de Concepción
+1269317	Jamnagar	IN	PPL	09	Gujarat	477	Jāmnagar
+98717	Ramadi	IQ	PPLA	01	Anbar	98718	Ramadi District
+705812	Kropyvnytskyy	UA	PPLA	10	Kirovohrad	3504	Kropyvnytskyy Raion
+2874225	Mainz	DE	PPLA	08	Rheinland-Pfalz	00	
+5780993	Salt Lake City	US	PPLA	UT	Utah	035	Salt Lake County
+3194360	Novi Sad	RS	PPLA	VO	Vojvodina	6	South Bačka
+4853828	Des Moines	US	PPLA	IA	Iowa	153	Polk County
+2511174	Santa Cruz de Tenerife	ES	PPLA	53	Canary Islands	TF	Provincia de Santa Cruz de Tenerife
+2513947	Melilla	ES	PPLA	ML	Melilla	ME	Melilla
+648900	Lappeenranta	FI	PPLA	09	South Karelia	091	Lappeenranta
+295277	Eilat	IL	PPL	01	Southern District		
+3047679	Nagykanizsa	HU	PPL	24	Zala County		
+2712414	Gävle	SE	PPLA	03	Gävleborg	2180	Gävle Kommun
+597231	Marijampolė	LT	PPLA	59	Marijampolė County	18	Marijampolė Municipality
+146400	Larnaca	CY	PPLA	03	Larnaka	4000	Lárnaka
+3165185	Trieste	IT	PPLA	06	Friuli Venezia Giulia	TS	Trieste
+4119403	Little Rock	US	PPLA	AR	Arkansas	119	Pulaski County
+4174715	Tallahassee	US	PPLA	FL	Florida	073	Leon County
+2660646	Genève	CH	PPLA	GE	Geneva	2500	Geneva
+2119441	Yuzhno-Sakhalinsk	RU	PPLA	64	Sakhalin Oblast		
+3174953	Lecce	IT	PPLA2	13	Apulia	LE	Provincia di Lecce
+3185728	Durrës	AL	PPLA	42	Durrës County	10944377	Bashkia Durrës
+1253894	Ulhasnagar	IN	PPL	16	Maharashtra	517	Thane
+1253914	Ujjain	IN	PPL	35	Madhya Pradesh	435	Ujjain
+792578	Bitola	MK	PPLA	06	Bitola		
+5224151	Providence	US	PPLA	RI	Rhode Island	007	Providence County
+3083271	Toruń	PL	PPL	73	Kujawsko-Pomorskie	0463	Toruń
+3099759	Elbląg	PL	PPLA2	85	Warmia-Masuria	2861	Elbląg
+295530	Beersheba	IL	PPLA	01	Southern District		
+3833367	Ushuaia	AR	PPLA	23	Tierra del Fuego	94014	Departamento de Ushuaia
+3056508	Žilina	SK	PPLA	08	Žilina Region	511	Okres Žilina
+671768	Oradea	RO	PPLA	05	Bihor County	26564	Municipiul Oradea
+2562305	Valletta	MT	PPLC	60	Valletta		
+2144528	Warrnambool	AU	PPL	07	Victoria	26730	Warrnambool
+2122104	Petropavlovsk-Kamchatsky	RU	PPLA	92	Kamchatka		
+747712	Edirne	TR	PPLA	22	Edirne	13308783	Edirne
+2842647	Saarbrücken	DE	PPLA	09	Saarland	00	
+2761353	Wiener Neustadt	AT	PPLA3	03	Lower Austria	304	Wiener Neustadt Stadt
+2661604	Basel	CH	PPLA	BS	Basel-City	1200	Basel-Stadt
+187968	Malindi	KE	PPL	23	Kilifi County		
+2149645	Shepparton	AU	PPL	07	Victoria	22830	Greater Shepparton
+3915350	Guayaramerín	BO	PPL	03	Beni Department	0802	Provincia Vaca Diez
+1265709	Kulu	IN	PPL	11	Himachal Pradesh	026	Kulu
+668872	Râmnicu Vâlcea	RO	PPLA	39	Vâlcea County	167473	Municipiul Râmnicu Vâlcea
+367544	Suakin	SD	PPL	36	Red Sea		
+593926	Telsiai	LT	PPLA	63	Telsiai	78	Telšiai
+361546	Arīsh	EG	PPLA	27	North Sinai		
+1039536	Maxixe	MZ	PPL	03	Inhambane Province		
+2766824	Salzburg	AT	PPLA	05	Salzburg	501	Salzburg Stadt
+787487	Ohrid	MK	PPLA	E2	Ohrid		
+2186280	Nelson	NZ	PPLA	F5	Nelson Region	052	Nelson City
+3844421	Mendoza	AR	PPLA	13	Mendoza	50028	Departamento de Guaymallén
+4431410	Jackson	US	PPLA	MS	Mississippi	049	Hinds County
+1325211	Hinthada	MM	PPL	03	Ayeyarwady	MMR017D002	Hinthada District
+3188383	Varaždin	HR	PPLA	16	Varaždin	3188382	Grad Varaždin
+2158562	Maryborough	AU	PPL	04	Queensland	33220	Fraser Coast
+1522203	Kokshetau	KZ	PPLA	03	Aqmola		
+2525473	Cagliari	IT	PPLA	14	Sardinia	CA	Provincia di Cagliari
+282615	Nablus	PS	PPLA2	WE	West Bank	7870555	Nablus
+3046526	Pécs	HU	PPLA	02	Baranya		
+2156643	Mount Gambier	AU	PPL	05	South Australia	44620	Mount Gambier
+1822214	Siem Reap	KH	PPLA	24	Siem Reap	1710	Siem Reap
+783814	Zrenjanin	RS	PPLA2	VO	Vojvodina	2	Central Banat
+457954	Liepāja	LV	PPLA	16	Liepāja	0170000	Liepāja
+3021372	Dijon	FR	PPLA	27	Bourgogne	21	Cote d'Or
+3052009	Győr	HU	PPLA	09	Győr-Moson-Sopron		
+1608529	Nakhon Ratchasima	TH	PPLA	27	Nakhon Ratchasima	3001	Amphoe Mueang Nakhon Ratchasima
+1528121	Karakol	KG	PPLA	07	Issyk-Kul		
+1528249	Jalal-Abad	KG	PPLA	03	Jalal-Abad Region		
+3168070	San Marino	SM	PPLC	07	San Marino		
+1315749	Kyonpyaw	MM	PPL	03	Ayeyarwady	MMR017D001	Pathein District
+2198148	Suva	FJ	PPLC	01	Central	12	Rewa Province
+763534	Nowy Sącz	PL	PPLA3	77	Lesser Poland	1262	Nowy Sącz
+616635	Gyumri	AM	PPLA	07	Shirak	13156475	Gyumri Municipality
+6118158	Red Deer	CA	PPL	01	Alberta	4808011	Red Deer
+3580661	George Town	KY	PPLC	10346796	George Town		
+293825	Qiryat Shmona	IL	PPL	03	Northern District		
+2179670	Whanganui	NZ	PPL	F3	Manawatu-Wanganui	037	Whanganui District
+2036581	Jiamusi	CN	PPLA2	08	Heilongjiang	2308	Jiamusi Shi
+3202781	Celje	SI	PPLA	11	Urban Municipality of Celje		
+367308	Shendi	SD	PPL	53	River Nile		
+1272051	Eluru	IN	PPLA2	02	Andhra Pradesh	748	Eluru
+2659496	Neuchâtel	CH	PPLA	NE	Neuchâtel	2404	Neuchâtel District
+1151933	Nakhon Si Thammarat	TH	PPLA	64	Nakhon Si Thammarat	8001	Amphoe Mueang Nakhon Si Thammarat
+266045	Zahlé	LB	PPLA	08	Béqaa		
+610612	Aktau	KZ	PPLA	09	Mangghystaū		
+1135689	Kunduz	AF	PPLA	24	Kunduz	1401	Kunduz
+786827	Požarevac	RS	PPLA2	SE	Central Serbia	11	Branicevo
+2143285	Wodonga	AU	PPL	07	Victoria	27170	Wodonga
+3042237	Douglas	IM	PPLC	9782170	Douglas		
+277130	Baalbek	LB	PPLA	11	Baalbek-Hermel Governorate		
+66093	Yasuj	IR	PPLA	05	Kohgiluyeh and Boyer-Ahmad		
+3838859	Río Gallegos	AR	PPLA	20	Santa Cruz	78021	Departamento de Güer Aike
+2313762	Libenge	CD	PPL	28	Sud-Ubangi	05	Libenge
+6185377	Yellowknife	CA	PPLA	13	Northwest Territories	11995137	North Slave Region
+2659836	Lugano	CH	PPLA2	TI	Ticino	2105	Lugano District
+315373	Erzincan	TR	PPLA	24	Erzincan	13308784	Erzincan
+6071618	Medicine Hat	CA	PPL	01	Alberta	4801006	Medicine Hat
+1279159	Ajmer	IN	PPL	24	Rajasthan	119	Ajmer
+2146108	Traralgon	AU	PPL	07	Victoria	23810	Latrobe (Vic.)
+4076784	Montgomery	US	PPLA	AL	Alabama	101	Montgomery County
+2073124	Darwin	AU	PPLA	03	Northern Territory	71000	Darwin
+1521368	Baikonur	KZ	PPLA	08	Baikonur		
+611847	Sokhumi	GE	PPLA	02	Abkhazia		
+2449067	Timbuktu	ML	PPLA	08	Tombouctou		
+305268	Kütahya	TR	PPLA	43	Kütahya	13308789	Kutahya
+730435	Haskovo	BG	PPLA	43	Haskovo	HKV34	Obshtina Haskovo
+4035413	Apia	WS	PPLC	10	Tuamasaga		
+92138	Al Qā’im	IQ	PPLA2	01	Anbar	9166576	Al-Ka'im District
+459283	Jēkabpils	LV	PPLA	10	Jēkabpils Municipality		
+722437	Békéscsaba	HU	PPLA	03	Bekes County		
+2685750	Östersund	SE	PPLA	07	Jämtland	2380	Östersunds Kommun
+256866	Mytilene	GR	PPLA	ESYE41	North Aegean	51	Lesbos
+2982652	Rouen	FR	PPLA	28	Normandy	76	Seine-Maritime
+2034400	Tongliao	CN	PPLA2	20	Inner Mongolia	1505	Tongliao Shi
+759734	Rzeszów	PL	PPLA	80	Subcarpathia	1863	Rzeszów
+358620	Safaga	EG	PPL	02	Red Sea		
+2164771	Grafton	AU	PPL	02	New South Wales	11730	Clarence Valley
+6354908	Sydney	CA	PPL	07	Nova Scotia	1217	Cape Breton County
+921772	Moroni	KM	PPLC	02	Grande Comore		
+2666199	Uppsala	SE	PPLA	21	Uppsala	0380	Uppsala Kommun
+3426691	Stanley	FK	PPLC	00			
+2173911	Broken Hill	AU	PPL	02	New South Wales	11250	Broken Hill
+3513090	Willemstad	CW	PPLC				
+704147	Kremenchuk	UA	PPLA2	18	Poltava	5302	Kremenchuk Raion
+2038067	Chifeng	CN	PPLA2	20	Inner Mongolia	1504	Chifeng Shi
+617486	Rîbniţa	MD	PPL	58	Transnistria		
+268064	Sidon	LB	PPLA	06	South Governorate	7735345	Caza de Saida
+3421319	Nuuk	GL	PPLC	07	Sermersooq		
+727523	Ruse	BG	PPLA	53	Ruse	RSE27	Obshtina Ruse
+1785036	Zhangye	CN	PPLA2	15	Gansu	6207	Zhangye Shi
+753866	Zamość	PL	PPLA2	75	Lublin	0664	Zamość
+2177671	Armidale	AU	PPL	02	New South Wales	10130	Armidale
+1735106	George Town	MY	PPLA	09	Penang	1105	Daerah Timur Laut
+2657832	Aberdeen	GB	PPLA2	SCT	Scotland	T5	Aberdeen City
+3026613	Charleville-Mézières	FR	PPLA2	44	Grand Est	08	Ardennes
+2729907	Longyearbyen	SJ	PPLC	21	Svalbard	2111	Spitsbergen
+1279945	Jiuquan	CN	PPLA2	15	Gansu	6209	Jiuquan Shi
+721472	Debrecen	HU	PPLA	10	Hajdú-Bihar		
+3577887	Kingstown	VC	PPLC	04	Saint George Parish		
+146617	Famagusta	CY	PPLA	01	Ammochostos	3000	Ammóchostos
+5957776	Fredericton	CA	PPLA	04	New Brunswick	1310	York County
+2168943	Devonport	AU	PPL	06	Tasmania	61610	Devonport
+2662689	Visby	SE	PPLA	05	Gotland	0980	Gotland
+2980291	Saint-Étienne	FR	PPLA2	84	Rhône-Alpes	42	Loire
+3577154	Oranjestad	AW	PPLC	00			
+2686469	Örnsköldsvik	SE	PPLA2	24	Västernorrland	2284	Örnsköldsviks Kommun
+2640729	Oxford	GB	PPLA2	ENG	England	K2	Oxfordshire
+2171845	Cessnock	AU	PPL	02	New South Wales	11720	Cessnock
+285066	Hebron	PS	PPLA2	WE	West Bank	7870658	Al Khalil
+3014728	Grenoble	FR	PPLA2	84	Rhône-Alpes	38	Isère
+99454	Al Fallūjah	IQ	PPLA2	01	Anbar	99455	Falluja District
+1605245	Ubon Ratchathani	TH	PPLA	75	Ubon Ratchathani	3401	Amphoe Mueang Ubon Ratchathani
+1275701	Vijayapura	IN	PPL	19	Karnataka	557	Bijāpur
+1274784	Chandannagar	IN	PPL	28	West Bengal	338	Hugli
+322830	Aydın	TR	PPLA	09	Aydın	9564466	Efeler
+254352	Rethymno	GR	PPLA2	ESYE43	Crete	44	Nomós Rethýmnis
+108435	Ar Rass	SA	PPL	08	Al-Qassim Region		
+323779	Antakya	TR	PPLA	31	Hatay	438417	Antakya İlçesi
+2686657	Örebro	SE	PPLA	15	Örebro	1880	Örebro Kommun
+1263780	Mangaluru	IN	PPL	19	Karnataka	575	Dakshina Kannada
+121110	Piranshahr	IR	PPL	01	West Azerbaijan		
+1229293	Puttalam	LK	PPL	32	North Western Province	62	Puttalam District
+3033123	Besançon	FR	PPLA2	27	Bourgogne	25	Doubs
+261745	Irákleion	GR	PPLA	ESYE43	Crete	45	Heraklion Regional Unit
+1249145	Chilaw	LK	PPL	32	North Western Province	62	Puttalam District
+5750162	Salem	US	PPLA	OR	Oregon	047	Marion County
+2523083	Siracusa	IT	PPLA2	15	Sicily	SR	Provincia di Siracusa
+1788450	Xinzhou	CN	PPLA2	24	Shanxi	1409	Xinzhou Shi
+764862	Międzyrzec Podlaski	PL	PPLA3	75	Lublin	0601	Powiat bialski
+1280737	Lhasa	CN	PPLA	14	Tibet	5401	Lhasa Shi
+2163055	Horsham	AU	PPL	07	Victoria	23190	Horsham
+790744	Gevgelija	MK	PPLA	33	Gevgelija		
+587577	Viljandi	EE	PPLA	20	Viljandimaa	0897	Viljandi linn
+2036427	Jinzhou	CN	PPL	19	Liaoning	2107	Jinzhou Shi
+2694762	Linköping	SE	PPLA	16	Östergötland	0580	Linköpings Kommun
+1806466	Guangyuan	CN	PPLA2	32	Sichuan	5108	Guangyuan Shi
+761168	Przemyśl	PL	PPLA2	80	Subcarpathia	1862	Przemyśl
+2461874	Smara	MA	PPL	11	Laâyoune-Sakia El Hamra	221	Es-Semara
+5920288	Charlottetown	CA	PPLA	09	Prince Edward Island	1102	Queens County
+1784130	Zhoukou	CN	PPLA2	09	Henan	4116	Zhoukou Shi
+732770	Burgas	BG	PPLA	39	Burgas	BGS04	Obshtina Burgas
+1519928	Kostanay	KZ	PPLA	13	Qostanay	1537246	Kostanay Gorodskaya Administratsiya
+3183719	Vlorë	AL	PPLA	51	Vlorë County	10944428	Bashkia Vlorë
+3027487	Châlons-en-Champagne	FR	PPLA2	44	Grand Est	51	Marne
+1307101	Namhkam	MM	PPL	11	Shan State	MMR015D002	Mu Se District
+4044012	Hagåtña	GU	PPLC	AN	Hagatna		
+623317	Polotsk	BY	PPLA2	07	Vitebsk		
+598272	Kėdainiai	LT	PPLA2	57	Kaunas	53	Kėdainiai
+1529651	Jinshanlu	CN	PPLA3	13	Xinjiang	6543	Aletai Diqu
+3003796	Le Havre	FR	PPLA3	28	Normandy	76	Seine-Maritime
+1813253	Lijiang	CN	PPLA2	29	Yunnan	5307	Lijiang Shi
+3576022	Saint John’s	AG	PPLC	04	Saint John Parish		
+1274693	Chānda	IN	PPL	16	Maharashtra	509	Chandrapur
+2762372	Villach	AT	PPLA2	02	Carinthia	202	Villach Stadt
+2036109	Longshan	CN	PPLA2	05	Jilin	2204	Liaoyuan Shi
+3440696	San Carlos	UY	PPL	09	Maldonado	07	San Carlos
+1816705	Beihai	CN	PPLA2	16	Guangxi	4505	Beihai Shi
+255274	Piraeus	GR	PPLA3	ESYE31	Attica	35	Nomós Attikís
+4033936	Papeete	PF	PPLC	01	Îles du Vent	98735	Papeete
+2989317	Orléans	FR	PPLA	24	Centre-Val de Loire	45	Loiret
+1254649	Thanjavur	IN	PPL	25	Tamil Nadu	620	Thanjavur
+1262330	Muzaffarpur	IN	PPL	34	Bihar	216	Muzaffarpur
+3037656	Angers	FR	PPLA2	52	Pays de la Loire	49	Maine-et-Loire
+622739	Rahachow	BY	PPLA2	02	Homyel’ Voblasc’		
+8521444	Bandar-e Emam Khomeyni	IR	PPLA3	15	Khuzestan	449550	Shahrestān-e Bandar-e Māhshahr
+365763	Tonj	SS	PPL	08	Warrap		
+3069011	Olomouc	CZ	PPLA	84	Olomoucký	0712	Okres Olomouc
+1240723	Kegalle	LK	PPL	33	Sabaragamuwa Province	92	Kegalle District
+1513886	Jizzax	UZ	PPLA	15	Jizzakh Region		
+89113	Ajdabiya	LY	PPLA	83	Al Wāḩāt		
+665000	Târgu Secuiesc	RO	PPLA2	15	Covasna County	63740	Municipiul Târgu Secuiesc
+784136	Vršac	RS	PPLA3	VO	Vojvodina	4	South Banat
+3053163	Esztergom	HU	PPLA2	12	Komárom-Esztergom		
+3579732	Basse-Terre	GP	PPLC	GP	Guadeloupe	971	Guadeloupe
+618365	Dubăsari	MD	PPL	58	Transnistria		
+3204541	Banja Luka	BA	PPLA	02	Srpska		
+3576812	Castries	LC	PPLC	03	Castries	20230000	Ciceron
+1803245	Lishui	CN	PPLA2	02	Zhejiang	3311	Lishui Shi
+2218478	Brak	LY	PPL	78	Ash Shāţiʼ		
+3874958	Puerto Natales	CL	PPL	10	Region of Magallanes	124	Provincia de Última Esperanza
+504341	Pskov	RU	PPLA	60	Pskov Oblast		
+2981280	Saint-Brieuc	FR	PPLA2	53	Brittany	22	Côtes-d'Armor
+1792359	Huangshan	CN	PPLA3	01	Anhui	3410	Huangshan Shi
+3133880	Trondheim	NO	PPL	21	Trøndelag	5001	Trondheim
+613988	Khashuri	GE	PPLA2	73	Shida Kartli	613987	Khashuri Municipality
+2462881	Laayoune	EH	PPLA				
+1265491	Kurnool	IN	PPL	02	Andhra Pradesh	552	Kurnool
+1606147	Songkhla	TH	PPLA	68	Songkhla	9001	Amphoe Mueang Songkhla
+678459	Fălticeni	RO	PPLA2	34	Suceava	146539	Municipiul Fãlticeni
+117392	Saqqez	IR	PPL	16	Kurdistan Province		
+2190324	Hamilton	NZ	PPLA	G1	Waikato Region	016	Hamilton City
+2978640	Saint-Malo	FR	PPLA3	53	Brittany	35	Ille-et-Vilaine
+2218840	Bani Walid	LY	PPL	72	Mişrātah		
+2756071	Enschede	NL	PPL	15	Overijssel	0153	Gemeente Enschede
+2473449	Kairouan	TN	PPLA	03	Kairouan		
+1260607	Panjim	IN	PPLA	33	Goa	585	North Goa
+2792413	Liège	BE	PPL	WAL	Wallonia	WLG	Province de Liège
+628634	Dzyarzhynsk	BY	PPLA2	05	Minsk		
+3031009	Bourg-en-Bresse	FR	PPLA2	84	Rhône-Alpes	01	Ain
+3109256	Segovia	ES	PPLA2	55	Castille and León	SG	Provincia de Segovia
+1166933	Renala Khurd	PK	PPL	04	Punjab	7418888	Okāra District
+519336	Velikiy Novgorod	RU	PPLA	52	Novgorod Oblast		
+3114711	Oviedo	ES	PPLA	34	Asturias	O	Province of Asturias
+78751	Mocha	YE	PPL	25	Ta‘izz	1506	Al Mukhā’
+1309611	Myeik	MM	PPL	12	Tanintharyi Region	MMR006D002	Myeik District
+259973	Chios	GR	PPLA2	ESYE41	North Aegean	50	Chios
+2929670	Erfurt	DE	PPLA	15	Thuringia	00	
+355635	Edfu	EG	PPL	16	Aswan		
+674531	Lugoj	RO	PPLA2	36	Timiș County	155350	Municipiul Lugoj
+1276533	Belagavi	IN	PPL	19	Karnataka	555	Belgaum
+3114472	Pamplona	ES	PPLA	32	Navarre	NA	Provincia de Navarra
+1270752	Kalaburagi	IN	PPL	19	Karnataka	579	Gulbarga
+1607708	Phitsanulok	TH	PPLA	12	Phitsanulok	6501	Amphoe Mueang Phitsanulok
+2786545	Sint-Truiden	BE	PPL	VLG	Flanders	VLI	Provincie Limburg
+1276128	Bharatpur	IN	PPL	24	Rajasthan	105	Bharatpur
+2624886	Aalborg	DK	PPLA	19	North Denmark	851	Ålborg Kommune
+3124132	Cuenca	ES	PPLA2	54	Castille-La Mancha	CU	Provincia de Cuenca
+3442750	Dolores	UY	PPL	17	Soriano	02	Dolores
+349340	Sharm el-Sheikh	EG	PPL	26	South Sinai		
+2987967	Périgueux	FR	PPLA2	75	Nouvelle-Aquitaine	24	Dordogne
+1281019	Gujangbagh	CN	PPLA3	13	Xinjiang	6532	Hetian
+339734	Debre Birhan	ET	PPL	46	Amhara		
+1259166	Purnia	IN	PPLA2	34	Bihar	211	Purnia
+3042287	Saint Peter Port	GG	PPLC	6417228	St Peter Port		
+3440571	Santa Lucía	UY	PPL	02	Canelones	02	Santa Lucia
+3025466	Cherbourg	FR	PPLA3	28	Normandy	50	Manche
+3080944	Żagań	PL	PPL	76	Lubusz	0810	Powiat żagański
+2775220	Innsbruck	AT	PPLA	07	Tyrol	701	Innsbruck Stadt
+1185099	Sylhet	BD	PPLA	86	Sylhet Division	6091	Sylhet
+3024635	Clermont-Ferrand	FR	PPLA2	84	Rhône-Alpes	63	Puy-de-Dôme
+681845	Câmpulung Moldovenesc	RO	PPLA2	34	Suceava	146502	Municipiul Câmpulung Moldovenesc
+6185607	Yorkton	CA	PPL	11	Saskatchewan	4709012	Yorkton
+2317285	Basankusu	CD	PPL	02	Équateur	07	Basankusu
+3068160	Pilsen	CZ	PPLA	87	Plzeň Region	0323	Okres Plzeň-město
+3041563	Andorra la Vella	AD	PPLC	07	Andorra la Vella		
+2998286	Limoges	FR	PPLA2	75	Nouvelle-Aquitaine	87	Haute-Vienne
+601734	Daşoguz	TM	PPLA	03	Daşoguz		
+2144764	Wangaratta	AU	PPL	07	Victoria	26700	Wangaratta
+2751283	Maastricht	NL	PPLA	05	Limburg	0935	Gemeente Maastricht
+1813171	Zhangjiajie	CN	PPLA2	11	Hunan	4308	Zhangjiajie Shi
+716935	Nyíregyháza	HU	PPLA	18	Szabolcs-Szatmár-Bereg		
+2038569	Baicheng	CN	PPLA2	05	Jilin	2208	Baicheng Shi
+1261977	Nanded	IN	PPL	16	Maharashtra	511	Nanded
+655194	Jyväskylä	FI	PPLA	13	Central Finland	131	Jyväskylä
+731108	Gotse Delchev	BG	PPL	38	Blagoevgrad	BLG11	Obshtina Gotse Delchev
+3443341	Carmelo	UY	PPL	04	Colonia	01	Carmelo
+1307835	Myingyan	MM	PPL	08	Mandalay Region	MMR010D004	Myingyan District
+3575551	Basseterre	KN	PPLC	03	Saint George Basseterre		
+5134086	Rochester	US	PPLA2	NY	New York	055	Monroe County
+2969392	Vichy	FR	PPLA3	84	Rhône-Alpes	03	Allier
+2498611	Chlef	DZ	PPLA	41	Chlef		
+2875601	Lübeck	DE	PPLA3	10	Schleswig-Holstein	00	
+1256237	Shimla	IN	PPLA	11	Himachal Pradesh	033	Shimla
+2139521	Nouméa	NC	PPLC	02	South Province	98818	Nouméa
+2427697	Moïssala	TD	PPL	19	Mandoul		
+5881576	Pago Pago	AS	PPLC	010	Eastern District		
+3108126	Teruel	ES	PPLA2	52	Aragon	TE	Provincia de Teruel
+1273491	Darbhanga	IN	PPL	34	Bihar	215	Darbhanga
+3037854	Amiens	FR	PPLA2	32	Hauts-de-France	80	Somme
+724443	Košice	SK	PPLA	03	Košice Region		
+2411585	Gibraltar	GI	PPLC	00			
+1170395	Mingora	PK	PPL	03	Khyber Pakhtunkhwa	1164211	Swat
+2481007	Sidi Bel Abbes	DZ	PPLA	30	Sidi Bel Abbès		
+2309527	Malabo	GQ	PPLA	04	Bioko Norte		
+633679	Turku	FI	PPLA	02	Southwest Finland	023	Turku
+1857550	Matsue	JP	PPLA	36	Shimane	1857549	Matsue Shi
+5927969	Corner Brook	CA	PPL	05	Newfoundland and Labrador	1005018	Corner Brook
+1520172	Petropavl	KZ	PPLA	16	North Kazakhstan		
+1512770	Sirdaryo	UZ	PPL	16	Sirdaryo Region		
+591260	Kohtla-Järve	EE	PPL	03	Ida-Virumaa	0321	Kohtla-Järve linn
+2388625	Bocaranga	CF	PPL	13	Ouham-Pendé	9143491	Bocaranga
+3204674	Bačka Palanka	RS	PPLA3	VO	Vojvodina	6	South Bačka
+1859100	Kofu	JP	PPLA	46	Yamanashi	1859096	Kōfu-shi
+3439525	Young	UY	PPL	12	Río Negro Department	02	Young
+3370903	Jamestown	SH	PPLC	02	Saint Helena		
+2164837	Goulburn	AU	PPL	02	New South Wales	13310	Goulburn Mulwaree
+3848950	La Rioja	AR	PPLA	12	La Rioja	46014	Departamento de Capital
+2520058	Cartagena	ES	PPLA3	31	Murcia	MU	Murcia
+2550078	El Jadida	MA	PPL	06	Casablanca-Settat	181	El-Jadida
+6156102	Steinbach	CA	PPL	03	Manitoba		
+2464915	Sousse	TN	PPLA	23	Sousse Governorate	3151	Sousse Médina
+1276609	Begusarai	IN	PPLA2	34	Bihar	222	Begusarāi
+1150533	Sukhothai	TH	PPLA	09	Sukhothai	6401	Amphoe Mueang Sukhothai
+717582	Miskolc	HU	PPLA	04	Borsod-Abaúj-Zemplén		
+1608534	Nakhon Pathom	TH	PPLA	53	Nakhon Pathom	7301	Amphoe Mueang Nakhon Pathom
+1241622	Kandy	LK	PPLA	29	Central Province		
+2219905	Al Khums	LY	PPLA	82	Al Marqab		
+2790471	Namur	BE	PPLA	WAL	Wallonia	WNA	Province de Namur
+2972328	Toulon	FR	PPLA2	93	Provence-Alpes-Côte d'Azur	83	Var
+1175892	Jhang Sadr	PK	PPL	04	Punjab	1175906	Jhang District
+1514879	Khujand	TJ	PPLA	03	Sughd	8209860	Nohiyai Bobojon Ghafurov
+81302	Tobruk	LY	PPLA	79	Al Buţnān		
+1278946	Alwar	IN	PPL	24	Rajasthan	104	Alwar
+333373	Kombolcha	ET	PPL	46	Amhara		
+1278685	Anand	IN	PPLA2	09	Gujarat	482	Anand
+3038789	Abbeville	FR	PPLA3	32	Hauts-de-France	80	Somme
+1153557	Chumphon	TH	PPLA	58	Chumphon	8601	Amphoe Mueang Chumphon
+92002	Ṟuwandiz	IQ	PPLA2	11	Erbil	9878719	Qeza-î Ṟuwandiz
+1605239	Udon Thani	TH	PPLA	76	Udon Thani	4101	Amphoe Mueang Udon Thani
+6160603	Swift Current	CA	PPL	11	Saskatchewan	4708004	Swift Current
+4049979	Birmingham	US	PPLA2	AL	Alabama	073	Jefferson County
+311073	Isparta	TR	PPLA	33	Isparta	13308770	Isparta
+2984114	Reims	FR	PPLA3	44	Grand Est	51	Marne
+1831797	Battambang	KH	PPLA	29	Battambang	0203	Krong Battambang
+643492	Oulu	FI	PPLA	17	North Ostrobothnia	171	Oulu
+1875107	Kusŏng-si	KP	PPL	11	P'yŏngan-bukto		
+665004	Târgu Mureş	RO	PPLA	27	Mureș County	114319	Municipiul Târgu Mureş
+1611439	Chachoengsao	TH	PPLA	44	Chachoengsao	2401	Amphoe Mueang Chachoengsao
+1609776	Khon Kaen	TH	PPLA	22	Khon Kaen	4001	Amphoe Mueang Khon Kaen
+1269321	Jammu	IN	PPLA	12	Jammu and Kashmir	021	Jammu
+2969958	Verdun	FR	PPLA3	44	Grand Est	55	Meuse
+3432043	La Plata	AR	PPLA	01	Buenos Aires	06441	Partido de La Plata
+1282027	Male	MV	PPLC	38	Kaafu Atoll		
+684490	Bocşa	RO	PPLA2	12	Caraș-Severin County	50969	Oraş Bocşa
+3575635	Roseau	DM	PPLC	04	Saint George Parish		
+712165	Bila Tserkva	UA	PPLA2	13	Kyiv	3202	Bilotserkivska Miskrada
+3902202	Tupiza	BO	PPL	07	Potosí Department		
+7626461	Yaren	NR	PPLC	14	Yaren District		
+1513966	Guliston	UZ	PPLA	16	Sirdaryo Region		
+1246294	Galle	LK	PPLA	34	Southern Province		
+1261529	Nellore	IN	PPLA2	02	Andhra Pradesh	550	Nellore
+6051562	Leduc	CA	PPL	01	Alberta	4811016	Leduc
+2267827	Funchal	PT	PPLA	10	Madeira	3103	Funchal
+2800481	Charleroi	BE	PPL	WAL	Wallonia	WHT	Province du Hainaut
+1145352	Charikar	AF	PPLA	40	Parwan	301	Chārīkār
+1270351	Haridwar	IN	PPL	39	Uttarakhand	068	Haridwar
+2772400	Linz	AT	PPLA	04	Upper Austria	401	Linz Stadt
+1513131	Navoiy	UZ	PPLA	07	Navoiy Region		
+1260137	Pathānkot	IN	PPL	23	Punjab	662	Pathankot
+769250	Kielce	PL	PPLA	84	Świętokrzyskie	2661	Kielce
+1254241	Tonk	IN	PPL	24	Rajasthan	120	Tonk
+1147290	Balkh	AF	PPLA2	30	Balkh	1606	Balkh District
+2496049	Ghardaïa	DZ	PPLA	45	Ghardaia		
+602150	Umeå	SE	PPLA	23	Västerbotten	2480	Umeå Kommun
+1611269	Chanthaburi	TH	PPLA	48	Chanthaburi	2201	Amphoe Mueang Chanthaburi
+3868707	Valdivia	CL	PPLA	17	Los Ríos Region	141	Provincia de Valdivia
+3579132	Gustavia	BL	PPLC	00			
+1607532	Phra Nakhon Si Ayutthaya	TH	PPLA	36	Phra Nakhon Si Ayutthaya	1401	Amphoe Phra Nakhon Si Ayutthaya
+1152473	Lampang	TH	PPLA	06	Lampang	5201	Amphoe Mueang Lampang
+146384	Limassol	CY	PPLA	05	Limassol		
+361291	Hurghada	EG	PPLA	02	Red Sea		
+1226260	Trincomalee	LK	PPLA	37	Eastern Province		
+496015	Shakhty	RU	PPLA2	61	Rostov		
+615532	Batumi	GE	PPLA	04	Adjara		
+4032402	Nuku‘alofa	TO	PPLC	02	Tongatapu	11	Kolofo'ou
+1150515	Surat Thani	TH	PPLA	60	Surat Thani	8401	Amphoe Mueang Surat Thani
+2521886	Almería	ES	PPLA2	51	Andalusia	AL	Almería
+1831142	Sihanoukville	KH	PPLA	28	Preah Sihanouk	1801	Krong Preah Sihanouk
+1133453	Maymana	AF	PPLA	07	Faryab	1801	Maīmanah
+1279390	Achalpur	IN	PPL	16	Maharashtra	503	Amravati Division
+2475687	Tlemcen	DZ	PPLA	15	Tlemcen		
+267008	Tyre	LB	PPLA2	06	South Governorate		
+1279290	Agartala	IN	PPLA	26	Tripura	289	West Tripura
+3837702	Catamarca	AR	PPLA	02	Catamarca	10049	Departamento de Capital
+335035	Harar	ET	PPLA	50	Harari		
+2505530	Béchar	DZ	PPLA	38	Béchar	2505528	Daïra de Béchar
+1267635	Karwar	IN	PPL	19	Karnataka	563	Uttar Kannada
+3044310	Szombathely	HU	PPLA	22	Vas County		
+3190261	Split	HR	PPLA	15	Split-Dalmatia	3190259	Grad Split
+1267588	Kāsganj	IN	PPL	36	Uttar Pradesh	202	Kasganj
+4035715	Avarua	CK	PPLC	11695425	Rarotonga		
+3071961	Liberec	CZ	PPLA	83	Liberecký kraj	0513	Okres Liberec
+2478216	Tamanghasset	DZ	PPLA	53	Tamanrasset		
+3374036	Bridgetown	BB	PPLC	08	Saint Michael		
+2455518	Kayes	ML	PPLA	03	Kayes	7701481	Kayes Cercle
+3728474	Cap-Haïtien	HT	PPLA	09	Nord	3728473	Okap
+971534	Mbombela	ZA	PPLA	07	Mpumalanga	DC32	Ehlanzeni District
+2751792	Leeuwarden	NL	PPLA	02	Friesland	0080	Gemeente Leeuwarden
+1152633	Krabi	TH	PPLA	63	Krabi	8101	Amphoe Mueang Krabi
+1269939	Narmadapuram	IN	PPL	35	Madhya Pradesh	449	Narmadapuram district
+3109718	Santander	ES	PPLA	39	Cantabria	S	Provincia de Cantabria
+598098	Klaipėda	LT	PPLA	58	Klaipėda County	21	Klaipėda
+3003603	Le Mans	FR	PPLA2	52	Pays de la Loire	72	Sarthe
+2892518	Kassel	DE	PPLA2	05	Hesse	066	Regierungsbezirk Kassel
+2755003	Haarlem	NL	PPLA	07	North Holland	0392	Gemeente Haarlem
+3165243	Trento	IT	PPLA	17	Trentino-Alto Adige	TN	Provincia autonoma di Trento
+2759661	Arnhem	NL	PPLA	03	Gelderland	0202	Gemeente Arnhem
+727079	Sliven	BG	PPLA	56	Sliven	SLV20	Obshtina Sliven
+1276988	Bargarh	IN	PPL	21	Odisha	370	Baragarh
+2427455	Moundou	TD	PPLA	08	Logone Occidental		
+1295765	Sittwe	MM	PPLA	01	Rakhine	MMR012D001	Sittwe District
+702569	Lutsk	UA	PPLA	24	Volyn	0708	Luts’ka Mis’krada
+3181913	Bolzano	IT	PPLA2	17	Trentino-Alto Adige	BZ	Bolzano
+2448085	Agadez	NE	PPLA	01	Agadez		
+1611110	Chon Buri	TH	PPLA	46	Chon Buri	2001	Mueang Chonburi District
+303195	Osmaniye	TR	PPLA	91	Osmaniye	13308790	Osmaniye
+1153081	Kanchanaburi	TH	PPLA	50	Kanchanaburi	7101	Amphoe Mueang Kanchanaburi
+2468369	Gabès	TN	PPLA	29	Gabès Governorate		
+3874787	Punta Arenas	CL	PPLA	10	Region of Magallanes	121	Provincia de Magallanes
+1256593	Sheopur	IN	PPL	35	Madhya Pradesh	418	Sheopur
+197745	Garissa	KE	PPLA	16	Garissa County		
+2108502	Honiara	SB	PPLC	14	Honiara		
+721239	Eger	HU	PPLA	11	Heves County		
+1218667	Mary	TM	PPLA	05	Mary		
+3061186	Banská Bystrica	SK	PPLA	01	Banská Bystrica Region	601	Okres Banská Bystrica
+3090048	Opole	PL	PPLA	79	Opole Voivodeship	1661	Opole
+1175436	Kahuta	PK	PPL	04	Punjab	1166991	Rawalpindi District
+1242833	Jaffna	LK	PPLA	38	Northern Province		
+2505329	Béjaïa	DZ	PPLA	18	Béjaïa		
+58933	Garoowe	SO	PPLA	18	Nugaal		
+3440714	Salto	UY	PPLA	15	Salto Department		
+3837213	San Juan	AR	PPLA	18	San Juan	70028	Departamento de Capital
+677697	Galaţi	RO	PPLA	18	Galați County	75098	Municipiul Galaţi
+617239	Tiraspol	MD	PPLA	58	Transnistria		
+3578851	Marigot	MF	PPLC	00			
+2479215	Souk Ahras	DZ	PPLA	52	Souk Ahras		
+3573197	Hamilton	BM	PPLC	03	Hamilton city		
+1148311	Asadābād	AF	PPLA	34	Kunar	1001	Asadābād
+2503826	Biskra	DZ	PPLA	19	Biskra		
+500004	Rybinsk	RU	PPLA2	88	Yaroslavl Oblast		
+307654	Kırıkkale	TR	PPLA	79	Kırıkkale	13308772	Kirikkale
+139817	Bushehr	IR	PPLA	22	Bushehr		
+2262963	Setúbal	PT	PPLA	19	Setúbal	1512	Setúbal
+3170147	Pordenone	IT	PPLA2	06	Friuli Venezia Giulia	PN	Pordenone
+3576994	Cockburn Town	TC	PPLC	00			
+1606790	Sakon Nakhon	TH	PPLA	20	Sakon Nakhon	4701	Amphoe Mueang Sakon Nakhon
+2468353	Gafsa	TN	PPLA	30	Gafsa	6154	Gafsa Sud
+726848	Stara Zagora	BG	PPLA	59	Stara Zagora	SZR31	Obshtina Stara Zagora
+2664454	Västerås	SE	PPLA	25	Västmanland	1980	Västerås
+2479536	Skikda	DZ	PPLA	31	Skikda		
+1293625	Dawei	MM	PPLA	12	Tanintharyi Region	MMR006D001	Dawei District
+3513392	Philipsburg	SX	PPLC				
+2990363	Nîmes	FR	PPLA2	76	Occitanie	30	Gard
+3045643	Salgótarján	HU	PPLA	14	Nógrád		
+3893656	Copiapó	CL	PPLA	05	Atacama	31	Provincia de Copiapó
+659180	Hämeenlinna	FI	PPLA	05	Kanta-Häme	051	Hämeenlinna
+3050434	Kecskemét	HU	PPLA	01	Bács-Kiskun		
+3513563	Kralendijk	BQ	PPLC	BO	Bonaire		
+2972191	Tours	FR	PPLA2	24	Centre-Val de Loire	37	Indre-et-Loire
+638936	Rovaniemi	FI	PPLA	19	Lapland	191	Rovaniemi
+1024552	Xai-Xai	MZ	PPLA	02	Gaza Province	9408663	Xai-Xai District
+3835994	Santa Rosa	AR	PPLA	11	La Pampa	42021	Departamento de Capital
+64536	Baidoa	SO	PPLA	04	Bay		
+1266975	Kharagpur	IN	PPL	34	Bihar	226	Munger
+1120985	Zaranj	AF	PPLA	19	Nimroz	2201	Zaranj
+3884373	La Serena	CL	PPLA	07	Coquimbo Region	41	Provincia de Elqui
+250582	Mafraq	JO	PPLA	15	Mafraq		
+2451478	Ségou	ML	PPLA	05	Ségou	7701202	Segou
+1849892	Tottori-shi	JP	PPLA	41	Tottori	1849887	Tottori Shi
+1261205	Nongstoin	IN	PPL	18	Meghalaya	296	West Khasi Hills
+1605215	Uttaradit	TH	PPLA	10	Uttaradit	5301	Amphoe Mueang Uttaradit
+1283318	Janakpur	NP	PPLA	2	Madhesh	12095468	Dhanusa
+1252738	Yeola	IN	PPL	16	Maharashtra	516	Nashik Division
+2548526	Guelmim	MA	PPLA	10	Guelmim-Oued Noun	261	Guelmim
+363417	Dongola	SD	PPLA	43	Northern State		
+785058	Veles	MK	PPLA	F1	Veles		
+309527	Karaman	TR	PPLA	78	Karaman	13308786	Karaman
+3186952	Zadar	HR	PPLA	19	Zadar	11055010	Zadar
+2743477	Zwolle	NL	PPLA	15	Overijssel	0193	Gemeente Zwolle
+2524881	Crotone	IT	PPLA2	03	Calabria	KR	Provincia di Crotone
+1259091	Kollam	IN	PPLA2	13	Kerala	600	Kollam
+1272237	Dumka	IN	PPL	38	Jharkhand	362	Dumka
+1299154	Pyay	MM	PPL	16	Bago Region	MMR008D001	Pyay District
+2457163	Gao	ML	PPLA	09	Gao		
+2965140	Cork	IE	PPLA2	M	Munster	04	County Cork
+3907584	Potosí	BO	PPLA	07	Potosí Department		
+1266330	Kokrajhar	IN	PPL	03	Assam	300	Kokrajhar
+2492913	Jijel	DZ	PPLA	24	Jijel		
+1125444	Shibirghān	AF	PPLA	31	Jowzjan	1701	Shibirghān
+1055429	Toliara	MG	PPLA	51	Atsimo-Andrefana	51501	Toliara I District
+333287	Keren	ER	PPLA	01	Anseba	404	Keren Subregion
+2485801	Ouargla	DZ	PPLA	50	Ouargla		
+2615876	Odense	DK	PPLA2	21	South Denmark	461	Odense Kommune
+683123	Buzău	RO	PPLA	11	Buzău County	44818	Municipiul Buzău
+3622247	Limón	CR	PPLA	06	Limón Province	701	Limón
+3346821	Ondjiva	AO	PPLA	07	Cunene		
+637219	Seinäjoki	FI	PPLA	14	South Ostrobothnia	142	Seinäjoki
+2186313	Napier	NZ	PPLA	F2	Hawke's Bay Region	031	Napier City
+3190586	Slavonski Brod	HR	PPLA	02	Brod-Posavina	3190585	Grad Slavonski Brod
+97990	Baqubah	IQ	PPLA	10	Diyala	99063	Al-Muqdadiya District
+616629	Hrazdan	AM	PPLA	05	Kotayk	13156550	Hrazdan Municipality
+2317397	Bandundu Province	CD	PPLA	20	Kwilu	01	Bandundu
+1307741	Myitkyina	MM	PPLA	04	Kachin State	MMR001D001	Myitkyinā District
+734330	Sérres	GR	PPLA2	ESYE12	Central Macedonia	05	Nomós Serrón
+2472706	Bizerte	TN	PPLA	18	Bizerte Governorate		
+167357	Manbij	SY	PPLA2	09	Aleppo	167355	Manbij District
+4068590	Huntsville	US	PPLA2	AL	Alabama	089	Madison County
+3489460	Montego Bay	JM	PPLA	12	Saint James Parish	816	Down Town Montego Bay
+245785	Abéché	TD	PPLA	12	Ouadaï		
+655808	Joensuu	FI	PPLA	12	North Karelia	122	Joensuu
+1611407	Chaiyaphum	TH	PPLA	26	Chaiyaphum	3601	Amphoe Mueang Chaiyaphum
+2110257	Tarawa	KI	PPLC	01	Gilbert Islands	TW	Tarawa
+2639996	Portsmouth	GB	PPLA2	ENG	England	K6	Portsmouth
+3194351	Novo Mesto	SI	PPLA	J7	Urban Municipality of Novo Mesto		
+664518	Tulcea	RO	PPLA	37	Tulcea County	159614	Municipiul Tulcea
+4956184	Worcester	US	PPLA2	MA	Massachusetts	027	Worcester County
+3573374	The Valley	AI	PPLC	11205396	The Valley		
+601084	Alytus	LT	PPLA	56	Alytus	11	Alytus
+3088972	Piotrków Trybunalski	PL	PPLA2	74	Łódź Voivodeship	1062	Piotrków Trybunalski
+3095049	Koszalin	PL	PPLA2	87	West Pomerania	3261	Koszalin
+59611	Gaalkacyo	SO	PPLA	10	Mudug		
+2453348	Mopti	ML	PPLA	04	Mopti		
+789128	Kragujevac	RS	PPLA2	SE	Central Serbia	12	Šumadija
+725712	Vratsa	BG	PPLA	64	Vratsa	VRC10	Obshtina Vratsa
+3127461	Burgos	ES	PPLA2	55	Castille and León	BU	Provincia de Burgos
+1153671	Chiang Mai	TH	PPLA	02	Chiang Mai	5001	Amphoe Mueang Chiang Mai
+1265830	Rairangpur	IN	PPL	21	Odisha	376	Mayūrbhanj
+731549	Gabrovo	BG	PPLA	41	Gabrovo	GAB05	Obshtina Gabrovo
+3171728	Padova	IT	PPLA2	20	Veneto	PD	Provincia di Padova
+729114	Montana	BG	PPLA	47	Montana	MON29	Obshtina Montana
+2622447	Esbjerg	DK	PPLA2	21	South Denmark	561	Esbjerg Kommune
+2135171	Port-Vila	VU	PPLC	18	Shefa		
+762863	Ostrowiec Świętokrzyski	PL	PPLA2	84	Świętokrzyskie	2607	Powiat ostrowiecki
+2555745	Beni Mellal	MA	PPLA	05	Béni Mellal-Khénifra	091	Beni-Mellal
+3089684	Ostrów Wielkopolski	PL	PPLA2	86	Greater Poland	3017	Powiat ostrowski
+3042638	Zalaegerszeg	HU	PPLA	24	Zala County		
+2465840	Sidi Bouzid	TN	PPLA	33	Sidi Bouzid Governorate		
+1268616	Kaimganj	IN	PPL	36	Uttar Pradesh	159	Farrukhābād
+64460	Beledweyne	SO	PPLA	07	Hiiraan	9179678	Belet Weyne
+649360	Lahti	FI	PPLA	07	Paijat-Hame	071	Lahti
+2702261	Kalmar	SE	PPLA	09	Kalmar	0880	Kalmar Kommun
+2658576	Sitten	CH	PPLA	VS	Valais	2312	Sion District
+3084840	Stargard	PL	PPLA2	87	West Pomerania	3214	Powiat stargardzki
+169389	Idlib	SY	PPLA	12	Idlib		
+1233369	Negombo	LK	PPL	36	Western Province	12	Gampaha District
+3203982	Bjelovar	HR	PPLA	01	Bjelovar-Bilogora	3203981	Grad Bjelovar
+3103402	Bielsko-Biala	PL	PPLA3	83	Silesia	2461	Bielsko-Biała
+1606588	Samut Sakhon	TH	PPLA	55	Samut Sakhon	7401	Amphoe Mueang Samut Sakhon
+1606586	Samut Songkhram	TH	PPLA	54	Samut Songkhram	7501	Amphoe Mueang Samut Songkhram
+3590979	Quetzaltenango	GT	PPLA	13	Quetzaltenango		
+788975	Kruševac	RS	PPLA2	SE	Central Serbia	19	Rasina
+662334	Zalău	RO	PPLA	31	Sălaj County	139704	Municipiul Zalãu
+1293960	Taunggyi	MM	PPLA	11	Shan State	MMR014D001	Taunggyi District
+3696378	Huaraz	PE	PPLA	02	Ancash	0201	Provincia de Huaraz
+3134331	Tønsberg	NO	PPLA	20	Vestfold	3905	Tønsberg
+1524325	Ekibastuz	KZ	PPLA2	11	Pavlodar Region		
+178443	Wajir	KE	PPLA	54	Wajir County		
+2701680	Karlstad	SE	PPLA	22	Värmland	1780	Karlstads Kommun
+3550598	Las Tunas	CU	PPLA	13	Las Tunas Province	3105	Municipio de Las Tunas
+3147474	Lillehammer	NO	PPLA	34	Innlandet	3405	Lillehammer
+3699088	Cajamarca	PE	PPLA	06	Cajamarca Department	0601	Provincia de Cajamarca
+1609032	Lop Buri	TH	PPLA	34	Lopburi	1601	Muang Lop Buri District
+2475475	Touggourt	DZ	PPLA	TG	Touggourt		
+1250161	Batticaloa	LK	PPL	37	Eastern Province	51	Batticaloa District
+604490	Luleå	SE	PPLA	14	Norrbotten	2580	Luleå kommun
+3832899	Viedma	AR	PPLA	16	Rio Negro	62007	Departamento de Adolfo Alsina
+2473572	Mahdia	TN	PPLA	15	Mahdia Governorate	3351	Mahdia
+2497411	El Oued	DZ	PPLA	43	El Oued		
+1260016	Pauri	IN	PPL	39	Uttarakhand	061	Garhwāl
+3204222	Bihać	BA	PPLA2	01	Federation of B&H	3343704	Unsko-Sanski Kanton
+1608597	Mukdahan	TH	PPLA	78	Mukdahan	4901	Amphoe Mueang Mukdahan
+453754	Valmiera	LV	PPLA	31	Valmiera	0250000	Valmiera
+3564124	Cienfuegos	CU	PPLA	08	Cienfuegos Province	2707	Municipio de Cienfuegos
+3577430	Road Town	VG	PPLC	00			
+3186084	Berat	AL	PPLA	40	Berat County	10944368	Bashkia Berat
+3050616	Kaposvár	HU	PPLA	17	Somogy County		
+593672	Utena	LT	PPLA	64	Utena	82	Utena
+725168	Bardejov	SK	PPLA2	05	Prešov Region	701	Okres Bardejov
+2750896	Middelburg	NL	PPLA	10	Zeeland	0687	Gemeente Middelburg
+1611453	Buri Ram	TH	PPLA	28	Buriram	3101	Amphoe Mueang Buriram
+4566385	Mayagüez	PR	PPLA	097	Mayagüez	7268645	Mayagüez Barrio-Pueblo
+935264	Saint-Denis	RE	PPLC	RE	Réunion	974	Réunion
+1654379	Pakse	LA	PPLA	02	Champasak Province		
+2186239	New Plymouth	NZ	PPLA	F9	Taranaki Region	033	New Plymouth District
+2543549	Larache	MA	PPLA3	01	Tanger-Tetouan-Al Hoceima	331	Larache
+2463679	Corfu	GR	PPLA	ESYE22	Ionian Islands	25	Nomós Kerkýras
+2701713	Karlskrona	SE	PPLA	02	Blekinge	1080	Karlskrona Kommun
+1607725	Phichit	TH	PPLA	13	Phichit	6601	Amphoe Mueang Phichit
+3159016	Drammen	NO	PPLA	04	Buskerud	3301	Drammen
+233346	Gulu	UG	PPLA	N	Northern Region	30	Gulu District
+3579925	Saint George's	GD	PPLC	03	Saint George Parish		
+1149698	Phetchaburi	TH	PPLA	56	Phetchaburi	7601	Amphoe Mueang Phetchaburi
+456202	Rēzekne	LV	PPLA	23	Rēzekne	0210000	Rēzekne
+330118	Nek’emtē	ET	PPL	51	Oromiya		
+620391	Volkovysk	BY	PPLA2	03	Grodnenskaya		
+785082	Tetovo	MK	PPLA	E8	Tetovo		
+2659994	Lausanne	CH	PPLA	VD	Vaud	2225	Lausanne District
+3440781	Rivera	UY	PPLA	13	Rivera Department		
+153209	Moshi	TZ	PPLA	06	Kilimanjaro	0306	Moshi Urban District
+2161314	Kingston	NF	PPLC	00			
+3931470	Puerto Maldonado	PE	PPLA	17	Madre de Dios	1701	Provincia de Tambopata
+3837056	San Luis	AR	PPLA	19	San Luis	74056	Juan Martín de Pueyrredón
+1064890	Fianarantsoa	MG	PPLA	21	Upper Matsiatra	21201	Fianarantsoa I
+3909234	Oruro	BO	PPLA	05	Oruro		
+3433899	Formosa	AR	PPLA	09	Formosa	34014	Departamento de Formosa
+2661881	Aarau	CH	PPLA	AG	Aargau	1901	Bezirk Aarau
+728203	Pleven	BG	PPLA	50	Pleven	PVN24	Obshtina Pleven
+1610469	Kalasin	TH	PPLA	23	Kalasin	4601	Amphoe Mueang Kalasin
+590031	Narva	EE	PPLA2	03	Ida-Virumaa	0511	Narva linn
+2381291	Ayoun El Atrous	MR	PPLA	02	Hodh El Gharbi		
+220782	Tadjoura	DJ	PPLA	05	Tadjourah		
+2146142	Townsville	AU	PPL	04	Queensland	37010	Townsville
+2243940	Ziguinchor	SN	PPLA	12	Ziguinchor		
+3947019	Ayacucho	PE	PPLA	05	Ayacucho	0501	Provincia de Huamanga
+182701	Nyeri	KE	PPLA	44	Nyeri County		
+2464701	Tataouine	TN	PPLA	34	Tataouine		
+3188434	Užice	RS	PPLA2	SE	Central Serbia	16	Zlatibor
+1308522	Monywa	MM	PPLA	10	Sagaing Region	MMR005D003	Monywa
+3184935	Lezhë	AL	PPLA	48	Lezhë County	10944410	Bashkia Lezhë
+2708365	Halmstad	SE	PPLA	06	Halland	1380	Halmstads Kommun
+3006767	La Roche-sur-Yon	FR	PPLA2	52	Pays de la Loire	85	Vendée
+64013	Bosaso	SO	PPLA	03	Bari		
+2032814	Arvayheer	MN	PPLA	15	Övörhangay		
+379303	Al-Junaynah	SD	PPLA	47	Western Darfur		
+147429	Naxçıvan	AZ	PPLA	35	Nakhchivan	7669114	Babek Rayon
+363885	Wau	SS	PPLA	09	Western Bahr al Ghazal		
+1253286	Vellore	IN	PPL	25	Tamil Nadu	605	Vellore
+3712076	Colón	PA	PPLA	04	Colón	0301	Distrito de Colón
+1608531	Nakhon Phanom	TH	PPLA	73	Nakhon Phanom	4801	Amphoe Mueang Nakhon Phanom
+3190941	Šibenik	HR	PPLA	13	Šibenik-Knin	3190938	Grad Šibenik
+640999	Pori	FI	PPLA	04	Satakunta	043	Pori
+613607	Kutaisi	GE	PPLA	66	Imereti		
+161616	Balkanabat	TM	PPLA	02	Balkan		
+6180550	Whitehorse	CA	PPLA	12	Yukon	6001009	Whitehorse
+2078127	Flying Fish Cove	CX	PPLC	00			
+2302357	Cape Coast	GH	PPLA	04	Central	202	Cape Coast
+1220798	Panjakent	TJ	PPLA2	03	Sughd		
+3029162	Calais	FR	PPLA3	32	Hauts-de-France	62	Pas-de-Calais
+1607017	Rayong	TH	PPLA	47	Rayong	2101	Amphoe Mueang Rayong
+1253986	Udaipur	IN	PPL	24	Rajasthan	130	Udaipur
+665024	Târgovişte	RO	PPLA	16	Dâmbovița County	65342	Municipiul Târgovişte
+1150490	Tak	TH	PPLA	08	Tak	6301	Amphoe Mueang Tak
+2490098	Mascara	DZ	PPLA	26	Mascara		
+1621020	Aranyaprathet	TH	PPLA2	80	Sa Kaeo	2706	Amphoe Aranyaprathet
+3203521	Brčko	BA	PPLA	BRC	Brčko		
+3110044	Donostia / San Sebastián	ES	PPLA2	59	Basque Country	SS	Gipuzkoa
+3028641	Carcassonne	FR	PPLA2	76	Occitanie	11	Aude
+3098218	Grudziądz	PL	PPL	73	Kujawsko-Pomorskie	0462	Grudziądz
+3696417	Huánuco	PE	PPLA	10	Huánuco Department	1001	Provincia de Huánuco
+3139075	Skien	NO	PPLA	17	Telemark	4003	Skien
+2032614	Baruun-Urt	MN	PPLA	17	Sühbaatar		
+2667303	Trollhättan	SE	PPLA2	28	Västra Götaland	1488	Trollhättan
+663118	Vaslui	RO	PPLA	38	Vaslui County	161945	Municipiul Vaslui
+2633274	Akureyri	IS	PPLA	40	Northeast	6000	Akureyrarkaupstaður
+784024	Zaječar	RS	PPLA2	SE	Central Serbia	15	Zaječar
+990930	Kimberley	ZA	PPLA	08	Northern Cape	DC9	Frances Baard District Municipality
+1228730	Ratnapura	LK	PPLA	33	Sabaragamuwa Province		
+789527	Kičevo	MK	PPLA	43	Kichevo		
+1606033	Suphan Buri	TH	PPLA	51	Suphan Buri	7201	Amphoe Mueang Suphan Buri
+2212775	Sabha	LY	PPLA	75	Sabha District		
+1607552	Phrae	TH	PPLA	07	Phrae	5401	Amphoe Mueang Phrae
+650224	Kuopio	FI	PPLA	11	North Savo	112	Kuopio
+1151426	Phayao	TH	PPLA	41	Phayao	5601	Amphoe Mueang Phayao
+789107	Kraljevo	RS	PPLA2	SE	Central Serbia	18	Raška
+1607737	Phetchabun	TH	PPLA	14	Phetchabun	6701	Amphoe Mueang Phetchabun
+2687700	Nyköping	SE	PPLA	18	Södermanland	0480	Nyköpings Kommun
+2473457	Kasserine	TN	PPLA	02	Kasserine Governorate		
+286282	Sohar	OM	PPLA	11	Al Batinah North		
+654899	Kajaani	FI	PPLA	18	Kainuu	182	Kajaani
+2396518	Port-Gentil	GA	PPLA	08	Ogooué-Maritime		
+2425791	Sarh	TD	PPLA	17	Moyen-Chari		
+3838874	Río Cuarto	AR	PPLA2	05	Cordoba	14098	Departamento de Río Cuarto
+148619	Ağdam	AZ	PPLA	03	Ağdam		
+3171180	Perugia	IT	PPLA	18	Umbria	PG	Provincia di Perugia
+3873775	Rancagua	CL	PPLA	08	O'Higgins Region	61	Provincia de Cachapoal
+255683	Pátra	GR	PPLA	ESYE23	West Greece	38	Nomós Achaḯas
+3193935	Osijek	HR	PPLA	10	County of Osijek-Baranja	3193934	Grad Osijek
+1253084	Vizianagaram	IN	PPLA2	02	Andhra Pradesh	543	Vizianagaram District
+3058202	Piešťany	SK	PPLA2	07	Trnava Region	204	Okres Piešťany
+3190589	Požega	HR	PPLA	11	Požega-Slavonia	3190588	Grad Požega
+233114	Jinja	UG	PPLA	E	Eastern Region	33	Jinja District
+2514169	Marbella	ES	PPLA3	51	Andalusia	MA	Provincia de Málaga
+2278158	Buchanan	LR	PPLA	11	Grand Bassa County		
+1608452	Nan	TH	PPLA	04	Nan	5501	Amphoe Mueang Nan
+289962	Al Khawr	QA	PPLA	04	Al Khor		
+1674199	Yilan	TW	PPLA2	04	Taiwan	ILA	Yilan
+727221	Silistra	BG	PPLA	55	Silistra	SLS31	Obshtina Silistra
+2375558	Zouérat	MR	PPLA	11	Tiris Zemmour		
+1607779	Phatthalung	TH	PPLA	66	Phatthalung	9301	Amphoe Mueang Phatthalung
+188492	Machakos	KE	PPLA	31	Machakos County		
+2189529	Invercargill	NZ	PPLA	F8	Southland	075	Invercargill City
+6941014	Ponta Delgada	PT	PPLA	23	Azores	4203	Ponta Delgada
+3024297	Colmar	FR	PPLA2	44	Grand Est	68	Haut-Rhin
+1831112	Kampot	KH	PPLA	21	Kampot	0708	Kampong Bay
+3077916	České Budějovice	CZ	PPLA	79	Jihočeský kraj	0311	Okres České Budějovice
+3493175	Puerto Plata	DO	PPLA	18	Puerto Plata	1801	Puerto Plata
+1141269	Ghazni	AF	PPLA	08	Ghazni	601	Ghaznī
+2081986	Palikir	FM	PPLC	02	Pohnpei State	SO	Sokehs Municipality
+12226438	Ciudad de la Paz	GQ	PPLC	10	Djibloho		
+4034821	Mata-Utu	WF	PPLC	98613	Uvea		
+6691831	Vatican City	VA	PPLC				
+3041732	Mariehamn	AX	PPLC	211	Mariehamns stad	478	Mariehamn
+2993458	Monaco	MC	PPLC	00	Municipality of Monaco		
+3042030	Vaduz	LI	PPLC	11	Vaduz		
+4036284	Alofi	NU	PPLC	00			
+3042091	Saint Helier	JE	PPLC	3237864	St Helier		
+921815	Mamoudzou	YT	PPLC	97611	Mamoudzou		
+2113779	Majuro	MH	PPLC	190	Majuro Atoll		
+426272	Gitega	BI	PPLC	13	Gitega	7670597	Gitega
+7828758	Saipan	MP	PPLC	110	Saipan		
+4030723	Adamstown	PN	PPLC				
+2110394	Funafuti	TV	PPLC	FUN	Funafuti		
+3424934	Saint-Pierre	PM	PPLC	97502	Saint-Pierre		
+7304591	West Island	CC	PPLC				
+8063361	Ngerulmud	PW	PPLC	07	Melekeok		

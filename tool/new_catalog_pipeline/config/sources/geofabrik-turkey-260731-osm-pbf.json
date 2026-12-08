@@ -1,0 +1,13 @@
+{
+  "dataset_id": "geofabrik-turkey-260731-osm-pbf",
+  "name": "Geofabrik OpenStreetMap Turkey extract",
+  "version": "2026-07-31",
+  "url": "https://download.geofabrik.de/europe/turkey-260731.osm.pbf",
+  "expected_md5": "d7adbe00503740c2664f0b284427dd7a",
+  "license_id": "ODbL-1.0",
+  "role": "recall_name_category_geometry_and_boundary_evidence",
+  "accepted_for_shipping": false,
+  "top_level_dataset": "OpenStreetMap via Geofabrik",
+  "upstream_provider": "OpenStreetMap",
+  "lineage_group": "osm"
+}

@@ -1,0 +1,11 @@
+{
+  "dataset_id": "osm-nominatim-istanbul-administrative-boundary-r223474",
+  "upstream_provider": "OpenStreetMap via Nominatim",
+  "license_id": "ODbL-1.0",
+  "source_kind": "administrative_boundary_reference_geometry",
+  "osm_type": "relation",
+  "osm_relation_id": 223474,
+  "request_uri": "https://nominatim.openstreetmap.org/lookup?osm_ids=R223474&format=geojson&polygon_geojson=1",
+  "response_snapshot_policy": "raw response is retained and SHA-256 pinned; this OSM representation is boundary evidence, not a claim that OpenStreetMap is the legal boundary authority",
+  "acquisition_status": "staging_evidence_for_owner_approved_official_administrative_scope"
+}

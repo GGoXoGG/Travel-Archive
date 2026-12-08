@@ -1,0 +1,115 @@
+{
+  "format": "memory-map-destination-scope-ledger-v1",
+  "policy": {
+    "geometry_contract": "destination-polygon-v2",
+    "candidate_scan_gate": "approval_status=geometry_approved",
+    "membership": "RTree bbox prefilter followed by exact covers(point) on canonical WKB",
+    "priority_areas": "scoring-only; they never widen Destination membership",
+    "official_management_boundary": "retained as independent evidence and never silently substituted for editorial_destination_boundary"
+  },
+  "destinations": [
+    {
+      "candidate_key": "tr:istanbul",
+      "destination_id": null,
+      "geometry_version": "istanbul-osm-r223474-20260801-v1",
+      "geometry_type": "MultiPolygon",
+      "official_or_editorial": "official_administrative_destination_boundary",
+      "source": {
+        "geometry_artifact": "geometry/tr-istanbul-2586fc0995bf6977aa0ab21ac316a982a1c41b237da00b98cb571d0b97d58e9b.wkb",
+        "geometry_evidence_manifest": "geometry/tr-istanbul-2586fc0995bf6977aa0ab21ac316a982a1c41b237da00b98cb571d0b97d58e9b.json",
+        "required_source_class": "frozen official Türkiye administrative-boundary geometry for İstanbul Province, with a reproducible public access path and publication licence",
+        "scope_evidence": [
+          {
+            "title": "Türkiye Ulusal Coğrafi Bilgi Sistemi (TUCBS)",
+            "url": "https://tucbs.gov.tr/",
+            "purpose": "official Turkish geospatial-data service discovery; not yet the frozen geometry artifact"
+          }
+        ]
+      },
+      "source_date": "2026-08-01",
+      "included_places": [
+        "all of İstanbul Province administrative/metropolitan boundary",
+        "Adalar and all other official island components"
+      ],
+      "explicitly_excluded_places": [],
+      "core_polygons": [
+        "complete official İstanbul Province administrative MultiPolygon"
+      ],
+      "satellite_polygons": [],
+      "area_km2": 11268.9,
+      "area_measurement": "spherical coverage area of the frozen administrative-boundary representation, including represented water; not a land-area statistic",
+      "geometry_hash": "2586fc0995bf6977aa0ab21ac316a982a1c41b237da00b98cb571d0b97d58e9b",
+      "expected_landmark_list": [
+        "Hagia Sophia", "Topkapı Palace", "Sultan Ahmed Mosque", "Grand Bazaar",
+        "Galata Tower", "Dolmabahçe Palace", "Ortaköy Mosque", "Bosphorus",
+        "Maiden's Tower", "Kadıköy", "Üsküdar", "Princes' Islands"
+      ],
+      "priority_areas": [
+        "Historic Peninsula", "Beyoğlu–Galata", "Beşiktaş–Ortaköy",
+        "Kadıköy–Üsküdar", "Bosphorus corridor", "Adalar", "Sarıyer and significant northern areas"
+      ],
+      "boundary_reason": "Owner-approved Destination membership is the full official İstanbul Province boundary; priority areas affect scoring only.",
+      "reviewer": "owner_directed_2026-08-01",
+      "approval_status": "candidate_scan_geometry_approved_pending_registry"
+    },
+    {
+      "candidate_key": "tr:cappadocia",
+      "destination_id": null,
+      "geometry_version": null,
+      "geometry_type": "MultiPolygon",
+      "official_or_editorial": "editorial_destination_boundary_with_separate_official_and_unesco_evidence",
+      "source": {
+        "geometry_artifact": null,
+        "required_source_class": "versioned editorial MultiPolygon assembled from frozen boundary evidence and reviewed against the listed benchmark landmarks",
+        "scope_evidence": [
+          {
+            "title": "Kapadokya Alan Planları Yapımı",
+            "url": "https://kapadokyaalan.ktb.gov.tr/documents/alanplanlariyapimi.pdf",
+            "purpose": "official management-boundary evidence only; never substituted for the editorial Destination geometry"
+          },
+          {
+            "title": "UNESCO Göreme National Park and the Rock Sites of Cappadocia",
+            "url": "https://whc.unesco.org/en/list/357",
+            "purpose": "heritage component and benchmark evidence only"
+          },
+          {
+            "title": "UNESCO property-boundary clarification",
+            "url": "https://whc.unesco.org/document/116961",
+            "purpose": "confirms separately enumerated Göreme, Soğanlı, Kaymaklı and Derinkuyu components"
+          }
+        ]
+      },
+      "source_date": null,
+      "included_places": [
+        "Göreme", "Uçhisar", "Ortahisar", "Ürgüp", "Avanos", "Çavuşin",
+        "Zelve", "Paşabağları", "Devrent Valley", "the core valleys",
+        "Kaymaklı satellite", "Derinkuyu satellite", "Soğanlı satellite"
+      ],
+      "explicitly_excluded_places": [
+        "Ihlara Valley", "Selime", "all unapproved broad provincial or convex-hull area"
+      ],
+      "core_polygons": [
+        "Göreme-Uçhisar-Ortahisar-Ürgüp-Avanos-Çavuşin-Zelve-Paşabağları-Devrent editorial tourism core"
+      ],
+      "satellite_polygons": [
+        "Kaymaklı", "Derinkuyu", "Soğanlı"
+      ],
+      "conditional_future_satellites": ["Mustafapaşa requires separate benchmark and review evidence"],
+      "area_km2": null,
+      "geometry_hash": null,
+      "expected_landmark_list": [
+        "Göreme Open Air Museum", "Uçhisar Castle", "Ortahisar Castle", "Zelve Open Air Museum",
+        "Paşabağları", "Devrent Valley", "Kaymaklı Underground City",
+        "Derinkuyu Underground City", "Soğanlı Valley"
+      ],
+      "evidence_layers": [
+        "official_management_boundary: Kapadokya Area Presidency legal boundary",
+        "unesco_heritage_components: Göreme National Park and the Rock Sites of Cappadocia",
+        "editorial_destination_boundary: Memory Map tourism-product scope"
+      ],
+      "boundary_reason": "Owner-approved tourism-region MultiPolygon; it is not Nevşehir Province, a single bbox, a convex hull, only Göreme National Park, or a synonym for the legal management boundary.",
+      "reviewer": "owner_directed_2026-08-01",
+      "approval_status": "semantic_scope_approved_boundary_artifact_pending"
+    }
+  ]
+}

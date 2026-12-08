@@ -1,0 +1,34 @@
+version: source-lineage-v1
+required_per_field_observation:
+  - top_level_dataset_id
+  - upstream_provider
+  - lineage_group
+  - independence_group
+  - derivation_kind
+  - evidence_domain
+  - source_entity_id
+independent_support:
+  count_unit: unique_independence_group_per_evidence_domain
+  copied_or_subset_same_lineage: not_independent
+replication_bonus:
+  score_unit: basis_points
+  total_cap_bp: 300
+  exact_copy_per_additional_dataset_bp: 25
+  exact_copy_cap_bp: 100
+  transformed_or_subset_per_additional_dataset_bp: 50
+  transformed_or_subset_cap_bp: 200
+  independent_enrichment: evaluated_only_for_enriched_field_domain
+  may_satisfy_minimum_independent_source_gate: false
+field_domains:
+  - entity_existence
+  - name
+  - geometry
+  - category
+  - operating_status
+  - destination_membership
+  - content_identity
+  - tourism_significance
+  - digital_visibility
+unknown_lineage:
+  policy: conservative_single_group_until_proven_independent
+  promotion: review_required

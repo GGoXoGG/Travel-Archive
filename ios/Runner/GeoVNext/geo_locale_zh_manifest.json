@@ -1,0 +1,13 @@
+{
+  "build_id": "memory-map-runtime-v3.3-kiz-kulesi-landmark",
+  "catalog_revision": "geodb-v3.3-2026-09-09-kiz-kulesi-landmark",
+  "core_revision": "geodb-v3.3-2026-09-09-kiz-kulesi-landmark",
+  "files": {
+    "geo_locale_zh.db": {
+      "bytes": 2879488,
+      "sha256": "cc58fd016030f9fd68838f795300dc85abfff8c9ff0a65010ebe394246734df2"
+    }
+  },
+  "locale": "zh",
+  "package_contract_version": 3
+}

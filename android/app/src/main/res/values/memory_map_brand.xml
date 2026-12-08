@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android-owned mirror of the canonical book-and-pin brand mark. -->
+    <color name="memory_map_brand_background">#F7F0E5</color>
+    <color name="memory_map_brand_book">#28251F</color>
+    <color name="memory_map_brand_book_shadow">#1E1C18</color>
+    <color name="memory_map_brand_pages">#EEE4D3</color>
+    <color name="memory_map_brand_pin">#677458</color>
+    <color name="memory_map_brand_pin_shadow">#4E5944</color>
+    <color name="memory_map_launch_background">#F7F0E5</color>
+</resources>

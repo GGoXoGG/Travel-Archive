@@ -1,0 +1,149 @@
+{
+  "ids": {
+    "trip": "e9186e99-3cae-4802-a9d3-9b596cf5ddb3",
+    "memory": "5394f477-281d-4032-8af5-67d60b335226",
+    "photo": "23807c17-7797-44e1-b18e-20d1390b073f",
+    "book": "a89be70f-844f-4b04-9bca-53f681955230",
+    "page": "cdf2bc2d-30d5-4fdc-bd98-bb26347c8b90",
+    "poi": "030f6088-90fa-48ad-a76f-51e337507e3e",
+    "visit": "37e500ea-2fbe-46c6-b727-13060b42831a",
+    "asset": "6fd0b422-a6e1-4e1e-9846-750099cd1a7f",
+    "derivative": "a5debdeb-b2c7-401f-a6ab-e55d9085b8a6",
+    "operation": "150caf91-fd78-4720-b729-7cf16fe769a0",
+    "trash": "38adb87f-319a-4621-a289-b4abb3086025"
+  },
+  "rows": {
+    "trips": [
+      {
+        "id": "e9186e99-3cae-4802-a9d3-9b596cf5ddb3",
+        "title": "Portable trip",
+        "created_at": 1750000000000
+      }
+    ],
+    "memory_entries": [
+      {
+        "id": "5394f477-281d-4032-8af5-67d60b335226",
+        "trip_id": "e9186e99-3cae-4802-a9d3-9b596cf5ddb3",
+        "title": "Portable memory",
+        "entry_date_time": 1700000000000,
+        "note": "日本語 — İstanbul"
+      }
+    ],
+    "photos": [
+      {
+        "id": "23807c17-7797-44e1-b18e-20d1390b073f",
+        "memory_entry_id": "5394f477-281d-4032-8af5-67d60b335226",
+        "local_path": "@ROOT@/photos/original.jpg",
+        "thumbnail_path": "@ROOT@/thumbs/original.jpg",
+        "created_at": 1750000000000,
+        "exif_data": "{\"camera\":\"fixture\"}"
+      }
+    ],
+    "user_pois": [
+      {
+        "id": "030f6088-90fa-48ad-a76f-51e337507e3e",
+        "stable_id": "user:030f6088-90fa-48ad-a76f-51e337507e3e",
+        "destination_stable_id": "destination:fixture:istanbul",
+        "country_iso2": "TR",
+        "name": "My place",
+        "lat": 41.0,
+        "lon": 29.0,
+        "category_key": "museum",
+        "created_at": 1750000000000,
+        "updated_at": 1750000000000
+      }
+    ],
+    "memory_geo_links": [
+      {
+        "memory_id": "5394f477-281d-4032-8af5-67d60b335226",
+        "user_poi_id": "030f6088-90fa-48ad-a76f-51e337507e3e",
+        "destination_stable_id": "destination:fixture:istanbul",
+        "country_iso2": "TR",
+        "snapshot_name": "My place"
+      }
+    ],
+    "geo_entity_user_relations": [
+      {
+        "subject_kind": "user_poi",
+        "subject_id": "030f6088-90fa-48ad-a76f-51e337507e3e",
+        "is_favorite": 1,
+        "is_planned": 0,
+        "updated_at": 1750000000000
+      }
+    ],
+    "patch5_visit_records": [
+      {
+        "id": "37e500ea-2fbe-46c6-b727-13060b42831a",
+        "subject_kind": "user_poi",
+        "subject_id": "030f6088-90fa-48ad-a76f-51e337507e3e",
+        "source": "manual",
+        "visited_at": 1700000000000,
+        "created_at": 1750000000000,
+        "updated_at": 1750000000000
+      }
+    ],
+    "travel_book_projects": [
+      {
+        "id": "a89be70f-844f-4b04-9bca-53f681955230",
+        "source_trip_id": "e9186e99-3cae-4802-a9d3-9b596cf5ddb3",
+        "title": "Portable book",
+        "theme_id": "modernMagazine",
+        "locale_tag": "tr",
+        "created_at": 1750000000000,
+        "updated_at": 1750000000000,
+        "cover_photo_id": "23807c17-7797-44e1-b18e-20d1390b073f",
+        "editor_state_json": "{\"version\":1,\"note\":\"kept\"}"
+      }
+    ],
+    "travel_book_memory_selections": [
+      {
+        "project_id": "a89be70f-844f-4b04-9bca-53f681955230",
+        "memory_id": "5394f477-281d-4032-8af5-67d60b335226",
+        "sort_order": 0,
+        "is_included": 1
+      }
+    ],
+    "travel_book_pages": [
+      {
+        "id": "cdf2bc2d-30d5-4fdc-bd98-bb26347c8b90",
+        "project_id": "a89be70f-844f-4b04-9bca-53f681955230",
+        "memory_id": "5394f477-281d-4032-8af5-67d60b335226",
+        "page_number": 1,
+        "page_kind": "memory",
+        "template_id": "photoStory",
+        "is_manual": 1,
+        "spec_json": "{\"photoId\": \"23807c17-7797-44e1-b18e-20d1390b073f\", \"localPath\": \"@ROOT@/photos/original.jpg\"}",
+        "created_at": 1750000000000,
+        "updated_at": 1750000000000
+      }
+    ],
+    "patch5_media_assets": [
+      {
+        "id": "6fd0b422-a6e1-4e1e-9846-750099cd1a7f",
+        "original_path": "@ROOT@/photos/original.jpg",
+        "state": "active",
+        "created_at": 1750000000000,
+        "updated_at": 1750000000000
+      }
+    ],
+    "patch5_media_references": [
+      {
+        "asset_id": "6fd0b422-a6e1-4e1e-9846-750099cd1a7f",
+        "owner_kind": "memoryPhoto",
+        "owner_id": "23807c17-7797-44e1-b18e-20d1390b073f",
+        "role": "primary",
+        "created_at": 1750000000000
+      }
+    ],
+    "patch5_media_derivatives": [
+      {
+        "id": "a5debdeb-b2c7-401f-a6ab-e55d9085b8a6",
+        "asset_id": "6fd0b422-a6e1-4e1e-9846-750099cd1a7f",
+        "derivative_kind": "thumbnail",
+        "path": "@ROOT@/thumbs/original.jpg",
+        "created_at": 1750000000000,
+        "updated_at": 1750000000000
+      }
+    ]
+  }
+}

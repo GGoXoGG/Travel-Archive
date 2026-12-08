@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 1,
+  "objects": [
+    {
+      "type": "index",
+      "name": "idx_memory_feed_date",
+      "tbl_name": "memory_entries",
+      "sql": "CREATE INDEX idx_memory_feed_date ON memory_entries(entry_date_time DESC,id DESC)"
+    },
+    {
+      "type": "index",
+      "name": "idx_memory_feed_rating",
+      "tbl_name": "memory_entries",
+      "sql": "CREATE INDEX idx_memory_feed_rating ON memory_entries(rating DESC,entry_date_time DESC,id DESC)"
+    },
+    {
+      "type": "index",
+      "name": "idx_memory_geo_country",
+      "tbl_name": "memory_geo_links",
+      "sql": "CREATE INDEX idx_memory_geo_country ON memory_geo_links(country_iso2)"
+    },
+    {
+      "type": "index",
+      "name": "idx_memory_geo_destination",
+      "tbl_name": "memory_geo_links",
+      "sql": "CREATE INDEX idx_memory_geo_destination ON memory_geo_links(destination_stable_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_memory_geo_reference",
+      "tbl_name": "memory_geo_links",
+      "sql": "CREATE INDEX idx_memory_geo_reference ON memory_geo_links(reference_poi_stable_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_memory_geo_user_poi",
+      "tbl_name": "memory_geo_links",
+      "sql": "CREATE INDEX idx_memory_geo_user_poi ON memory_geo_links(user_poi_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_memory_trip",
+      "tbl_name": "memory_entries",
+      "sql": "CREATE INDEX idx_memory_trip ON memory_entries(trip_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_offline_destination_identity",
+      "tbl_name": "offline_destination_regions_vnext",
+      "sql": "CREATE INDEX idx_offline_destination_identity ON offline_destination_regions_vnext(destination_stable_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_offline_destination_updated",
+      "tbl_name": "offline_destination_regions_vnext",
+      "sql": "CREATE INDEX idx_offline_destination_updated ON offline_destination_regions_vnext(updated_at DESC,destination_name_snapshot)"
+    },
+    {
+      "type": "index",
+      "name": "idx_patch5_media_reference_owner",
+      "tbl_name": "patch5_media_references",
+      "sql": "CREATE INDEX idx_patch5_media_reference_owner ON patch5_media_references(owner_kind,owner_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_patch5_operation_idempotency",
+      "tbl_name": "patch5_operation_journal",
+      "sql": "CREATE UNIQUE INDEX idx_patch5_operation_idempotency ON patch5_operation_journal(idempotency_key) WHERE state IN ('created','prepared','executing','filesStaged','databaseCommitted','committed','undoPending','undoing','recoveryRequired')"
+    },
+    {
+      "type": "index",
+      "name": "idx_patch5_operation_recovery_state",
+      "tbl_name": "patch5_operation_journal",
+      "sql": "CREATE INDEX idx_patch5_operation_recovery_state ON patch5_operation_journal(state) WHERE state IN ('created','prepared','executing','filesStaged','databaseCommitted','committed','undoPending','undoing','recoveryRequired')"
+    },
+    {
+      "type": "index",
+      "name": "idx_patch5_trash_active",
+      "tbl_name": "patch5_trash_entries",
+      "sql": "CREATE INDEX idx_patch5_trash_active ON patch5_trash_entries(entity_kind,entity_id,restored_at,purge_after)"
+    },
+    {
+      "type": "index",
+      "name": "idx_patch5_visit_subject",
+      "tbl_name": "patch5_visit_records",
+      "sql": "CREATE INDEX idx_patch5_visit_subject ON patch5_visit_records(subject_kind,subject_id,deleted_at,visited_at)"
+    },
+    {
+      "type": "index",
+      "name": "idx_photos_fingerprint_unique",
+      "tbl_name": "photos",
+      "sql": "CREATE UNIQUE INDEX idx_photos_fingerprint_unique ON photos(exif_data) WHERE exif_data LIKE 'memory_map_photo_%'"
+    },
+    {
+      "type": "index",
+      "name": "idx_photos_memory_created",
+      "tbl_name": "photos",
+      "sql": "CREATE INDEX idx_photos_memory_created ON photos(memory_entry_id,created_at,id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_tb_pages_order",
+      "tbl_name": "travel_book_pages",
+      "sql": "CREATE INDEX idx_tb_pages_order ON travel_book_pages(project_id,page_number)"
+    },
+    {
+      "type": "index",
+      "name": "idx_tb_pages_project",
+      "tbl_name": "travel_book_pages",
+      "sql": "CREATE INDEX idx_tb_pages_project ON travel_book_pages(project_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_tb_projects_status",
+      "tbl_name": "travel_book_projects",
+      "sql": "CREATE INDEX idx_tb_projects_status ON travel_book_projects(status)"
+    },
+    {
+      "type": "index",
+      "name": "idx_tb_projects_trip",
+      "tbl_name": "travel_book_projects",
+      "sql": "CREATE INDEX idx_tb_projects_trip ON travel_book_projects(source_trip_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_tb_selections_project",
+      "tbl_name": "travel_book_memory_selections",
+      "sql": "CREATE INDEX idx_tb_selections_project ON travel_book_memory_selections(project_id)"
+    },
+    {
+      "type": "index",
+      "name": "idx_trips_created_at",
+      "tbl_name": "trips",
+      "sql": "CREATE INDEX idx_trips_created_at ON trips(created_at)"
+    },
+    {
+      "type": "index",
+      "name": "idx_user_poi_destination",
+      "tbl_name": "user_pois",
+      "sql": "CREATE INDEX idx_user_poi_destination ON user_pois(destination_stable_id,updated_at DESC)"
+    },
+    {
+      "type": "index",
+      "name": "idx_user_poi_lat_lon",
+      "tbl_name": "user_pois",
+      "sql": "CREATE INDEX idx_user_poi_lat_lon ON user_pois(lat,lon,id)"
+    },
+    {
+      "type": "table",
+      "name": "geo_entity_user_relations",
+      "tbl_name": "geo_entity_user_relations",
+      "sql": "CREATE TABLE geo_entity_user_relations(subject_kind TEXT NOT NULL,subject_id TEXT NOT NULL,is_favorite INTEGER NOT NULL DEFAULT 0 CHECK(is_favorite IN (0,1)),is_planned INTEGER NOT NULL DEFAULT 0 CHECK(is_planned IN (0,1)),updated_at INTEGER NOT NULL,PRIMARY KEY(subject_kind,subject_id)) WITHOUT ROWID"
+    },
+    {
+      "type": "table",
+      "name": "memory_draft_geo_links",
+      "tbl_name": "memory_draft_geo_links",
+      "sql": "CREATE TABLE memory_draft_geo_links(draft_id TEXT NOT NULL PRIMARY KEY REFERENCES memory_drafts(id) ON DELETE CASCADE,reference_poi_stable_id TEXT,user_poi_id TEXT REFERENCES user_pois(id) ON DELETE SET NULL,destination_stable_id TEXT NOT NULL,country_iso2 TEXT NOT NULL,snapshot_name TEXT,snapshot_lat REAL,snapshot_lon REAL,snapshot_category_key TEXT,CHECK(reference_poi_stable_id IS NULL OR user_poi_id IS NULL)) WITHOUT ROWID"
+    },
+    {
+      "type": "table",
+      "name": "memory_drafts",
+      "tbl_name": "memory_drafts",
+      "sql": "CREATE TABLE \"memory_drafts\" (\"id\" TEXT NOT NULL, \"poi_id\" TEXT NULL, \"place_id\" TEXT NULL, \"country_id\" TEXT NULL, \"trip_id\" TEXT NULL, \"title\" TEXT NULL, \"note\" TEXT NULL, \"entry_date_time\" INTEGER NULL, \"rating\" INTEGER NULL, \"photo_temp_paths_json\" TEXT NULL, \"updated_at\" INTEGER NOT NULL, PRIMARY KEY (\"id\"))"
+    },
+    {
+      "type": "table",
+      "name": "memory_entries",
+      "tbl_name": "memory_entries",
+      "sql": "CREATE TABLE memory_entries(id TEXT NOT NULL PRIMARY KEY,poi_id TEXT,travel_place_id TEXT,trip_id TEXT REFERENCES trips(id) ON DELETE SET NULL,title TEXT,note TEXT,entry_date_time INTEGER NOT NULL,rating INTEGER)"
+    },
+    {
+      "type": "table",
+      "name": "memory_geo_links",
+      "tbl_name": "memory_geo_links",
+      "sql": "CREATE TABLE memory_geo_links(memory_id TEXT NOT NULL PRIMARY KEY REFERENCES memory_entries(id) ON DELETE CASCADE,reference_poi_stable_id TEXT,user_poi_id TEXT REFERENCES user_pois(id) ON DELETE SET NULL,destination_stable_id TEXT NOT NULL,country_iso2 TEXT NOT NULL,snapshot_name TEXT,snapshot_lat REAL,snapshot_lon REAL,snapshot_category_key TEXT,CHECK(reference_poi_stable_id IS NULL OR user_poi_id IS NULL)) WITHOUT ROWID"
+    },
+    {
+      "type": "table",
+      "name": "offline_destination_regions_vnext",
+      "tbl_name": "offline_destination_regions_vnext",
+      "sql": "CREATE TABLE offline_destination_regions_vnext(logical_region_id TEXT NOT NULL PRIMARY KEY,destination_stable_id TEXT NOT NULL,destination_name_snapshot TEXT NOT NULL,bounds_json TEXT NOT NULL,bounds_hash TEXT NOT NULL,min_zoom REAL NOT NULL,max_zoom REAL NOT NULL,light_native_region_id INTEGER,dark_native_region_id INTEGER,state TEXT NOT NULL,estimated_min_bytes INTEGER NOT NULL,estimated_max_bytes INTEGER NOT NULL,actual_bytes INTEGER NOT NULL DEFAULT 0,tile_count INTEGER NOT NULL,provider TEXT NOT NULL,provider_version TEXT NOT NULL,light_style_version TEXT NOT NULL,dark_style_version TEXT NOT NULL,catalog_revision TEXT NOT NULL,created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,completed_at INTEGER,last_validated_at INTEGER,failure_code TEXT,active_theme TEXT NOT NULL DEFAULT '',theme_selection TEXT NOT NULL DEFAULT 'both',include_ideographs INTEGER NOT NULL DEFAULT 0 CHECK(include_ideographs IN (0,1))) WITHOUT ROWID"
+    },
+    {
+      "type": "table",
+      "name": "patch5_media_assets",
+      "tbl_name": "patch5_media_assets",
+      "sql": "CREATE TABLE patch5_media_assets(id TEXT NOT NULL PRIMARY KEY,original_path TEXT NOT NULL UNIQUE,state TEXT NOT NULL DEFAULT 'active',created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,last_verified_at INTEGER)"
+    },
+    {
+      "type": "table",
+      "name": "patch5_media_derivatives",
+      "tbl_name": "patch5_media_derivatives",
+      "sql": "CREATE TABLE patch5_media_derivatives(id TEXT NOT NULL PRIMARY KEY,asset_id TEXT NOT NULL REFERENCES patch5_media_assets(id) ON DELETE CASCADE,derivative_kind TEXT NOT NULL,path TEXT NOT NULL UNIQUE,state TEXT NOT NULL DEFAULT 'ready',created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL)"
+    },
+    {
+      "type": "table",
+      "name": "patch5_media_references",
+      "tbl_name": "patch5_media_references",
+      "sql": "CREATE TABLE patch5_media_references(asset_id TEXT NOT NULL REFERENCES patch5_media_assets(id) ON DELETE CASCADE,owner_kind TEXT NOT NULL,owner_id TEXT NOT NULL,role TEXT NOT NULL,created_at INTEGER NOT NULL,PRIMARY KEY(asset_id,owner_kind,owner_id,role))"
+    },
+    {
+      "type": "table",
+      "name": "patch5_operation_journal",
+      "tbl_name": "patch5_operation_journal",
+      "sql": "CREATE TABLE patch5_operation_journal(id TEXT NOT NULL PRIMARY KEY,kind TEXT NOT NULL,state TEXT NOT NULL,idempotency_key TEXT NOT NULL,payload_json TEXT NOT NULL,inverse_json TEXT,error_code TEXT,created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,completed_at INTEGER)"
+    },
+    {
+      "type": "table",
+      "name": "patch5_trash_entries",
+      "tbl_name": "patch5_trash_entries",
+      "sql": "CREATE TABLE patch5_trash_entries(id TEXT NOT NULL PRIMARY KEY,operation_id TEXT NOT NULL REFERENCES patch5_operation_journal(id) ON DELETE CASCADE,entity_kind TEXT NOT NULL,entity_id TEXT NOT NULL,snapshot_json TEXT NOT NULL,trashed_at INTEGER NOT NULL,purge_after INTEGER NOT NULL,restored_at INTEGER)"
+    },
+    {
+      "type": "table",
+      "name": "patch5_visit_records",
+      "tbl_name": "patch5_visit_records",
+      "sql": "CREATE TABLE patch5_visit_records(id TEXT NOT NULL PRIMARY KEY,subject_kind TEXT NOT NULL,subject_id TEXT NOT NULL,source TEXT NOT NULL,visited_at INTEGER NOT NULL,created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,deleted_at INTEGER)"
+    },
+    {
+      "type": "table",
+      "name": "photos",
+      "tbl_name": "photos",
+      "sql": "CREATE TABLE \"photos\" (\"id\" TEXT NOT NULL, \"memory_entry_id\" TEXT NOT NULL REFERENCES memory_entries (id) ON DELETE CASCADE, \"local_path\" TEXT NOT NULL, \"thumbnail_path\" TEXT NULL, \"created_at\" INTEGER NOT NULL, \"exif_data\" TEXT NULL, PRIMARY KEY (\"id\"))"
+    },
+    {
+      "type": "table",
+      "name": "travel_book_memory_selections",
+      "tbl_name": "travel_book_memory_selections",
+      "sql": "CREATE TABLE \"travel_book_memory_selections\" (\"project_id\" TEXT NOT NULL REFERENCES travel_book_projects (id) ON DELETE CASCADE, \"memory_id\" TEXT NOT NULL REFERENCES memory_entries (id), \"sort_order\" INTEGER NOT NULL, \"is_included\" INTEGER NOT NULL DEFAULT 1 CHECK (\"is_included\" IN (0, 1)), PRIMARY KEY (\"project_id\", \"memory_id\"))"
+    },
+    {
+      "type": "table",
+      "name": "travel_book_pages",
+      "tbl_name": "travel_book_pages",
+      "sql": "CREATE TABLE \"travel_book_pages\" (\"id\" TEXT NOT NULL, \"project_id\" TEXT NOT NULL REFERENCES travel_book_projects (id) ON DELETE CASCADE, \"page_number\" INTEGER NOT NULL, \"page_kind\" TEXT NOT NULL, \"template_id\" TEXT NOT NULL, \"memory_id\" TEXT NULL REFERENCES memory_entries (id), \"is_manual\" INTEGER NOT NULL DEFAULT 0 CHECK (\"is_manual\" IN (0, 1)), \"spec_json\" TEXT NOT NULL, \"created_at\" INTEGER NOT NULL, \"updated_at\" INTEGER NOT NULL, PRIMARY KEY (\"id\"))"
+    },
+    {
+      "type": "table",
+      "name": "travel_book_photo_metrics",
+      "tbl_name": "travel_book_photo_metrics",
+      "sql": "CREATE TABLE \"travel_book_photo_metrics\" (\"photo_id\" TEXT NOT NULL REFERENCES photos (id) ON DELETE CASCADE, \"width\" INTEGER NOT NULL, \"height\" INTEGER NOT NULL, \"orientation\" TEXT NOT NULL, \"dominant_color_hex\" TEXT NULL, \"updated_at\" INTEGER NOT NULL, PRIMARY KEY (\"photo_id\"))"
+    },
+    {
+      "type": "table",
+      "name": "travel_book_projects",
+      "tbl_name": "travel_book_projects",
+      "sql": "CREATE TABLE \"travel_book_projects\" (\"id\" TEXT NOT NULL, \"source_trip_id\" TEXT NULL REFERENCES trips (id) ON DELETE SET NULL, \"source_state\" TEXT NOT NULL DEFAULT 'linked', \"source_snapshot_json\" TEXT NULL, \"title\" TEXT NOT NULL, \"subtitle\" TEXT NULL, \"theme_id\" TEXT NOT NULL, \"format_id\" TEXT NOT NULL DEFAULT 'polarstepsLandscape297x210', \"theme_color_id\" TEXT NOT NULL DEFAULT 'oceanBlue', \"cover_photo_id\" TEXT NULL, \"cover_style\" TEXT NOT NULL DEFAULT 'hero', \"title_alignment\" TEXT NOT NULL DEFAULT 'left', \"cover_title_position\" TEXT NOT NULL DEFAULT 'centerBottom', \"book_author\" TEXT NULL, \"title_page_photo_id\" TEXT NULL, \"locale_tag\" TEXT NOT NULL, \"map_pages_enabled\" INTEGER NOT NULL DEFAULT 1 CHECK (\"map_pages_enabled\" IN (0, 1)), \"show_step_text\" INTEGER NOT NULL DEFAULT 1 CHECK (\"show_step_text\" IN (0, 1)), \"editor_state_json\" TEXT NULL, \"editor_state_version\" INTEGER NOT NULL DEFAULT 0, \"generator_version\" INTEGER NOT NULL DEFAULT 1, \"layout_engine_version\" INTEGER NOT NULL DEFAULT 1, \"draft_revision\" INTEGER NOT NULL DEFAULT 0, \"generated_revision\" INTEGER NOT NULL DEFAULT 0, \"exported_revision\" INTEGER NOT NULL DEFAULT 0, \"last_generated_spec_json_hash\" TEXT NULL, \"preview_state\" TEXT NOT NULL DEFAULT 'empty', \"status\" TEXT NOT NULL DEFAULT 'draft', \"created_at\" INTEGER NOT NULL, \"updated_at\" INTEGER NOT NULL, \"last_generated_at\" INTEGER NULL, PRIMARY KEY (\"id\"))"
+    },
+    {
+      "type": "table",
+      "name": "trips",
+      "tbl_name": "trips",
+      "sql": "CREATE TABLE \"trips\" (\"id\" TEXT NOT NULL, \"title\" TEXT NOT NULL, \"cover_photo_path\" TEXT NULL, \"created_at\" INTEGER NOT NULL, PRIMARY KEY (\"id\"))"
+    },
+    {
+      "type": "table",
+      "name": "user_pois",
+      "tbl_name": "user_pois",
+      "sql": "CREATE TABLE user_pois(id TEXT NOT NULL PRIMARY KEY,stable_id TEXT NOT NULL UNIQUE,destination_stable_id TEXT NOT NULL,country_iso2 TEXT NOT NULL,name TEXT NOT NULL,lat REAL NOT NULL CHECK(lat BETWEEN -90 AND 90),lon REAL NOT NULL CHECK(lon BETWEEN -180 AND 180),category_key TEXT NOT NULL,description TEXT,osm_type TEXT CHECK(osm_type IS NULL OR osm_type IN ('node','way','relation')),osm_id INTEGER CHECK(osm_id IS NULL OR osm_id>0),created_at INTEGER NOT NULL,updated_at INTEGER NOT NULL,CHECK((osm_type IS NULL)=(osm_id IS NULL))) WITHOUT ROWID"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Preserve the line endings emitted by Flutter and the native platform tools.
+* whitespace=cr-at-eol
+
+# Empty TSV fields and upstream-generated text carry meaningful whitespace.
+assets/country_surface_metadata.tsv whitespace=cr-at-eol,-blank-at-eol
+assets/globe/vendor/globe.gl.min.js whitespace=cr-at-eol,-blank-at-eol
+assets/licenses/openfreemap-dark.md whitespace=cr-at-eol,-blank-at-eol
+LICENSE whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol

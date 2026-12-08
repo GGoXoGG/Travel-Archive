@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="memory_map_source_surface">#FFFBF4</color>
+    <color name="memory_map_source_text">#2C2923</color>
+    <color name="memory_map_source_accent">#C98F45</color>
+    <style name="MemoryMap.SourceDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/memory_map_source_dialog_background</item>
+        <item name="android:colorBackground">@color/memory_map_source_surface</item>
+        <item name="android:colorAccent">@color/memory_map_source_accent</item>
+        <item name="android:textColorPrimary">@color/memory_map_source_text</item>
+        <item name="android:windowTitleStyle">@style/MemoryMap.SourceDialogTitle</item>
+        <item name="android:windowMinWidthMajor">70%</item>
+        <item name="android:windowMinWidthMinor">84%</item>
+        <item name="android:backgroundDimAmount">0.28</item>
+        <item name="android:windowElevation">12dp</item>
+        <item name="android:listDivider">@null</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+    <style name="MemoryMap.SourceDialogTitle" parent="@android:style/TextAppearance.Material.Title">
+        <item name="android:textColor">@color/memory_map_source_text</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

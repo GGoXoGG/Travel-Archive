@@ -1,0 +1,38 @@
+{
+  "format": "memory-map-editorial-selection-policy-v1",
+  "destination_id": "dst:tr:istanbul",
+  "final_candidate_limit": 150,
+  "required_evidence_for_nonmandatory": [
+    "Wikidata exact identity and coordinate",
+    "Wikivoyage See/Do exact-entity listing or official website"
+  ],
+  "forbidden": [
+    "bulk OSM POI discovery",
+    "bulk Foursquare POI discovery",
+    "name keyword candidate discovery",
+    "proximity substitution for mandatory landmark"
+  ],
+  "bucket_limits": {
+    "wikivoyage": 110,
+    "palace_fortification": 22,
+    "archaeology": 15,
+    "museum": 32,
+    "religious": 35,
+    "culture": 12,
+    "park": 10,
+    "market_square": 10,
+    "bridge_tower": 10,
+    "monument": 10
+  },
+  "bucket_class_order": {
+    "palace_fortification": ["Q16560", "Q23413", "Q57821"],
+    "archaeology": ["Q839954"],
+    "museum": ["Q207694", "Q33506"],
+    "religious": ["Q32815", "Q16970"],
+    "culture": ["Q24354"],
+    "park": ["Q22698"],
+    "market_square": ["Q330284", "Q174782"],
+    "bridge_tower": ["Q12280", "Q12518"],
+    "monument": ["Q4989906"]
+  }
+}

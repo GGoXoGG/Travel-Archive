@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "思い出に写真を追加するためにカメラを使用します。";
+"NSLocationWhenInUseUsageDescription" = "思い出を地図に配置し、近くの場所を探すために現在地を使用します。";
+"NSPhotoLibraryUsageDescription" = "思い出に追加する写真を選びます。選択した写真はこの端末で処理されます。";
+"NSPhotoLibraryAddUsageDescription" = "Travel Archive から書き出した画像を写真ライブラリに保存します。";

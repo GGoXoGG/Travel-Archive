@@ -1,0 +1,26 @@
+country_code	geoname_id	action	score_delta	note
+TR	6955677	force_hidden	0	Cankaya district should not surface over Ankara
+TR	751324	force_hidden	0	Bagcilar district should remain hidden
+TR	7627067	force_hidden	0	Bahcelievler district should remain hidden
+TR	738377	force_hidden	0	Umraniye district should remain hidden
+TR	738329	force_hidden	0	Uskudar district should remain hidden
+US	5110302	force_hidden	0	Brooklyn borough should not be a primary destination node
+US	5133273	force_hidden	0	Queens borough should not be a primary destination node
+US	5125771	force_hidden	0	Manhattan borough should not be a primary destination node
+US	5110266	force_hidden	0	The Bronx borough should not be a primary destination node
+GB	2654789	force_hidden	0	Brent should stay hidden as district-like subdivision
+GB	2646003	force_hidden	0	Islington should stay hidden as district-like subdivision
+JP	11790353	force_hidden	0	Shinjuku should stay hidden as district-like subdivision
+US	5128581	force_surface	0	New York City must remain a major destination
+US	5368361	force_surface	0	Los Angeles must remain a major destination
+US	5391959	force_surface	0	San Francisco must remain a major destination
+TR	745044	force_surface	0	Istanbul must remain a major destination
+TR	323786	force_surface	0	Ankara must remain a major destination
+FR	2988507	force_surface	0	Paris must remain a major destination
+US	4164138	force_surface	0	Miami must remain a major destination
+CA	5913490	force_surface	0	Calgary must remain a major destination
+CA	6173331	force_surface	0	Vancouver must remain a major destination
+CA	6325494	force_surface	0	Quebec City must remain a major destination
+ES	2517117	force_surface	0	Granada must remain a major destination
+DE	2925535	force_surface	0	Frankfurt must remain a major destination
+GB	2644210	force_surface	0	Liverpool must remain a major destination

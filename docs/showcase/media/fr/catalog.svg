@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 138" role="img">
+<title>206 pays et territoires, 3 724 destinations, 67 994 lieux</title>
+<rect width="600" height="138" rx="7" fill="#f5efe3"/>
+<path d="M200 24v90m200-90v90" stroke="#cbbda8"/>
+<text x="100" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#633e48">206</text>
+<text x="100" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#3d3833"><tspan x="100" y="94">pays et</tspan><tspan x="100" dy="26">territoires</tspan></text>
+<text x="300" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#633e48">3 724</text>
+<text x="300" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#3d3833">destinations</text>
+<text x="500" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#633e48">67 994</text>
+<text x="500" y="104" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" fill="#3d3833">lieux</text>
+</svg>

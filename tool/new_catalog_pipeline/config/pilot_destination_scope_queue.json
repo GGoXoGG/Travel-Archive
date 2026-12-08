@@ -1,0 +1,66 @@
+{
+  "format": "memory-map-destination-scope-queue-v1",
+  "geometry_contract": "destination-polygon-v2",
+  "status": "boundary_evidence_required_before_foursquare_candidate_scan",
+  "membership_rule": "RTree_bbox_then_exact_covers_point_in_canonical_polygon",
+  "scope_rule": "No candidate POI scan is permitted for a Destination until the geometry version, source lineage, content identity and territory assignment have passed review.",
+  "country_seed": {
+    "country_id": "TR",
+    "status": "country_extract_acquired_destination_catalog_not_yet_selected"
+  },
+  "destinations": [
+    {
+      "candidate_key": "tr:istanbul",
+      "geometry_status": "semantic_scope_approved_awaiting_authoritative_boundary_artifact",
+      "required_geometry_strategy": "administrative_or_editorially_approved_metropolitan_multipolygon"
+    },
+    {
+      "candidate_key": "tr:cappadocia",
+      "geometry_status": "semantic_scope_approved_awaiting_editorial_boundary_artifact",
+      "required_geometry_strategy": "editorially_approved_tourism_region_multipolygon_not_a_city_alias"
+    },
+    {
+      "candidate_key": "jp:tokyo",
+      "geometry_status": "awaiting_authoritative_boundary_evidence",
+      "required_geometry_strategy": "editorially_approved_metropolitan_or_administrative_multipolygon"
+    },
+    {
+      "candidate_key": "hk:hong-kong",
+      "geometry_status": "awaiting_authoritative_boundary_evidence",
+      "required_geometry_strategy": "territory_aware_multipolygon_with_islands"
+    },
+    {
+      "candidate_key": "us:new-york-city",
+      "geometry_status": "awaiting_authoritative_boundary_evidence",
+      "required_geometry_strategy": "five-borough_or_editorially_approved_city_multipolygon"
+    },
+    {
+      "candidate_key": "it:venice",
+      "geometry_status": "awaiting_authoritative_boundary_evidence",
+      "required_geometry_strategy": "lagoon_and_island_aware_multipolygon"
+    },
+    {
+      "candidate_key": "ps:jerusalem",
+      "geometry_status": "awaiting_territory_and_boundary_evidence",
+      "required_geometry_strategy": "territory_policy_separated_from_claim_provenance"
+    },
+    {
+      "candidate_key": "fj:taveuni",
+      "geometry_status": "awaiting_natural_area_boundary_evidence",
+      "required_geometry_strategy": "island_multipolygon_with_antimeridian_camera_check"
+    },
+    {
+      "candidate_key": "no:longyearbyen",
+      "geometry_status": "awaiting_authoritative_boundary_evidence",
+      "required_geometry_strategy": "settlement_scope_multipolygon_with_high_latitude_camera_check"
+    }
+  ],
+  "required_evidence_per_approved_scope": [
+    "canonical_destination_id_allocation_ledger_entry",
+    "frozen_boundary_source_snapshot_and_license",
+    "canonical_wkb_sha256_and_geometry_version",
+    "validity_and_antimeridian_qa_report",
+    "territory_assignment_snapshot",
+    "destination_content_identity"
+  ]
+}

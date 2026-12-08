@@ -1,0 +1,80 @@
+{
+  "format": "memory-map-pilot-source-plan-v1",
+  "pilot_id": "tr-plus-9-v1",
+  "policy": {
+    "download_world_mirrors": false,
+    "freeze_exact_release_before_acquisition": true,
+    "require_source_hash_license_and_lineage_before_shipping": true,
+    "network_disabled_after_acquisition": true
+  },
+  "sources": [
+    {
+      "dataset_id": "overture-places-2026-07-22-0",
+      "mode": "remote_parquet_projection",
+      "release": "2026-07-22.0",
+      "uri": "s3://overturemaps-us-west-2/release/2026-07-22.0/theme=places/type=place/*",
+      "top_level_dataset": "Overture Maps",
+      "upstream_provider": "Overture Maps",
+      "lineage_group": "overture",
+      "license_id": "CDLA-Permissive-2.0-review-required",
+      "role": "primary_candidate_and_geometry_evidence",
+      "shipping_status": "blocked_pending_exact_license_notice_archive",
+      "partition_rule": "country or Destination bbox projection only; write one bounded Parquet output per partition"
+    },
+    {
+      "dataset_id": "geofabrik-turkey-260731-osm-pbf",
+      "mode": "fixed_country_extract",
+      "release": "2026-07-31",
+      "uri": "https://download.geofabrik.de/europe/turkey-260731.osm.pbf",
+      "official_checksum_uri": "https://download.geofabrik.de/europe/turkey-260731.osm.pbf.md5",
+      "top_level_dataset": "OpenStreetMap via Geofabrik",
+      "upstream_provider": "OpenStreetMap",
+      "lineage_group": "osm",
+      "license_id": "ODbL-1.0",
+      "role": "recall_name_category_geometry_and_boundary_evidence",
+      "shipping_status": "requires_public_odbl_bundle",
+      "partition_rule": "retain the dated source only until its SHA-256 and source manifest are frozen; stream/filter by active Destination bucket"
+    },
+    {
+      "dataset_id": "wikidata-candidate-qid-batch",
+      "mode": "candidate_qid_batch_enrichment",
+      "release": "per-build-query-manifest",
+      "uri": "https://www.wikidata.org/w/api.php",
+      "top_level_dataset": "Wikidata",
+      "upstream_provider": "Wikidata",
+      "lineage_group": "wikidata",
+      "license_id": "CC0-1.0",
+      "role": "identity_labels_sitelinks_and_heritage_evidence",
+      "shipping_status": "allowed_after_query_response_hashes_are_frozen",
+      "partition_rule": "only QIDs emitted by the current candidate partition; cache each response with request identity and SHA-256"
+    },
+    {
+      "dataset_id": "fsq-os-places-portal-release",
+      "mode": "credentialed_iceberg_projection",
+      "release": "to_be_selected_from_portal_at_run_start",
+      "uri": "https://catalog.h3-hub.foursquare.com/iceberg",
+      "table": "places.datasets.places_os",
+      "top_level_dataset": "Foursquare Open Source Places",
+      "upstream_provider": "Foursquare",
+      "lineage_group": "foursquare",
+      "license_id": "Apache-2.0-review-required",
+      "role": "independent_identity_status_category_and_redirect_evidence",
+      "shipping_status": "enabled_for_frozen_category_first_destination_bounded_intake_pending_license_publication_review",
+      "partition_rule": "never mirror Türkiye or the world; scan only an approved Destination polygon with hard/conditional category IDs, then enrich admitted candidates; token never enters an APK, source manifest or repository"
+    },
+    {
+      "dataset_id": "fsq-os-categories-portal-release",
+      "mode": "credentialed_iceberg_category_snapshot",
+      "release": "snapshot_pinned_at_acquisition",
+      "uri": "https://catalog.h3-hub.foursquare.com/iceberg",
+      "table": "places.datasets.categories_os",
+      "top_level_dataset": "Foursquare Open Source Places",
+      "upstream_provider": "Foursquare",
+      "lineage_group": "foursquare",
+      "license_id": "Apache-2.0-review-required",
+      "role": "category_policy_audit_and_candidate_filtering",
+      "shipping_status": "acquired_pending_license_publication_review",
+      "partition_rule": "download the small category table once per pinned snapshot in category_id order; review every unknown category before it can enter an include allowlist"
+    }
+  ]
+}

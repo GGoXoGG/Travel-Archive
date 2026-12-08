@@ -1,0 +1,30 @@
+# Research-first discovery only. This is deliberately a small cultural/visitor
+# taxonomy, not a general geographic POI query. Every returned candidate must
+# still pass exact-identity, provenance, and editorial QA.
+SELECT DISTINCT ?item ?itemLabel ?coord ?article ?class ?heritage WHERE {
+  VALUES ?class {
+    wd:Q33506      # museum
+    wd:Q207694     # art museum
+    wd:Q16560      # palace
+    wd:Q32815      # mosque
+    wd:Q16970      # church building
+    wd:Q4989906    # monument
+    wd:Q22698      # park
+    wd:Q23413      # castle
+    wd:Q24354      # theatre
+    wd:Q174782     # square
+    wd:Q839954     # archaeological site
+    wd:Q330284     # market
+    wd:Q12280      # bridge
+    wd:Q57821      # fortification
+    wd:Q12518      # tower
+  }
+  ?item wdt:P31 ?instance ; wdt:P625 ?coord ; wdt:P131 ?admin .
+  ?instance wdt:P279* ?class .
+  ?admin wdt:P131* wd:Q406 .
+  OPTIONAL { ?article schema:about ?item ; schema:isPartOf <https://tr.wikipedia.org/> . }
+  OPTIONAL { ?item wdt:P1435 ?heritage . }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "tr,en". }
+}
+ORDER BY STR(?item)
+LIMIT 500

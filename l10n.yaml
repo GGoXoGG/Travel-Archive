@@ -1,0 +1,7 @@
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: memory_map_localizations.dart
+output-class: MemoryMapLocalizations
+nullable-getter: false
+required-resource-attributes: true
+untranslated-messages-file: build/untranslated_l10n.json

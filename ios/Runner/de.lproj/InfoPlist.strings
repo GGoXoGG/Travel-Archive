@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Nimm mit der Kamera Fotos für deine Erinnerungen auf.";
+"NSLocationWhenInUseUsageDescription" = "Nutze deinen Standort, um Erinnerungen auf der Karte zu platzieren und Orte in der Nähe zu finden.";
+"NSPhotoLibraryUsageDescription" = "Wähle Fotos für deine Erinnerungen aus. Ausgewählte Fotos werden auf diesem Gerät verarbeitet.";
+"NSPhotoLibraryAddUsageDescription" = "Speichere aus Travel Archive exportierte Bilder in deiner Fotomediathek.";

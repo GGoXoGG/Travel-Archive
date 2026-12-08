@@ -1,0 +1,145 @@
+country_code	label	kind	surface_type	expected_action	basis	notes
+CA	Calgary	city	destinations	show	manual	major destination city
+CA	Montreal	city	destinations	show	manual	major destination city
+CA	Ottawa	city	destinations	show	manual	major destination city
+CA	Quebec City	city	destinations	show	manual	major destination city
+CA	Toronto	city	destinations	show	manual	major destination city
+CA	Vancouver	city	destinations	show	manual	major destination city
+CN	Beijing	city	destinations	show	manual	major destination city
+CN	Chengdu	city	destinations	show	manual	major destination city
+CN	Guangzhou	city	destinations	show	manual	major destination city
+CN	Shanghai	city	destinations	show	manual	major destination city
+CN	Shenzhen	city	destinations	show	manual	major destination city
+CN	Xi'an	city	destinations	show	manual	major destination city
+DE	Berlin	city	destinations	show	manual	major destination city
+DE	Cologne	city	destinations	show	manual	major destination city
+DE	Frankfurt	city	destinations	show	manual	major destination city
+DE	Hamburg	city	destinations	show	manual	major destination city
+DE	Munich	city	destinations	show	manual	major destination city
+DE	Stuttgart	city	destinations	show	manual	major destination city
+ES	Barcelona	city	destinations	show	manual	major destination city
+ES	Granada	city	destinations	show	manual	major destination city
+ES	Madrid	city	destinations	show	manual	major destination city
+ES	Mallorca	city	destinations	hide	manual	island label should not appear as city
+ES	MÃ¡laga	city	destinations	show	manual	major destination city
+ES	Seville	city	destinations	show	manual	major destination city
+ES	Valencia	city	destinations	show	manual	major destination city
+FR	Bordeaux	city	destinations	show	manual	major destination city
+FR	Lyon	city	destinations	show	manual	major destination city
+FR	Marseille	city	destinations	show	manual	major destination city
+FR	Nice	city	destinations	show	manual	major destination city
+FR	Paris	city	destinations	show	manual	major destination city
+FR	Toulouse	city	destinations	show	manual	major destination city
+GB	Brent	city	destinations	hide	manual	borough must not leak into country surface
+GB	Edinburgh	city	destinations	show	manual	major destination city
+GB	Glasgow	city	destinations	show	manual	major destination city
+GB	Islington	city	destinations	hide	manual	borough must not leak into country surface
+GB	Liverpool	city	destinations	show	manual	major destination city
+GB	London	city	destinations	show	manual	major destination city
+GB	Manchester	city	destinations	show	manual	major destination city
+PL	GdaÅ„sk	city	destinations	show	manual	major destination city
+PL	KrakÃ³w	city	destinations	show	manual	major destination city
+PL	PoznaÅ„	city	destinations	show	manual	major destination city
+PL	Warsaw	city	destinations	show	manual	major destination city
+PL	WrocÅ‚aw	city	destinations	show	manual	major destination city
+RU	Kaliningrad	city	destinations	show	manual	major destination city
+RU	Kazan	city	destinations	show	manual	major destination city
+RU	Moscow	city	destinations	show	manual	major destination city
+RU	Saint Petersburg	city	destinations	show	manual	major destination city
+RU	Sochi	city	destinations	show	manual	major destination city
+TR	Adapazari	city	regions	hide	manual	ascii hide variant for Sakarya region leak
+TR	AdapazarÄ±	city	regions	hide	manual	capital city must not replace Sakarya region
+TR	Antakya	city	regions	hide	manual	capital city must not replace Hatay region
+TR	Izmit	city	regions	hide	manual	ascii hide variant for Kocaeli region leak
+TR	Ä°zmit	city	regions	hide	manual	capital city must not replace Kocaeli region
+TR	Adana	region	regions	show	official_admin1	admin1_code=81
+TR	AdÄ±yaman	region	regions	show	official_admin1	admin1_code=02
+TR	Afyonkarahisar	region	regions	show	official_admin1	admin1_code=03
+TR	Aksaray	region	regions	show	official_admin1	admin1_code=75
+TR	Amasya	region	regions	show	official_admin1	admin1_code=05
+TR	Ankara	region	regions	show	official_admin1	admin1_code=68
+TR	Antalya	region	regions	show	official_admin1	admin1_code=07
+TR	Ardahan	region	regions	show	official_admin1	admin1_code=86
+TR	Artvin	region	regions	show	official_admin1	admin1_code=08
+TR	AydÄ±n	region	regions	show	official_admin1	admin1_code=09
+TR	AÄŸrÄ±	region	regions	show	official_admin1	admin1_code=04
+TR	BalÄ±kesir	region	regions	show	official_admin1	admin1_code=10
+TR	BartÄ±n	region	regions	show	official_admin1	admin1_code=87
+TR	Batman	region	regions	show	official_admin1	admin1_code=76
+TR	Bayburt	region	regions	show	official_admin1	admin1_code=77
+TR	Bilecik	region	regions	show	official_admin1	admin1_code=11
+TR	BingÃ¶l	region	regions	show	official_admin1	admin1_code=12
+TR	Bitlis	region	regions	show	official_admin1	admin1_code=13
+TR	Bolu	region	regions	show	official_admin1	admin1_code=14
+TR	Burdur	region	regions	show	official_admin1	admin1_code=15
+TR	Bursa	region	regions	show	official_admin1	admin1_code=16
+TR	Canakkale	region	regions	show	official_admin1	admin1_code=17
+TR	Denizli	region	regions	show	official_admin1	admin1_code=20
+TR	DiyarbakÄ±r	region	regions	show	official_admin1	admin1_code=21
+TR	DÃ¼zce	region	regions	show	official_admin1	admin1_code=93
+TR	Edirne	region	regions	show	official_admin1	admin1_code=22
+TR	ElazÄ±ÄŸ	region	regions	show	official_admin1	admin1_code=23
+TR	Erzincan	region	regions	show	official_admin1	admin1_code=24
+TR	Erzurum	region	regions	show	official_admin1	admin1_code=25
+TR	EskiÅŸehir	region	regions	show	official_admin1	admin1_code=26
+TR	Gaziantep	region	regions	show	official_admin1	admin1_code=83
+TR	Giresun	region	regions	show	official_admin1	admin1_code=28
+TR	GÃ¼mÃ¼ÅŸhane	region	regions	show	official_admin1	admin1_code=69
+TR	HakkÃ¢ri	region	regions	show	official_admin1	admin1_code=70
+TR	Hatay	region	regions	show	official_admin1	admin1_code=31
+TR	Isparta	region	regions	show	official_admin1	admin1_code=33
+TR	Istanbul	region	regions	show	official_admin1	admin1_code=34
+TR	IÄŸdÄ±r	region	regions	show	official_admin1	admin1_code=88
+TR	KahramanmaraÅŸ	region	regions	show	official_admin1	admin1_code=46
+TR	KarabÃ¼k	region	regions	show	official_admin1	admin1_code=89
+TR	Karaman	region	regions	show	official_admin1	admin1_code=78
+TR	Kars	region	regions	show	official_admin1	admin1_code=84
+TR	Kastamonu	region	regions	show	official_admin1	admin1_code=37
+TR	Kayseri	region	regions	show	official_admin1	admin1_code=38
+TR	Kilis	region	regions	show	official_admin1	admin1_code=90
+TR	Kocaeli	region	regions	show	official_admin1	admin1_code=41
+TR	Konya	region	regions	show	official_admin1	admin1_code=71
+TR	KÃ¼tahya	region	regions	show	official_admin1	admin1_code=43
+TR	KÄ±rklareli	region	regions	show	official_admin1	admin1_code=39
+TR	KÄ±rÄ±kkale	region	regions	show	official_admin1	admin1_code=79
+TR	KÄ±rÅŸehir	region	regions	show	official_admin1	admin1_code=40
+TR	Malatya	region	regions	show	official_admin1	admin1_code=44
+TR	Manisa	region	regions	show	official_admin1	admin1_code=45
+TR	Mardin	region	regions	show	official_admin1	admin1_code=72
+TR	Mersin	region	regions	show	official_admin1	admin1_code=32
+TR	MuÄŸla	region	regions	show	official_admin1	admin1_code=48
+TR	MuÅŸ	region	regions	show	official_admin1	admin1_code=49
+TR	NevÅŸehir	region	regions	show	official_admin1	admin1_code=50
+TR	NiÄŸde	region	regions	show	official_admin1	admin1_code=73
+TR	Ordu	region	regions	show	official_admin1	admin1_code=52
+TR	Osmaniye	region	regions	show	official_admin1	admin1_code=91
+TR	Rize	region	regions	show	official_admin1	admin1_code=53
+TR	Sakarya	region	regions	show	official_admin1	admin1_code=54
+TR	Samsun	region	regions	show	official_admin1	admin1_code=55
+TR	Siirt	region	regions	show	official_admin1	admin1_code=74
+TR	Sinop	region	regions	show	official_admin1	admin1_code=57
+TR	Sivas	region	regions	show	official_admin1	admin1_code=58
+TR	TekirdaÄŸ	region	regions	show	official_admin1	admin1_code=59
+TR	Tokat	region	regions	show	official_admin1	admin1_code=60
+TR	Trabzon	region	regions	show	official_admin1	admin1_code=61
+TR	Tunceli	region	regions	show	official_admin1	admin1_code=62
+TR	UÅŸak	region	regions	show	official_admin1	admin1_code=64
+TR	Van	region	regions	show	official_admin1	admin1_code=65
+TR	Yalova	region	regions	show	official_admin1	admin1_code=92
+TR	Yozgat	region	regions	show	official_admin1	admin1_code=66
+TR	Zonguldak	region	regions	show	official_admin1	admin1_code=85
+TR	Ã‡ankÄ±rÄ±	region	regions	show	official_admin1	admin1_code=82
+TR	Ã‡orum	region	regions	show	official_admin1	admin1_code=19
+TR	Ä°zmir	region	regions	show	official_admin1	admin1_code=35
+TR	ÅanlÄ±urfa	region	regions	show	official_admin1	admin1_code=63
+TR	ÅÄ±rnak	region	regions	show	official_admin1	admin1_code=80
+US	Brooklyn	city	destinations	hide	manual	borough must not leak into country surface
+US	Chicago	city	destinations	show	manual	major destination city
+US	Los Angeles	city	destinations	show	manual	major destination city
+US	Manhattan	city	destinations	hide	manual	borough must not leak into country surface
+US	Miami	city	destinations	show	manual	major destination city
+US	New York City	city	destinations	show	manual	major destination city
+US	Queens	city	destinations	hide	manual	borough must not leak into country surface
+US	San Francisco	city	destinations	show	manual	major destination city
+US	Seattle	city	destinations	show	manual	major destination city
+US	The Bronx	city	destinations	hide	manual	borough must not leak into country surface

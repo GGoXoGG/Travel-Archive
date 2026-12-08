@@ -1,0 +1,2285 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+  <!-- Suppress WebView's implicit /favicon.ico lookup; Atlas is APK-local/offline. -->
+  <link rel="icon" href="data:,">
+  <!-- Let WebView inflate the large local runtime while it parses this page. -->
+  <link rel="preload" href="./vendor/globe.gl.min.js" as="script">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'">
+  <style>
+    @font-face {
+      font-family: 'Inter';
+      src: url('../fonts/inter-regular.ttf') format('truetype');
+      font-style: normal;
+      font-weight: 400;
+    }
+
+    @font-face {
+      font-family: 'Inter';
+      src: url('../fonts/inter-bold.ttf') format('truetype');
+      font-style: normal;
+      font-weight: 700;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+      outline: none;
+    }
+
+    :root {
+      --safe-top: 0px;
+      /* Flutter replaces this before the first visible frame. Keep the
+         fallback equal to the shell's intentional base clearance so the
+         dock never starts flush against the navigation bar. */
+      --safe-bottom: 16px;
+      /* WebView already ends above the Flutter bottom nav in the shell.
+         Keep HTML chrome close to the WebView bottom; do not reserve another nav height. */
+      --nav-clearance: 0px;
+      /* Flutter overwrites these from AppMotionScheme. Fallbacks keep the
+         local/offline document deterministic before the bridge is ready. */
+      --motion-effects-standard: 180ms;
+      --motion-effects-expressive: 240ms;
+      --motion-spatial-standard: 240ms;
+      --motion-spatial-expressive: 320ms;
+      --motion-stagger-step: 25ms;
+      --status-visited: #2f7d57;
+      --status-planned: #347ea0;
+      --status-wishlist: #b87922;
+      --status-default: #756655;
+      --card-accent: var(--status-default);
+      --card-accent-soft: rgba(117, 102, 85, 0.22);
+      --paper: #fffaf1;
+      --paper-strong: rgba(255, 250, 241, 0.94);
+      --ink: #211b14;
+      --muted: rgba(74, 64, 51, 0.72);
+      --hairline: rgba(83, 68, 47, 0.12);
+      --shadow-card: 0 16px 38px rgba(43, 36, 25, 0.20), inset 0 1px 0 rgba(255, 255, 255, 0.72);
+      --legend-bg: #f8efdd;
+      --legend-text: #2f3328;
+      --legend-border: rgba(88, 72, 48, 0.14);
+    }
+
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      touch-action: none;
+      background:
+        radial-gradient(circle at 50% 38%, rgba(255, 255, 255, 0.64) 0, rgba(255, 255, 255, 0) 34%),
+        radial-gradient(circle at 76% 10%, rgba(238, 196, 127, 0.50) 0, rgba(238, 196, 127, 0) 32%),
+        radial-gradient(circle at 12% 88%, rgba(108, 156, 126, 0.18) 0, rgba(108, 156, 126, 0) 36%),
+        linear-gradient(180deg, #fbf1e4 0%, #f2e1ca 58%, #ead4b4 100%);
+      color: var(--ink);
+    }
+
+    html.theme-night,
+    body.theme-night {
+      --status-visited: #8ff6b2;
+      --status-planned: #8edcff;
+      --status-wishlist: #ffd37a;
+      --status-default: #aeb7cf;
+      --paper: #0c101b;
+      --paper-strong: rgba(14, 18, 31, 0.78);
+      --ink: rgba(248, 242, 231, 0.94);
+      --muted: rgba(236, 229, 217, 0.70);
+      --hairline: rgba(231, 238, 255, 0.14);
+      --shadow-card: 0 18px 44px rgba(0, 0, 0, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+      --legend-bg: #12161a;
+      --legend-text: rgba(248, 244, 232, 0.92);
+      --legend-border: rgba(255, 255, 255, 0.12);
+      background:
+        radial-gradient(circle at 52% 36%, rgba(75, 117, 182, 0.22) 0, rgba(75, 117, 182, 0) 38%),
+        radial-gradient(circle at 77% 9%, rgba(70, 92, 145, 0.25) 0, rgba(70, 92, 145, 0) 34%),
+        linear-gradient(180deg, #02040a 0%, #07101d 62%, #03060d 100%);
+    }
+
+    #globe {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      touch-action: none;
+      overflow: hidden;
+    }
+
+    #globe canvas {
+      display: block !important;
+      touch-action: none !important;
+    }
+
+    /* Globe.gl default tooltip/label layer is intentionally disabled. Country details live in the bottom sheet. */
+    .scene-tooltip,
+    .globe-tooltip,
+    [class*="tooltip"],
+    [class*="Tooltip"] {
+      display: none !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+
+    /* ── Stats: bottom dock capsule; hidden while country sheet is open. ── */
+    #stats-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: calc(var(--safe-bottom) + var(--nav-clearance) + 10px);
+      z-index: 102;
+      padding: 0 12px;
+      pointer-events: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity var(--motion-effects-standard) ease-out,
+        transform var(--motion-spatial-standard) cubic-bezier(.2, .8, .2, 1),
+        visibility var(--motion-effects-standard) ease-out;
+      visibility: visible;
+    }
+
+    body.country-card-open #stats-bar,
+    html.country-card-open #stats-bar {
+      opacity: 0;
+      transform: translateY(16px);
+      visibility: hidden;
+    }
+
+    #stats-row {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 32px;
+      max-width: 100%;
+      width: auto;
+      background: var(--paper);
+      border-radius: 999px;
+      border: 0;
+      box-shadow: none;
+      padding: 6px 12px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--ink);
+      white-space: nowrap;
+      contain: layout style;
+    }
+
+    body.atlas-first-entrance #stats-row {
+      animation: stats-dock-enter var(--motion-spatial-expressive) cubic-bezier(.16, 1, .3, 1) both;
+    }
+
+    @keyframes stats-dock-enter {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0) scale(0.975);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    .stat-pill-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+      font-size: 10.5px;
+      font-weight: 650;
+      letter-spacing: -0.01em;
+      color: var(--muted);
+      line-height: 1.25;
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+
+    body.atlas-first-entrance .stat-pill-item {
+      animation: stat-item-enter var(--motion-spatial-standard) cubic-bezier(.16, 1, .3, 1) both;
+      animation-delay: calc(var(--stat-index, 0) * var(--motion-stagger-step));
+    }
+
+    body.atlas-first-entrance .motion-stable {
+      animation: none !important;
+    }
+
+    @keyframes stat-item-enter {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 7px, 0);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    .stat-pill-item strong {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 15px;
+      line-height: 1;
+      color: var(--ink);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-dot {
+      width: 3px;
+      height: 3px;
+      border-radius: 999px;
+      background: rgba(72, 58, 39, 0.24);
+      flex: 0 0 auto;
+    }
+
+    body.atlas-first-entrance .stat-dot {
+      animation: stat-separator-enter var(--motion-effects-standard) cubic-bezier(.16, 1, .3, 1) both;
+      animation-delay: calc(var(--stat-index, 0) * var(--motion-stagger-step));
+    }
+
+    @keyframes stat-separator-enter {
+      from {
+        opacity: 0;
+        transform: scale(0.45);
+      }
+
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+
+    body.theme-night .stat-dot {
+      background: rgba(231, 224, 210, 0.22);
+    }
+
+    #legend-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 5px;
+      max-width: 100%;
+      min-height: 24px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 0;
+      background: var(--legend-bg);
+      color: var(--legend-text);
+      box-shadow: none;
+    }
+
+    body.atlas-first-entrance #legend-row {
+      animation: legend-dock-enter var(--motion-spatial-standard) cubic-bezier(.16, 1, .3, 1) both;
+    }
+
+    @keyframes legend-dock-enter {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 7px, 0) scale(0.985);
+      }
+
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      min-width: 0;
+      flex: 0 0 auto;
+      opacity: 0.88;
+    }
+
+    body.atlas-first-entrance .legend-item {
+      animation: legend-item-enter var(--motion-effects-standard) cubic-bezier(.16, 1, .3, 1) both;
+      animation-delay: calc(var(--legend-index, 0) * var(--motion-stagger-step));
+    }
+
+    @keyframes legend-item-enter {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 4px, 0);
+      }
+
+      to {
+        opacity: 0.88;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+
+    .legend-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.46);
+      flex: 0 0 auto;
+    }
+
+    .legend-label {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 9px;
+      font-weight: 700;
+      color: var(--legend-text);
+      white-space: nowrap;
+      overflow: visible;
+      text-overflow: clip;
+      max-width: none;
+      text-shadow: none;
+    }
+
+    body.theme-night .legend-dot {
+      border-color: rgba(255, 255, 255, 0.24);
+    }
+
+    body.theme-night .legend-label {
+      color: var(--legend-text);
+      text-shadow: none;
+    }
+
+    .legend-divider {
+      width: 1px;
+      height: 9px;
+      background: var(--legend-border);
+      flex: 0 0 auto;
+    }
+
+    #stats-row.compact, #legend-row.compact { column-gap: 3px; }
+
+    #stats-row.two-columns, #stats-row.one-column,
+    #legend-row.one-column {
+      display: grid;
+      grid-template-columns: repeat(2, max-content);
+      gap: 8px 16px;
+      border-radius: 18px;
+      padding: 10px 12px;
+    }
+
+    #stats-row.one-column, #legend-row.one-column {
+      grid-template-columns: minmax(0, max-content);
+    }
+
+    #stats-row.two-columns .stat-dot,
+    #stats-row.one-column .stat-dot,
+    #legend-row.one-column .legend-divider { display: none; }
+
+    #stats-row.one-column .stat-pill-item,
+    #legend-row.one-column .legend-label { white-space: normal; }
+
+    /* ── Country Card: fixed map overlay; it is not a draggable sheet. ── */
+    #country-card {
+      position: fixed;
+      bottom: calc(var(--safe-bottom) + var(--nav-clearance) + 6px);
+      left: 10px;
+      right: 10px;
+      z-index: 112;
+      background: var(--paper-strong);
+      border-radius: 22px;
+      border: 1px solid var(--hairline);
+      box-shadow: var(--shadow-card);
+      padding: 8px 9px 9px;
+      display: none;
+      pointer-events: auto;
+      transform: translateY(18px) scale(0.985);
+      opacity: 0;
+      transition: transform var(--motion-spatial-standard) cubic-bezier(.2, .8, .2, 1),
+        opacity var(--motion-effects-standard) ease-out;
+      overflow: hidden;
+      max-height: 132px;
+    }
+
+    #country-card.visible {
+      display: block;
+      transform: translateY(0) scale(1);
+      opacity: 1;
+    }
+
+    #country-card.loading .card-btn {
+      opacity: 0.62;
+    }
+
+    #country-card .card-close {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.58);
+      border: 1px solid var(--hairline);
+      box-shadow: 0 5px 14px rgba(43, 38, 29, 0.10);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+      line-height: 1;
+      color: var(--ink);
+      pointer-events: auto;
+      z-index: 3;
+    }
+
+    body.theme-night #country-card .card-close {
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    #country-card .card-body {
+      display: grid;
+      grid-template-columns: 68px minmax(0, 1fr);
+      align-items: stretch;
+      gap: 10px;
+      min-height: 88px;
+    }
+
+    #country-card .card-flag-box {
+      width: 68px;
+      min-height: 88px;
+      border-radius: 17px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 27px;
+      border: 1px solid var(--hairline);
+      flex-shrink: 0;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, var(--card-accent-soft), rgba(242, 226, 203, 0.88));
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.50);
+    }
+
+    #country-card .card-flag-box img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+
+    #country-card .card-flag-box::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        radial-gradient(circle at 24% 22%, rgba(255, 255, 255, 0.50), rgba(255, 255, 255, 0) 36%),
+        linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(0, 0, 0, 0.06));
+      pointer-events: none;
+    }
+
+    #country-card .card-flag-box span {
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 7px 10px rgba(43, 38, 29, 0.15));
+    }
+
+    #country-card .card-info {
+      min-width: 0;
+      min-height: 88px;
+      position: relative;
+      padding: 0 32px 30px 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+    }
+
+    #country-card .card-name {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: clamp(18px, 5.15vw, 24px);
+      font-weight: 720;
+      color: var(--ink);
+      line-height: 1.02;
+      white-space: normal;
+      overflow: hidden;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      word-break: normal;
+      overflow-wrap: anywhere;
+      max-height: 50px;
+    }
+
+    #country-card .card-name-flag {
+      font-size: 13px;
+      margin-left: 3px;
+      white-space: nowrap;
+      vertical-align: 0.08em;
+    }
+
+    #country-card .card-status {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 10px;
+      font-weight: 760;
+      color: var(--card-accent);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    #country-card .card-metrics {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      min-height: 17px;
+      margin-top: 3px;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    #country-card .card-metric {
+      color: var(--muted);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11px;
+      font-weight: 650;
+    }
+
+    #country-card .card-metric + .card-metric::before {
+      content: '·';
+      color: var(--muted);
+      margin-right: 7px;
+    }
+
+    #country-card .card-metric strong {
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 780;
+    }
+
+    #country-card .card-actions {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    #country-card .card-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      min-width: 88px;
+      height: 27px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: none;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 11px;
+      font-weight: 780;
+      color: #fff;
+      cursor: pointer;
+      pointer-events: auto;
+      box-shadow: 0 8px 18px rgba(43, 38, 29, 0.16);
+      background: #1f1e1a;
+    }
+
+    #country-card .card-btn.secondary {
+      color: #201b13;
+      background: #d6a04f;
+      border: 1px solid rgba(255, 221, 157, 0.48);
+      box-shadow: 0 8px 18px rgba(112, 73, 20, 0.24);
+    }
+
+    @media (max-width: 380px) {
+      #stats-row {
+        padding: 6px 10px;
+      }
+
+      #legend-row {
+        gap: 6px;
+        padding-left: 8px;
+        padding-right: 8px;
+      }
+
+
+      #country-card {
+        left: 8px;
+        right: 8px;
+        bottom: calc(var(--safe-bottom) + var(--nav-clearance) + 5px);
+        padding: 8px;
+        border-radius: 20px;
+        max-height: 124px;
+      }
+
+      #country-card .card-body {
+        grid-template-columns: 62px minmax(0, 1fr);
+        gap: 8px;
+        min-height: 82px;
+      }
+
+      #country-card .card-flag-box {
+        width: 62px;
+        min-height: 82px;
+        border-radius: 16px;
+      }
+
+      #country-card .card-info {
+        min-height: 82px;
+        padding-right: 28px;
+        padding-bottom: 28px;
+      }
+
+      #country-card .card-name {
+        font-size: clamp(17px, 5.0vw, 22px);
+        max-height: 46px;
+      }
+
+      #country-card .card-btn {
+        height: 25px;
+        min-width: 82px;
+        font-size: 10.5px;
+      }
+    }
+
+    @media (max-height: 700px) {
+      #country-card {
+        max-height: 118px;
+      }
+
+      #country-card .card-body {
+        min-height: 80px;
+      }
+
+      #country-card .card-flag-box {
+        min-height: 80px;
+      }
+
+      #country-card .card-info {
+        min-height: 80px;
+      }
+    }
+
+    /* Wide continuous WebView region: bounded selection, intrinsic copy/actions. */
+    @media (min-width: 600px) {
+      #country-card {
+        left: max(20px, env(safe-area-inset-left));
+        right: auto;
+        width: min(680px, calc(100vw - 40px));
+        max-width: 760px;
+        box-sizing: border-box;
+        max-height: calc(100dvh - var(--safe-bottom) - var(--nav-clearance) - 24px);
+        overflow-y: auto;
+        padding: 16px;
+      }
+      #country-card .card-info { padding-bottom: 0; }
+      #country-card .card-name { max-height: none; display: block; overflow: visible; }
+      #country-card .card-status { white-space: normal; overflow: visible; }
+      #country-card .card-metrics { flex-wrap: wrap; white-space: normal; overflow: visible; }
+      #country-card .card-actions { position: static; flex-wrap: wrap; margin-top: 12px; }
+      #country-card .card-btn { min-height: 48px; height: auto; max-width: 250px; padding: 10px 16px; white-space: normal; }
+      #country-card .card-close { min-width: 48px; min-height: 48px; }
+    }
+
+    html.reduce-motion *,
+    body.reduce-motion * {
+      animation-duration: 1ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 1ms !important;
+      scroll-behavior: auto !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 1ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 1ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="globe"></div>
+
+  <!-- Stats Bar -->
+  <div id="stats-bar">
+    <div id="stats-row"></div>
+    <div id="legend-row"></div>
+  </div>
+
+  <!-- Country Card -->
+  <div id="country-card">
+    <div class="card-close" id="card-close-btn">✕</div>
+    <div class="card-body">
+      <div class="card-flag-box" id="card-flag"></div>
+      <div class="card-info">
+        <div class="card-name">
+          <span id="card-name-text"></span>
+          <span class="card-name-flag" id="card-name-flag"></span>
+        </div>
+        <div class="card-status" id="card-status"></div>
+        <div class="card-metrics" id="card-metrics"></div>
+        <div class="card-actions">
+          <button class="card-btn" id="card-btn">Keşfet →</button>
+          <button class="card-btn secondary" id="card-info-btn">Bilgi al</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    console.info('[MM] bootstrap start');
+    window.addEventListener('error', function (event) {
+      console.error(
+        '[MM] window.error message=' + (event.message || '') +
+        ' file=' + (event.filename || '') +
+        ' line=' + (event.lineno || 0) +
+        ' col=' + (event.colno || 0)
+      );
+    });
+    window.addEventListener('unhandledrejection', function (event) {
+      const reason = event.reason && event.reason.stack
+        ? event.reason.stack
+        : String(event.reason || '');
+      console.error('[MM] unhandledrejection reason=' + reason);
+    });
+    document.addEventListener('DOMContentLoaded', function () {
+      console.info('[MM] dom content loaded');
+    });
+
+    function loadScript(src) {
+      return new Promise(function (resolve, reject) {
+        const script = document.createElement('script');
+        script.src = src;
+        script.async = false;
+        script.onload = function () {
+          console.info('[MM] script loaded ' + src);
+          resolve();
+        };
+        script.onerror = function () {
+          console.error('[MM] Failed to load ' + src);
+          reject(new Error('Failed to load ' + src));
+        };
+        document.head.appendChild(script);
+      });
+    }
+
+    const GLOBE_THEMES = {
+      day: {
+        globe: './textures/earth_day.jpg',
+        bump: './textures/earth_topology.png',
+        background: null,
+        atmosphereColor: '#F4C983',
+        atmosphereAltitude: 0.18,
+        clearColor: 0xf4e7d3,
+        backgroundColor: '#f4e7d3'
+      },
+      night: {
+        globe: './textures/earth_night.jpg',
+        bump: './textures/earth_topology.png',
+        background: './textures/stars_bg.png',
+        atmosphereColor: '#6BA6FF',
+        atmosphereAltitude: 0.13,
+        clearColor: 0x05070e,
+        backgroundColor: '#05070e'
+      }
+    };
+
+    const STATUS_PALETTES = {
+      day: {
+        visited: {
+          fill: 'rgba(47,125,87,0.52)',
+          selectedFill: 'rgba(39,119,81,0.84)',
+          border: 'rgba(37,105,72,0.58)',
+          selectedBorder: 'rgba(24,86,58,0.92)',
+          text: '#285f45',
+          dot: '#2f7d57',
+          soft: 'rgba(47,125,87,0.22)',
+          buttonA: '#2f7d57',
+          buttonB: '#1d5438'
+        },
+        planned: {
+          fill: 'rgba(52,126,160,0.42)',
+          selectedFill: 'rgba(48,118,151,0.78)',
+          border: 'rgba(42,104,135,0.54)',
+          selectedBorder: 'rgba(28,87,116,0.88)',
+          text: '#2d6785',
+          dot: '#347ea0',
+          soft: 'rgba(52,126,160,0.20)',
+          buttonA: '#347ea0',
+          buttonB: '#1f5875'
+        },
+        wishlist: {
+          fill: 'rgba(184,121,34,0.42)',
+          selectedFill: 'rgba(184,121,34,0.82)',
+          border: 'rgba(151,93,24,0.54)',
+          selectedBorder: 'rgba(129,78,17,0.90)',
+          text: '#8a5a1d',
+          dot: '#b87922',
+          soft: 'rgba(184,121,34,0.22)',
+          buttonA: '#b87922',
+          buttonB: '#77430f'
+        },
+        default: {
+          fill: 'rgba(94,75,52,0.18)',
+          selectedFill: 'rgba(96,82,61,0.52)',
+          border: 'rgba(99,89,79,0.28)',
+          selectedBorder: 'rgba(54,47,37,0.72)',
+          text: '#625543',
+          dot: '#756655',
+          soft: 'rgba(117,102,85,0.18)',
+          buttonA: '#2c2922',
+          buttonB: '#171611'
+        }
+      },
+      night: {
+        visited: {
+          fill: 'rgba(91,227,142,0.46)',
+          selectedFill: 'rgba(91,227,142,0.84)',
+          border: 'rgba(143,246,178,0.66)',
+          selectedBorder: 'rgba(185,255,209,0.94)',
+          text: '#b7ffd0',
+          dot: '#8ff6b2',
+          soft: 'rgba(91,227,142,0.18)',
+          buttonA: '#39b86d',
+          buttonB: '#187544'
+        },
+        planned: {
+          fill: 'rgba(89,189,235,0.38)',
+          selectedFill: 'rgba(89,189,235,0.78)',
+          border: 'rgba(142,220,255,0.62)',
+          selectedBorder: 'rgba(184,235,255,0.94)',
+          text: '#b8ebff',
+          dot: '#8edcff',
+          soft: 'rgba(89,189,235,0.18)',
+          buttonA: '#3f9fca',
+          buttonB: '#1a6590'
+        },
+        wishlist: {
+          fill: 'rgba(242,193,95,0.40)',
+          selectedFill: 'rgba(242,193,95,0.82)',
+          border: 'rgba(255,211,122,0.62)',
+          selectedBorder: 'rgba(255,229,169,0.95)',
+          text: '#ffe4a8',
+          dot: '#ffd37a',
+          soft: 'rgba(242,193,95,0.18)',
+          buttonA: '#d49735',
+          buttonB: '#875615'
+        },
+        default: {
+          fill: 'rgba(72,82,112,0.34)',
+          selectedFill: 'rgba(112,135,190,0.58)',
+          border: 'rgba(150,165,210,0.42)',
+          selectedBorder: 'rgba(216,226,255,0.82)',
+          text: '#d8e1ff',
+          dot: '#aeb7cf',
+          soft: 'rgba(174,183,207,0.14)',
+          buttonA: '#36415d',
+          buttonB: '#161d30'
+        }
+      }
+    };
+
+    const CAMERA_LIMITS = {
+      defaultPov: { lat: 30, lng: 33, altitude: 1.55 },
+      selectedAltitude: 1.28,
+      minAltitude: 0.95,
+      maxAltitude: 2.25,
+      orbitMinDistance: 120,
+      orbitMaxDistance: 420
+    };
+
+    const ATLAS_RENDER_PIXEL_RATIOS = Object.freeze([1.35, 1.50, 1.75, 2.00]);
+    let _atlasRenderPixelRatio = 1.50;
+    let _atlasDiagnosticsEnabled = false;
+    let _atlasWebGlCapabilities = null;
+    const WORLD_BORDER_COLORS = Object.freeze({
+      day: Object.freeze({
+        far: 'rgba(91,82,72,0.08)',
+        medium: 'rgba(91,82,72,0.17)',
+        close: 'rgba(91,82,72,0.27)'
+      }),
+      night: Object.freeze({
+        far: 'rgba(137,150,184,0.10)',
+        medium: 'rgba(137,150,184,0.16)',
+        close: 'rgba(137,150,184,0.23)'
+      })
+    });
+
+    const iso3to2 = {
+      'AFG': 'AF', 'ALB': 'AL', 'DZA': 'DZ', 'AND': 'AD', 'AGO': 'AO', 'ATG': 'AG', 'ARG': 'AR',
+      'ARM': 'AM', 'AUS': 'AU', 'AUT': 'AT', 'AZE': 'AZ', 'BHS': 'BS', 'BHR': 'BH', 'BGD': 'BD',
+      'BRB': 'BB', 'BLR': 'BY', 'BEL': 'BE', 'BLZ': 'BZ', 'BEN': 'BJ', 'BTN': 'BT', 'BOL': 'BO',
+      'BIH': 'BA', 'BWA': 'BW', 'BRA': 'BR', 'BRN': 'BN', 'BGR': 'BG', 'BFA': 'BF', 'BDI': 'BI',
+      'CPV': 'CV', 'KHM': 'KH', 'CMR': 'CM', 'CAN': 'CA', 'CAF': 'CF', 'TCD': 'TD', 'CHL': 'CL',
+      'CHN': 'CN', 'COL': 'CO', 'COM': 'KM', 'COD': 'CD', 'COG': 'CG', 'CRI': 'CR', 'CIV': 'CI',
+      'HRV': 'HR', 'CUB': 'CU', 'CYP': 'CY', 'CZE': 'CZ', 'DNK': 'DK', 'DJI': 'DJ', 'DMA': 'DM',
+      'DOM': 'DO', 'ECU': 'EC', 'EGY': 'EG', 'SLV': 'SV', 'GNQ': 'GQ', 'ERI': 'ER', 'EST': 'EE',
+      'SWZ': 'SZ', 'ETH': 'ET', 'FJI': 'FJ', 'FIN': 'FI', 'FRA': 'FR', 'GAB': 'GA', 'GMB': 'GM',
+      'GEO': 'GE', 'DEU': 'DE', 'GHA': 'GH', 'GRC': 'GR', 'GRD': 'GD', 'GTM': 'GT', 'GIN': 'GN',
+      'GNB': 'GW', 'GUY': 'GY', 'HTI': 'HT', 'HND': 'HN', 'HUN': 'HU', 'ISL': 'IS', 'IND': 'IN',
+      'IDN': 'ID', 'IRN': 'IR', 'IRQ': 'IQ', 'IRL': 'IE', 'ISR': 'IL', 'ITA': 'IT', 'JAM': 'JM',
+      'JPN': 'JP', 'JOR': 'JO', 'KAZ': 'KZ', 'KEN': 'KE', 'KIR': 'KI', 'PRK': 'KP', 'KOR': 'KR',
+      'KWT': 'KW', 'KGZ': 'KG', 'LAO': 'LA', 'LVA': 'LV', 'LBN': 'LB', 'LSO': 'LS', 'LBR': 'LR',
+      'LBY': 'LY', 'LIE': 'LI', 'LTU': 'LT', 'LUX': 'LU', 'MDG': 'MG', 'MWI': 'MW', 'MYS': 'MY',
+      'MDV': 'MV', 'MLI': 'ML', 'MLT': 'MT', 'MHL': 'MH', 'MRT': 'MR', 'MUS': 'MU', 'MEX': 'MX',
+      'FSM': 'FM', 'MDA': 'MD', 'MCO': 'MC', 'MNG': 'MN', 'MNE': 'ME', 'MAR': 'MA', 'MOZ': 'MZ',
+      'MMR': 'MM', 'NAM': 'NA', 'NRU': 'NR', 'NPL': 'NP', 'NLD': 'NL', 'NZL': 'NZ', 'NIC': 'NI',
+      'NER': 'NE', 'NGA': 'NG', 'MKD': 'MK', 'NOR': 'NO', 'OMN': 'OM', 'PAK': 'PK', 'PLW': 'PW',
+      'PSE': 'PS', 'PAN': 'PA', 'PNG': 'PG', 'PRY': 'PY', 'PER': 'PE', 'PHL': 'PH', 'POL': 'PL',
+      'PRT': 'PT', 'QAT': 'QA', 'ROU': 'RO', 'RUS': 'RU', 'RWA': 'RW', 'KNA': 'KN', 'LCA': 'LC',
+      'VCT': 'VC', 'WSM': 'WS', 'SMR': 'SM', 'STP': 'ST', 'SAU': 'SA', 'SEN': 'SN', 'SRB': 'RS',
+      'SYC': 'SC', 'SLE': 'SL', 'SGP': 'SG', 'SVK': 'SK', 'SVN': 'SI', 'SLB': 'SB', 'SOM': 'SO',
+      'ZAF': 'ZA', 'SSD': 'SS', 'ESP': 'ES', 'LKA': 'LK', 'SDN': 'SD', 'SUR': 'SR', 'SWE': 'SE',
+      'CHE': 'CH', 'SYR': 'SY', 'TWN': 'TW', 'TJK': 'TJ', 'TZA': 'TZ', 'THA': 'TH', 'TLS': 'TL',
+      'TGO': 'TG', 'TON': 'TO', 'TTO': 'TT', 'TUN': 'TN', 'TUR': 'TR', 'TKM': 'TM', 'TUV': 'TV',
+      'UGA': 'UG', 'UKR': 'UA', 'ARE': 'AE', 'GBR': 'GB', 'USA': 'US', 'URY': 'UY', 'UZB': 'UZ',
+      'VUT': 'VU', 'VAT': 'VA', 'VEN': 'VE', 'VNM': 'VN', 'YEM': 'YE', 'ZMB': 'ZM', 'ZWE': 'ZW',
+      'CS-KM': 'XK', 'ESH': 'EH', 'BMU': 'BM', 'ATA': 'AQ', 'ATF': 'TF',
+      'GRL': 'GL', 'GUF': 'GF', 'NCL': 'NC', 'PRI': 'PR', 'FLK': 'FK'
+    };
+
+    function getIso2(d) {
+      var id3 = d.__id3 || d.id || '';
+      if (typeof id3 !== 'string') id3 = String(id3);
+      return iso3to2[id3] || '';
+    }
+    let _countryNames = {};
+    function getName(d) {
+      const iso2 = getIso2(d);
+      return _countryNames[iso2] || (d.properties && d.properties.name) || (d.__name || '');
+    }
+
+    let _statuses = {};
+    let _selectedId = null;
+    let _selectedCoordinates = null;
+    let _globe = null;
+    let _isActive = true;
+    let _reduceMotion = false;
+    let _cameraFocusDurationMs = 420;
+    let _polygonTransitionDurationMs = 200;
+    let _spatialStandardDurationMs = 240;
+    let _allowAutoRotate = true;
+    let _maxStaggeredItems = 3;
+    let _hasPlayedAtlasEntrance = false;
+    let _theme = 'day';
+    let _pendingGeoJson = null;
+    let _pendingBoundaryGeoJson = null;
+    let _boundaryPaths = [];
+    let _statsItems = [];
+    let _legendItems = [];
+    let _activeCardData = null;
+    let _enforcingCamera = false;
+    let _worldBorderVisibility = 'far';
+    const _globeElement = document.getElementById('globe');
+    let _lastSizeLog = '';
+    let _lastAppliedSize = null;
+    let _forcedViewportSize = null;
+    let _viewportRevision = 0;
+    let _manualDragBound = false;
+    let _manualDragState = null;
+    const _manualActivePointers = new Set();
+    let _manualMultiTouch = false;
+    let _suppressPolygonClickUntil = 0;
+    let _bridgeSession = null;
+    let _lastFrameRateMode = '';
+    let _frameRateDownshiftTimer = 0;
+    const BRIDGE_WIRE_TYPES = Object.freeze({
+      onCountrySelect: 'countrySelect',
+      onCountryCardOpen: 'countryCardOpen',
+      onCountryCardInfo: 'countryCardInfo',
+      onCountryCardClose: 'countryCardClose',
+      onGlobeFirstFrame: 'globeFirstFrame',
+      onAtlasFrameRateMode: 'atlasFrameRateMode'
+    });
+
+    function emitBridge(handlerName, payload) {
+      const wireType = BRIDGE_WIRE_TYPES[handlerName];
+      if (!window.flutter_inappwebview || !_bridgeSession || !wireType) return;
+      window.flutter_inappwebview.callHandler(handlerName, {
+        version: 1,
+        session: _bridgeSession,
+        type: wireType,
+        payload: payload || {}
+      });
+    }
+
+    function percentile(sorted, value) {
+      if (!sorted.length) return 0;
+      const index = Math.min(sorted.length - 1, Math.max(0, Math.ceil(sorted.length * value) - 1));
+      return Number(sorted[index].toFixed(2));
+    }
+
+    class AtlasPerformanceMonitor {
+      constructor() {
+        this._samples = [];
+        this._lastFrameAt = 0;
+        this._raf = 0;
+        this._running = false;
+        this._interaction = 'autoRotate';
+        this._boundFrame = timestamp => this._frame(timestamp);
+      }
+
+      get dpr() {
+        const deviceDpr = Math.max(1, Number(window.devicePixelRatio) || 1);
+        return Math.min(deviceDpr, _atlasRenderPixelRatio);
+      }
+
+      start() {
+        if (!_atlasDiagnosticsEnabled || this._running) return;
+        this._running = true;
+        this._lastFrameAt = 0;
+        this._samples = [];
+        this._raf = requestAnimationFrame(this._boundFrame);
+      }
+
+      stop() {
+        this._running = false;
+        this._lastFrameAt = 0;
+        this._samples = [];
+        if (this._raf) cancelAnimationFrame(this._raf);
+        this._raf = 0;
+      }
+
+      setInteraction(mode) {
+        this._interaction = mode || 'idle';
+      }
+
+      _frame(timestamp) {
+        if (!this._running) return;
+        if (this._lastFrameAt > 0) {
+          const elapsed = timestamp - this._lastFrameAt;
+          if (elapsed >= 4 && elapsed <= 100) {
+            this._samples.push(elapsed);
+            if (this._samples.length > 180) this._samples.shift();
+          }
+        }
+        this._lastFrameAt = timestamp;
+        this._raf = requestAnimationFrame(this._boundFrame);
+      }
+
+      snapshot() {
+        const sorted = this._samples.slice().sort((a, b) => a - b);
+        const p50 = percentile(sorted, 0.50);
+        const p95 = percentile(sorted, 0.95);
+        const p99 = percentile(sorted, 0.99);
+        return {
+          dpr: Number(this.dpr.toFixed(2)),
+          configuredDpr: Number(_atlasRenderPixelRatio.toFixed(2)),
+          deviceDpr: Number(Math.max(1, Number(window.devicePixelRatio) || 1).toFixed(2)),
+          p50: p50,
+          p95: p95,
+          p99: p99,
+          estimatedHz: p50 > 0 ? Number((1000 / p50).toFixed(1)) : 0,
+          over8ms: sorted.filter(value => value > 8.34).length,
+          over11ms: sorted.filter(value => value > 11.12).length,
+          over16ms: sorted.filter(value => value > 16.67).length,
+          sampleCount: sorted.length,
+          interaction: this._interaction,
+          diagnosticsEnabled: _atlasDiagnosticsEnabled,
+          webglCapabilities: _atlasWebGlCapabilities
+        };
+      }
+    }
+
+    const _performanceMonitor = new AtlasPerformanceMonitor();
+
+    function commitFrameRateMode(mode) {
+      const normalized = mode === 'interactive' || mode === 'autoRotate' ? mode : 'idle';
+      _performanceMonitor.setInteraction(normalized);
+      if (_lastFrameRateMode === normalized) return;
+      _lastFrameRateMode = normalized;
+      emitBridge('onAtlasFrameRateMode', { mode: normalized });
+    }
+
+    function setFrameRateMode(mode) {
+      const normalized = mode === 'interactive' || mode === 'autoRotate' ? mode : 'idle';
+      if (_frameRateDownshiftTimer) {
+        clearTimeout(_frameRateDownshiftTimer);
+        _frameRateDownshiftTimer = 0;
+      }
+      if (normalized === 'interactive' || !_isActive) {
+        commitFrameRateMode(normalized);
+        return;
+      }
+      // Keep 120 Hz across the small gaps between consecutive swipes. Rapid
+      // 60<->120 display reconfiguration is itself visible as judder.
+      if (_lastFrameRateMode === 'interactive') {
+        _frameRateDownshiftTimer = setTimeout(function () {
+          _frameRateDownshiftTimer = 0;
+          commitFrameRateMode(normalized);
+        }, 700);
+        return;
+      }
+      commitFrameRateMode(normalized);
+    }
+
+    function escapeHtml(value) {
+      return String(value == null ? '' : value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function normalizeStatus(status) {
+      const raw = String(status || '').toLowerCase();
+      if (raw === 'visited' || raw === 'planned' || raw === 'wishlist') return raw;
+      return 'default';
+    }
+
+    function currentStatusPalette() {
+      return STATUS_PALETTES[_theme === 'night' ? 'night' : 'day'];
+    }
+
+    function statusVisual(status) {
+      const key = normalizeStatus(status);
+      const palette = currentStatusPalette();
+      return palette[key] || palette.default;
+    }
+
+    function applyStatusCssVariables(status) {
+      const visual = statusVisual(status);
+      document.documentElement.style.setProperty('--card-accent', visual.text || visual.dot);
+      document.documentElement.style.setProperty('--card-accent-soft', visual.soft);
+      document.documentElement.style.setProperty('--status-visited', statusVisual('visited').dot);
+      document.documentElement.style.setProperty('--status-planned', statusVisual('planned').dot);
+      document.documentElement.style.setProperty('--status-wishlist', statusVisual('wishlist').dot);
+      document.documentElement.style.setProperty('--status-default', statusVisual('default').dot);
+    }
+
+    function renderStats() {
+      const row = document.getElementById('stats-row');
+      if (!row) return;
+      const visible = (_statsItems || [])
+        .filter(function (s) { return s && s.value !== null && s.value !== undefined && String(s.value) !== ''; })
+        .slice(0, 4);
+      if (!visible.length) {
+        row.innerHTML = '';
+        return;
+      }
+      let html = '';
+      visible.forEach(function (s, i) {
+        const motionClass = i < _maxStaggeredItems ? '' : ' motion-stable';
+        if (i > 0) html += '<span class="stat-dot' + motionClass + '" style="--stat-index:' + i + '" aria-hidden="true"></span>';
+        html += '<span class="stat-pill-item' + motionClass + '" style="--stat-index:' + i + '"><strong>'
+          + escapeHtml(s.value || '0')
+          + '</strong><span>'
+          + escapeHtml(s.label || '')
+          + '</span></span>';
+      });
+      row.innerHTML = html;
+      layoutAtlasPills();
+    }
+
+    // Measure unshrunk metrics, including separators and capsule padding.
+    // The bottom-anchored column grows upward, preserving the legend/FAB gap.
+    function layoutAtlasPills() {
+      ['stats-row', 'legend-row'].forEach(function (id) {
+        const row = document.getElementById(id);
+        if (!row || !row.children.length) return;
+        row.classList.remove('compact', 'two-columns', 'one-column');
+        const available = row.parentElement.clientWidth - 24;
+        const requiredWidth = function () {
+          const style = getComputedStyle(row);
+          return Array.from(row.children).reduce(function (sum, child) {
+            return sum + child.offsetWidth;
+          }, 0) + (row.children.length - 1) * parseFloat(style.columnGap)
+            + parseFloat(style.paddingLeft) + parseFloat(style.paddingRight);
+        };
+        if (requiredWidth() <= available) return;
+        row.classList.add('compact');
+        if (requiredWidth() <= available) return;
+        row.classList.remove('compact');
+        if (id === 'legend-row') {
+          row.classList.add('one-column');
+          return;
+        }
+        const widths = Array.from(row.querySelectorAll('.stat-pill-item'))
+          .map(function (item) { return item.offsetWidth; });
+        const gridWidth = Math.max(widths[0] || 0, widths[2] || 0)
+          + Math.max(widths[1] || 0, widths[3] || 0) + 16 + 24;
+        row.classList.add(gridWidth <= available ? 'two-columns' : 'one-column');
+      });
+    }
+
+    window.addEventListener('resize', layoutAtlasPills);
+    if (document.fonts) document.fonts.ready.then(layoutAtlasPills);
+
+    function legendKeyForItem(item, index) {
+      const raw = String((item && (item.key || item.status || item.id)) || '').toLowerCase();
+      if (raw === 'visited' || raw === 'planned' || raw === 'wishlist') return raw;
+      return ['visited', 'planned', 'wishlist'][index] || 'default';
+    }
+
+    function renderLegend() {
+      const row = document.getElementById('legend-row');
+      if (!row) return;
+      if (!Array.isArray(_legendItems) || !_legendItems.length) {
+        row.innerHTML = '';
+        return;
+      }
+      let html = '';
+      _legendItems.slice(0, 3).forEach(function (item, i) {
+        const visual = statusVisual(legendKeyForItem(item, i));
+        if (i > 0) html += '<div class="legend-divider"></div>';
+        html += '<div class="legend-item" style="--legend-index:' + i + '">'
+          + '<div class="legend-dot" style="background:' + escapeHtml(visual.dot) + ';box-shadow:0 0 8px ' + escapeHtml(visual.dot) + '55"></div>'
+          + '<span class="legend-label">' + escapeHtml(item.label || '') + '</span>'
+          + '</div>';
+      });
+      row.innerHTML = html;
+      layoutAtlasPills();
+    }
+
+    function renderCountryCard() {
+      const data = _activeCardData;
+      const card = document.getElementById('country-card');
+      if (!card || !data) return;
+      const visual = statusVisual(data.status);
+      applyStatusCssVariables(data.status);
+      card.classList.toggle('loading', !!data.loading);
+
+      const nameText = document.getElementById('card-name-text');
+      const flagText = document.getElementById('card-name-flag');
+      const statusText = document.getElementById('card-status');
+      const displayName = data.name || data.iso2 || '';
+      nameText.textContent = displayName;
+      flagText.textContent = data.flag || '';
+      statusText.textContent = data.statusLabel || '';
+      statusText.style.display = data.statusLabel ? '' : 'none';
+      statusText.style.color = visual.text;
+
+      const flagBox = document.getElementById('card-flag');
+      flagBox.style.background =
+        'radial-gradient(circle at 30% 20%, rgba(255,255,255,0.68), rgba(255,255,255,0) 38%), ' +
+        'linear-gradient(135deg, ' + visual.soft + ', rgba(240,226,205,0.92))';
+      if (data.imageDataUrl) {
+        flagBox.innerHTML = '<img alt="" src="' + data.imageDataUrl + '">';
+      } else {
+        flagBox.innerHTML = '<span>' + escapeHtml(data.flag || data.iso2 || '') + '</span>';
+      }
+
+      const metrics = document.getElementById('card-metrics');
+      if (metrics) {
+        const parts = [];
+        function addMetric(value, label) {
+          const numeric = Number(value);
+          if (!Number.isFinite(numeric) || numeric <= 0) return;
+          parts.push('<span class="card-metric"><strong>' + numeric + '</strong> ' + escapeHtml(label || '') + '</span>');
+        }
+        addMetric(data.memoryCount, data.memoryCountLabel);
+        addMetric(data.locationCount, data.locationCountLabel);
+        metrics.innerHTML = parts.join('');
+        metrics.style.display = parts.length ? '' : 'none';
+      }
+
+      const btn = document.getElementById('card-btn');
+      btn.textContent = (data.openLabel || 'Keşfet') + '  →';
+      btn.onclick = function () {
+        emitBridge('onCountryCardOpen', { iso2: String(data.iso2 || '').toUpperCase() });
+      };
+      const infoBtn = document.getElementById('card-info-btn');
+      infoBtn.textContent = data.infoLabel || 'Bilgi al';
+      infoBtn.onclick = function () {
+        emitBridge('onCountryCardInfo', { iso2: String(data.iso2 || '').toUpperCase() });
+      };
+    }
+
+    function applyDocumentThemeClass() {
+      document.documentElement.classList.toggle('theme-night', _theme === 'night');
+      document.body.classList.toggle('theme-night', _theme === 'night');
+      document.documentElement.classList.toggle('theme-day', _theme !== 'night');
+      document.body.classList.toggle('theme-day', _theme !== 'night');
+      applyStatusCssVariables(_activeCardData && _activeCardData.status ? _activeCardData.status : 'default');
+    }
+
+    function validDimension(value) {
+      return Number.isFinite(value) && value > 16;
+    }
+
+    applyDocumentThemeClass();
+
+    function currentGlobeSize() {
+      const rect = _globeElement ? _globeElement.getBoundingClientRect() : null;
+      const forcedWidth = _forcedViewportSize && _forcedViewportSize.width;
+      const forcedHeight = _forcedViewportSize && _forcedViewportSize.height;
+      if (validDimension(forcedWidth) && validDimension(forcedHeight)) {
+        return {
+          width: Math.round(forcedWidth),
+          height: Math.round(forcedHeight)
+        };
+      }
+      const measuredWidth = [
+        rect && rect.width,
+        _globeElement && _globeElement.clientWidth,
+        document.documentElement && document.documentElement.clientWidth,
+        document.body && document.body.clientWidth,
+        window.innerWidth,
+        window.visualViewport && window.visualViewport.width,
+        typeof screen !== 'undefined' && screen.width
+      ].filter(validDimension);
+      const measuredHeight = [
+        rect && rect.height,
+        _globeElement && _globeElement.clientHeight,
+        document.documentElement && document.documentElement.clientHeight,
+        document.body && document.body.clientHeight,
+        window.innerHeight,
+        window.visualViewport && window.visualViewport.height
+      ].filter(validDimension);
+
+      const width = Math.round(measuredWidth.length ? Math.max.apply(Math, measuredWidth) : 320);
+      const height = Math.round(measuredHeight.length ? Math.max.apply(Math, measuredHeight) : 360);
+
+      return {
+        width: Math.max(320, width),
+        height: Math.max(240, height)
+      };
+    }
+
+    function syncGlobeSize(reason) {
+      if (!_globe || !_globeElement) return;
+      const size = currentGlobeSize();
+      const width = size.width;
+      const height = size.height;
+      const pixelRatio = _performanceMonitor.dpr;
+      if (_lastAppliedSize &&
+          _lastAppliedSize.width === width &&
+          _lastAppliedSize.height === height &&
+          Math.abs(_lastAppliedSize.dpr - pixelRatio) < 0.001) {
+        return;
+      }
+      _globeElement.style.width = width + 'px';
+      _globeElement.style.height = height + 'px';
+      _globe.width(width).height(height);
+      try {
+        const renderer = _globe.renderer();
+        renderer.setPixelRatio(pixelRatio);
+        renderer.setSize(width, height, false);
+        renderer.domElement.style.width = width + 'px';
+        renderer.domElement.style.height = height + 'px';
+        renderer.render(_globe.scene(), _globe.camera());
+        _lastAppliedSize = { width: width, height: height, dpr: pixelRatio };
+      } catch (e) {
+        console.warn('[MM] syncGlobeSize failed: ' + e);
+      }
+      const sizeLog = width + 'x' + height + '@' + pixelRatio.toFixed(2);
+      if (_lastSizeLog !== sizeLog) {
+        _lastSizeLog = sizeLog;
+        console.info(
+          '[MM] globe size ' + sizeLog +
+          ' reason=' + reason
+        );
+      }
+    }
+
+    if (window.ResizeObserver && _globeElement) {
+      new ResizeObserver(() => {
+        if (!_forcedViewportSize) syncGlobeSize('observer-fallback');
+      }).observe(_globeElement);
+    }
+
+    function getColor(d) {
+      const iso2 = getIso2(d);
+      if (!iso2) return statusVisual('default').fill;
+      const isSelected = iso2 === _selectedId;
+      const st = _statuses[iso2] || 'default';
+      const visual = statusVisual(st);
+      return isSelected ? visual.selectedFill : visual.fill;
+    }
+
+    function getBorderColor(d) {
+      const iso2 = getIso2(d);
+      const isSelected = iso2 === _selectedId;
+      if (!isSelected) return 'rgba(0,0,0,0)';
+      const st = _statuses[iso2] || 'default';
+      const visual = statusVisual(st);
+      return visual.selectedBorder;
+    }
+
+    function getWorldBorderColor() {
+      const palette = WORLD_BORDER_COLORS[_theme === 'night' ? 'night' : 'day'];
+      return palette[_worldBorderVisibility] || palette.far;
+    }
+
+    function worldBorderVisibilityForAltitude(altitude) {
+      if (altitude <= 1.30) return 'close';
+      if (altitude <= 1.50) return 'medium';
+      return 'far';
+    }
+
+    // Preserve the clean, border-light whole-world view. Boundaries become a
+    // stronger affordance only as the user approaches country-selection range.
+    // Bucketed updates avoid rebuilding path materials on every orbit frame.
+    function updateWorldBorderVisibility(force) {
+      if (!_globe) return;
+      let altitude = CAMERA_LIMITS.defaultPov.altitude;
+      try { altitude = Number(_globe.pointOfView().altitude) || altitude; } catch (e) { }
+      const next = worldBorderVisibilityForAltitude(altitude);
+      if (!force && next === _worldBorderVisibility) return;
+      _worldBorderVisibility = next;
+      _globe.pathColor(() => getWorldBorderColor());
+    }
+
+    function refreshColors() {
+      if (!_globe) return;
+      _globe
+        .polygonCapColor(d => getColor(d))
+        .polygonStrokeColor(d => getBorderColor(d))
+        .pathColor(() => getWorldBorderColor());
+    }
+
+    function applyWebGlCapabilityClamp(renderer) {
+      try {
+        const gl = renderer && renderer.getContext ? renderer.getContext() : null;
+        if (!gl) return;
+        const maxTextureSize = Number(gl.getParameter(gl.MAX_TEXTURE_SIZE)) || 0;
+        const maxRenderbufferSize = Number(gl.getParameter(gl.MAX_RENDERBUFFER_SIZE)) || 0;
+        const viewportDims = gl.getParameter(gl.MAX_VIEWPORT_DIMS);
+        const maxViewportWidth = viewportDims ? Number(viewportDims[0]) || 0 : 0;
+        const maxViewportHeight = viewportDims ? Number(viewportDims[1]) || 0 : 0;
+        const rect = _globeElement.getBoundingClientRect();
+        let hardLimit = 2.00;
+        if (maxTextureSize > 0 && maxTextureSize < 4096) hardLimit = 1.50;
+        if (rect.width > 0 && rect.height > 0) {
+          const widthLimit = Math.min(
+            maxRenderbufferSize || Infinity,
+            maxViewportWidth || Infinity
+          ) / rect.width;
+          const heightLimit = Math.min(
+            maxRenderbufferSize || Infinity,
+            maxViewportHeight || Infinity
+          ) / rect.height;
+          hardLimit = Math.min(hardLimit, widthLimit, heightLimit);
+        }
+        const allowed = ATLAS_RENDER_PIXEL_RATIOS.filter(value => value <= hardLimit + 0.001);
+        const safeDpr = allowed.length ? allowed[allowed.length - 1] : 1.35;
+        _atlasRenderPixelRatio = Math.min(_atlasRenderPixelRatio, safeDpr);
+        _atlasWebGlCapabilities = {
+          maxTextureSize: maxTextureSize,
+          maxRenderbufferSize: maxRenderbufferSize,
+          maxViewportWidth: maxViewportWidth,
+          maxViewportHeight: maxViewportHeight,
+          appliedDpr: _atlasRenderPixelRatio
+        };
+      } catch (error) {
+        // Capability probing is a safety clamp only. A driver that refuses
+        // introspection keeps the native classifier's deterministic choice.
+        _atlasWebGlCapabilities = { error: String(error), appliedDpr: _atlasRenderPixelRatio };
+      }
+    }
+
+    function applyActiveState() {
+      if (!_globe) return;
+      const controls = _globe.controls();
+      controls.enabled = _isActive;
+      controls.autoRotate = _isActive && !_selectedId && _allowAutoRotate && !_reduceMotion;
+      applyCameraConstraints();
+
+      if (_isActive) {
+        if (typeof _globe.resumeAnimation === 'function') _globe.resumeAnimation();
+        _performanceMonitor.start();
+        setFrameRateMode(controls.autoRotate ? 'autoRotate' : 'idle');
+      } else {
+        _performanceMonitor.stop();
+        setFrameRateMode('idle');
+        if (typeof _globe.pauseAnimation === 'function') _globe.pauseAnimation();
+      }
+
+      try {
+        const renderer = _globe.renderer();
+        renderer.render(_globe.scene(), _globe.camera());
+      } catch (e) {
+        // The renderer may be between WebView surface generations.
+      }
+    }
+
+    function applyTheme() {
+      applyDocumentThemeClass();
+      if (!_globe) return;
+      const theme = GLOBE_THEMES[_theme] || GLOBE_THEMES.day;
+      _globe
+        .globeImageUrl(theme.globe)
+        .bumpImageUrl(theme.bump)
+        .backgroundImageUrl(theme.background)
+        .atmosphereColor(theme.atmosphereColor)
+        .atmosphereAltitude(theme.atmosphereAltitude);
+      if (typeof _globe.backgroundColor === 'function') {
+        try { _globe.backgroundColor(theme.backgroundColor || '#f4e7d3'); } catch (e) { }
+      }
+      try {
+        _globe.renderer().setClearColor(theme.clearColor, 1);
+      } catch (e) {
+        console.warn('[MM] applyTheme clearColor failed: ' + e);
+      }
+      applyStatusCssVariables(_activeCardData && _activeCardData.status ? _activeCardData.status : 'default');
+      renderLegend();
+      renderCountryCard();
+      refreshColors();
+      applyCameraConstraints();
+    }
+
+    function clamp(value, min, max) {
+      return Math.max(min, Math.min(max, value));
+    }
+
+    function clampAltitude(altitude) {
+      return clamp(Number(altitude) || CAMERA_LIMITS.defaultPov.altitude, CAMERA_LIMITS.minAltitude, CAMERA_LIMITS.maxAltitude);
+    }
+
+    function enforceOrbitDistance() {
+      if (!_globe || _enforcingCamera) return;
+      try {
+        const controls = _globe.controls();
+        const camera = _globe.camera();
+        const distance = camera.position.length();
+        const minDistance = controls.minDistance || CAMERA_LIMITS.orbitMinDistance;
+        const maxDistance = controls.maxDistance || CAMERA_LIMITS.orbitMaxDistance;
+        if (distance > maxDistance || distance < minDistance) {
+          _enforcingCamera = true;
+          camera.position.setLength(clamp(distance, minDistance, maxDistance));
+          controls.update();
+          _enforcingCamera = false;
+        }
+      } catch (e) {
+        _enforcingCamera = false;
+      }
+      updateWorldBorderVisibility(false);
+    }
+
+    function applyCameraConstraints() {
+      if (!_globe) return;
+      try {
+        const controls = _globe.controls();
+        controls.enableZoom = true;
+        controls.enablePan = false;
+        controls.zoomSpeed = 0.46;
+        controls.rotateSpeed = 0.62;
+        controls.minDistance = CAMERA_LIMITS.orbitMinDistance;
+        controls.maxDistance = CAMERA_LIMITS.orbitMaxDistance;
+        if (!controls.__mmZoomClampBound && controls.addEventListener) {
+          controls.addEventListener('change', enforceOrbitDistance);
+          controls.__mmZoomClampBound = true;
+        }
+        enforceOrbitDistance();
+      } catch (e) {
+        console.warn('[MM] applyCameraConstraints failed: ' + e);
+      }
+    }
+
+    function normalizeLng(lng) {
+      let next = lng;
+      while (next > 180) next -= 360;
+      while (next < -180) next += 360;
+      return next;
+    }
+
+    function beginManualDrag(clientX, clientY, pointerId, sourceEvent) {
+      if (!_globe || !_isActive || _manualMultiTouch) return;
+      const pov = _globe.pointOfView();
+      _manualDragState = {
+        pointerId: pointerId,
+        startX: clientX,
+        startY: clientY,
+        startLat: Number(pov.lat) || 0,
+        startLng: Number(pov.lng) || 0,
+        altitude: clampAltitude(Number(pov.altitude) || CAMERA_LIMITS.defaultPov.altitude),
+        active: false
+      };
+      try {
+        if (sourceEvent && sourceEvent.target && sourceEvent.target.setPointerCapture && pointerId != null) {
+          sourceEvent.target.setPointerCapture(pointerId);
+        }
+      } catch (e) { }
+    }
+
+    function updateManualDrag(clientX, clientY, pointerId, sourceEvent) {
+      if (!_globe || !_manualDragState || !_isActive || _manualMultiTouch) return;
+      if (_manualDragState.pointerId != null && pointerId != null && _manualDragState.pointerId !== pointerId) {
+        return;
+      }
+
+      const dx = clientX - _manualDragState.startX;
+      const dy = clientY - _manualDragState.startY;
+      const distance = Math.sqrt(dx * dx + dy * dy);
+      if (distance < 4 && !_manualDragState.active) return;
+
+      _manualDragState.active = true;
+      _selectedId = null;
+      _selectedCoordinates = null;
+      const altitude = clampAltitude(_manualDragState.altitude);
+      const lng = normalizeLng(_manualDragState.startLng - dx * 0.22 * altitude);
+      const lat = clamp(_manualDragState.startLat + dy * 0.16 * altitude, -82, 82);
+
+      try {
+        if (sourceEvent && sourceEvent.cancelable) sourceEvent.preventDefault();
+        _globe.controls().autoRotate = false;
+        _globe.pointOfView({ lat: lat, lng: lng, altitude: altitude }, 0);
+      } catch (e) {
+        console.warn('[MM] manual drag failed: ' + e);
+      }
+    }
+
+    function endManualDrag(pointerId) {
+      if (!_manualDragState) return;
+      if (_manualDragState.pointerId != null && pointerId != null && _manualDragState.pointerId !== pointerId) {
+        return;
+      }
+      if (_manualDragState.active) {
+        _suppressPolygonClickUntil = Date.now() + 320;
+        console.info('[MM] manual drag end');
+      }
+      _manualDragState = null;
+    }
+
+    function bindManualDragFallback() {
+      if (_manualDragBound || !_globeElement) return;
+      _manualDragBound = true;
+
+      _globeElement.addEventListener('pointerdown', function (event) {
+        if (event.button != null && event.button !== 0) return;
+        _manualActivePointers.add(event.pointerId);
+        if (_manualActivePointers.size > 1) {
+          _manualMultiTouch = true;
+          endManualDrag(null);
+          return;
+        }
+        beginManualDrag(event.clientX, event.clientY, event.pointerId, event);
+      }, { passive: false, capture: true });
+
+      _globeElement.addEventListener('pointermove', function (event) {
+        if (_manualMultiTouch) return;
+        updateManualDrag(event.clientX, event.clientY, event.pointerId, event);
+      }, { passive: false, capture: true });
+
+      _globeElement.addEventListener('pointerup', function (event) {
+        endManualDrag(event.pointerId);
+        _manualActivePointers.delete(event.pointerId);
+        if (_manualActivePointers.size === 0) _manualMultiTouch = false;
+      }, { passive: true, capture: true });
+
+      _globeElement.addEventListener('pointercancel', function (event) {
+        endManualDrag(event.pointerId);
+        _manualActivePointers.delete(event.pointerId);
+        if (_manualActivePointers.size === 0) _manualMultiTouch = false;
+      }, { passive: true, capture: true });
+
+      if (!window.PointerEvent) {
+        _globeElement.addEventListener('touchstart', function (event) {
+          if (!event.touches || event.touches.length !== 1) {
+            _manualMultiTouch = true;
+            endManualDrag(null);
+            return;
+          }
+          _manualMultiTouch = false;
+          const touch = event.touches[0];
+          beginManualDrag(touch.clientX, touch.clientY, 0, event);
+        }, { passive: false, capture: true });
+
+        _globeElement.addEventListener('touchmove', function (event) {
+          if (!event.touches || event.touches.length !== 1 || _manualMultiTouch) return;
+          const touch = event.touches[0];
+          updateManualDrag(touch.clientX, touch.clientY, 0, event);
+        }, { passive: false, capture: true });
+
+        _globeElement.addEventListener('touchend', function () {
+          endManualDrag(0);
+          _manualMultiTouch = false;
+        }, { passive: true, capture: true });
+
+        _globeElement.addEventListener('touchcancel', function () {
+          endManualDrag(0);
+          _manualMultiTouch = false;
+        }, { passive: true, capture: true });
+      }
+
+      console.info('[MM] manual drag fallback bound');
+    }
+
+    window.MM = {
+      setBridgeSession: function (session) {
+        if (typeof session === 'string' && /^[A-Za-z0-9_-]{32,128}$/.test(session)) {
+          _bridgeSession = session;
+          return true;
+        }
+        _bridgeSession = null;
+        return false;
+      },
+      getViewState: function () {
+        if (!_globe) return null;
+        try {
+          const pov = _globe.pointOfView();
+          return {
+            lat: Number(pov.lat) || 0,
+            lng: normalizeLng(Number(pov.lng) || 0),
+            altitude: clampAltitude(Number(pov.altitude) || CAMERA_LIMITS.defaultPov.altitude)
+          };
+        } catch (e) {
+          console.warn('[MM] getViewState failed: ' + e);
+          return null;
+        }
+      },
+      restoreViewState: function (viewState) {
+        if (!_globe || !viewState) return false;
+        const lat = clamp(Number(viewState.lat) || 0, -82, 82);
+        const lng = normalizeLng(Number(viewState.lng) || 0);
+        const altitude = clampAltitude(
+          Number(viewState.altitude) || CAMERA_LIMITS.defaultPov.altitude
+        );
+        try {
+          _globe.pointOfView({ lat: lat, lng: lng, altitude: altitude }, 0);
+          enforceOrbitDistance();
+          return true;
+        } catch (e) {
+          console.warn('[MM] restoreViewState failed: ' + e);
+          return false;
+        }
+      },
+      focusCoordinates: function (coordinates) {
+        if (!_globe || !coordinates) return false;
+        const lat = clamp(Number(coordinates.lat) || 0, -82, 82);
+        const lng = normalizeLng(Number(coordinates.lng) || 0);
+        try {
+          _globe.pointOfView(
+            { lat: lat, lng: lng, altitude: CAMERA_LIMITS.selectedAltitude },
+            _cameraFocusDurationMs
+          );
+          _globe.controls().autoRotate = false;
+          setFrameRateMode('interactive');
+          setTimeout(() => {
+            if (_isActive && _selectedId === iso2) setFrameRateMode('idle');
+          }, Math.max(120, _cameraFocusDurationMs + 80));
+          return true;
+        } catch (e) {
+          console.warn('[MM] focusCoordinates failed: ' + e);
+          return false;
+        }
+      },
+      // Selection can originate from the native accessible country browser as
+      // well as a direct polygon tap.  Keep both paths on the exact same
+      // visual contract: status-colored cap, raised country geometry and a
+      // focused camera.  This intentionally does not emit a bridge event;
+      // Flutter already owns the selection that asked for this update.
+      selectCountry: function (selection) {
+        if (!_globe || !selection) return false;
+        const iso2 = String(selection.iso2 || '').trim().toUpperCase();
+        if (!iso2) return false;
+        const lat = clamp(Number(selection.lat) || 0, -82, 82);
+        const lng = normalizeLng(Number(selection.lng) || 0);
+        try {
+          _selectedId = iso2;
+          _selectedCoordinates = { lat: lat, lng: lng };
+          _globe
+            .polygonAltitude(f => getIso2(f) === iso2 ? 0.04 : 0.006)
+            .polygonCapColor(f => getColor(f))
+            .polygonStrokeColor(f => getBorderColor(f));
+          _globe.pointOfView(
+            { lat: lat, lng: lng, altitude: CAMERA_LIMITS.selectedAltitude },
+            _cameraFocusDurationMs
+          );
+          _globe.controls().autoRotate = false;
+          return true;
+        } catch (e) {
+          console.warn('[MM] selectCountry failed: ' + e);
+          return false;
+        }
+      },
+      getCountryTransitionAnchor: function () {
+        if (!_globe || !_selectedCoordinates || !_globe.getScreenCoords) {
+          return { x: 0.5, y: 0.5 };
+        }
+        try {
+          const point = _globe.getScreenCoords(
+            _selectedCoordinates.lat,
+            _selectedCoordinates.lng,
+            0.04
+          );
+          const rect = _globeElement.getBoundingClientRect();
+          if (!point || rect.width <= 0 || rect.height <= 0) {
+            return { x: 0.5, y: 0.5 };
+          }
+          return {
+            x: clamp(Number(point.x) / rect.width, 0.12, 0.88),
+            y: clamp(Number(point.y) / rect.height, 0.12, 0.88)
+          };
+        } catch (error) {
+          return { x: 0.5, y: 0.5 };
+        }
+      },
+      setMotionPreferences: function (preferences) {
+        const next = preferences || {};
+        _reduceMotion = !!next.reduceMotion;
+        _allowAutoRotate = next.autoRotate !== false;
+        const requestedStaggerLimit = Number(next.maxStaggeredItems);
+        _maxStaggeredItems = Number.isFinite(requestedStaggerLimit)
+          ? Math.max(0, Math.min(5, Math.floor(requestedStaggerLimit)))
+          : 3;
+        const rootStyle = document.documentElement.style;
+        const setMotionTime = function (property, value, fallback) {
+          const milliseconds = Number(value);
+          const resolvedMilliseconds = Math.max(
+            0,
+            Number.isFinite(milliseconds) ? milliseconds : fallback
+          );
+          rootStyle.setProperty(
+            property,
+            resolvedMilliseconds + 'ms'
+          );
+          return resolvedMilliseconds;
+        };
+        setMotionTime('--motion-effects-standard', next.effectsStandardMs, 180);
+        setMotionTime('--motion-effects-expressive', next.effectsExpressiveMs, 240);
+        _spatialStandardDurationMs = setMotionTime(
+          '--motion-spatial-standard',
+          next.spatialStandardMs,
+          240
+        );
+        setMotionTime('--motion-spatial-expressive', next.spatialExpressiveMs, 320);
+        setMotionTime('--motion-stagger-step', next.staggerStepMs, 25);
+        _cameraFocusDurationMs = Number.isFinite(Number(next.cameraDurationMs))
+          ? Math.max(0, Number(next.cameraDurationMs))
+          : (_reduceMotion ? 0 : 420);
+        _polygonTransitionDurationMs = Number.isFinite(Number(next.polygonDurationMs))
+          ? Math.max(0, Number(next.polygonDurationMs))
+          : (_reduceMotion ? 0 : 200);
+        document.documentElement.classList.toggle('reduce-motion', _reduceMotion);
+        document.body.classList.toggle('reduce-motion', _reduceMotion);
+        if (_globe) {
+          _globe.polygonsTransitionDuration(_polygonTransitionDurationMs);
+          _globe.controls().autoRotate =
+            _isActive && !_selectedId && _allowAutoRotate && !_reduceMotion;
+          if (_reduceMotion) _globe.controls().autoRotate = false;
+        }
+        applyActiveState();
+      },
+      loadGeoJsonFromUrl: async function (url) {
+        const response = await fetch(url, { cache: 'no-store' });
+        // WKWebView returns status 0 for successful bundled file reads.
+        // HTTP responses still require a successful status; JSON parsing below
+        // rejects unreadable or invalid local files.
+        const isLocalFile = new URL(url, document.baseURI).protocol === 'file:';
+        if (!response.ok && !(isLocalFile && response.status === 0)) {
+          throw new Error('geojson_http_' + response.status);
+        }
+        const geoJsonData = await response.json();
+        this.setGeoJson(geoJsonData);
+        return (geoJsonData.features && geoJsonData.features.length) || 0;
+      },
+      loadBoundaryGeoJsonFromUrl: async function (url) {
+        const response = await fetch(url, { cache: 'no-store' });
+        const isLocalFile = new URL(url, document.baseURI).protocol === 'file:';
+        if (!response.ok && !(isLocalFile && response.status === 0)) {
+          throw new Error('boundary_geojson_http_' + response.status);
+        }
+        const boundaryData = await response.json();
+        this.setBoundaryGeoJson(boundaryData);
+        return (boundaryData.features && boundaryData.features.length) || 0;
+      },
+      setBoundaryGeoJson: function (boundaryData) {
+        _pendingBoundaryGeoJson = boundaryData;
+        _boundaryPaths = ((boundaryData && boundaryData.features) || [])
+          .filter(feature => feature && feature.geometry && feature.geometry.type === 'LineString')
+          .map(feature => ({
+            points: (feature.geometry.coordinates || []).map(coordinate => ({
+              lat: Number(coordinate[1]) || 0,
+              lng: Number(coordinate[0]) || 0
+            }))
+          }))
+          .filter(path => path.points.length > 1);
+        if (_globe) {
+          _globe.pathsData(_boundaryPaths);
+        }
+      },
+      setGeoJson: function (geoJsonData) {
+        if (typeof Globe !== 'function') {
+          console.warn('[MM] Globe constructor unavailable, queueing geojson');
+          _pendingGeoJson = geoJsonData;
+          return;
+        }
+        console.info('[MM] setGeoJson features=' + ((geoJsonData && geoJsonData.features && geoJsonData.features.length) || 0));
+        const tinyTerritories = new Set(['-99', 'BMU', 'ATA', 'ATF', 'FLK']);
+        geoJsonData.features.forEach(f => {
+          f.__id3 = f.id || '';
+          f.__name = (f.properties && f.properties.name) || '';
+          f.__isTiny = tinyTerritories.has(f.__id3);
+        });
+        const visible = geoJsonData.features.filter(f => !f.__isTiny);
+
+        const initialTheme = GLOBE_THEMES[_theme] || GLOBE_THEMES.day;
+        _globe = Globe({
+          animateIn: false,
+          waitForGlobeReady: true,
+          rendererConfig: {
+            alpha: false,
+            antialias: true,
+            powerPreference: 'high-performance'
+          }
+        })
+          .globeImageUrl(initialTheme.globe)
+          .bumpImageUrl(initialTheme.bump)
+          .backgroundImageUrl(initialTheme.background)
+          .showAtmosphere(true)
+          .atmosphereColor(initialTheme.atmosphereColor)
+          .atmosphereAltitude(initialTheme.atmosphereAltitude)
+          .polygonsData(visible)
+          .polygonAltitude(d => getIso2(d) === _selectedId ? 0.04 : 0.006)
+          .polygonCapColor(d => getColor(d))
+          .polygonSideColor(() => _theme === 'night' ? 'rgba(20,20,40,0.25)' : 'rgba(80,62,40,0.18)')
+          .polygonStrokeColor(d => getBorderColor(d))
+          .pathsData(_boundaryPaths)
+          .pathPoints(path => path.points)
+          .pathPointLat(point => point.lat)
+          .pathPointLng(point => point.lng)
+          .pathColor(() => getWorldBorderColor())
+          .pathStroke(0.12)
+          .pathResolution(1.5)
+          .pathTransitionDuration(0)
+          // Keep the globe cinematic. Detailed country information lives in the bottom sheet.
+          .polygonLabel(() => '')
+          .onPolygonClick((d, event, coords) => {
+            if (!_isActive) return;
+            if (Date.now() < _suppressPolygonClickUntil) return;
+            const iso2 = getIso2(d);
+            const name = getName(d);
+            if (!iso2) return;
+            _selectedId = iso2;
+            _selectedCoordinates = { lat: coords.lat, lng: coords.lng };
+            _globe
+              .polygonAltitude(f => getIso2(f) === iso2 ? 0.04 : 0.006)
+              .polygonCapColor(f => getColor(f))
+              .polygonStrokeColor(f => getBorderColor(f));
+            _globe.pointOfView({ lat: coords.lat, lng: coords.lng, altitude: CAMERA_LIMITS.selectedAltitude }, _cameraFocusDurationMs);
+            updateWorldBorderVisibility(true);
+            _globe.controls().autoRotate = false;
+            setFrameRateMode('interactive');
+            setTimeout(() => {
+              if (_isActive && _selectedId === iso2) setFrameRateMode('idle');
+            }, Math.max(120, _cameraFocusDurationMs + 80));
+            emitBridge('onCountrySelect', { iso2: String(iso2 || '').toUpperCase() });
+          })
+          .polygonsTransitionDuration(_polygonTransitionDurationMs)
+          (_globeElement);
+
+        window.MM._globe = _globe;
+
+        try {
+          applyWebGlCapabilityClamp(_globe.renderer());
+        } catch (e) {
+          console.warn('[MM] WebGL capability clamp unavailable: ' + e);
+        }
+
+        _globe.controls().autoRotate = _allowAutoRotate && !_reduceMotion;
+        _globe.controls().autoRotateSpeed = 0.22;
+        _globe.controls().enableDamping = true;
+        _globe.controls().addEventListener('start', function () {
+          if (_isActive) setFrameRateMode('interactive');
+        });
+        _globe.controls().addEventListener('end', function () {
+          if (!_isActive) return;
+          const autoRotate = !_selectedId && _allowAutoRotate && !_reduceMotion;
+          setFrameRateMode(autoRotate ? 'autoRotate' : 'idle');
+        });
+        applyCameraConstraints();
+        try {
+          _globe.pointOfView(CAMERA_LIMITS.defaultPov, 0);
+        } catch (e) {
+          console.warn('[MM] default pointOfView failed: ' + e);
+        }
+        applyTheme();
+        applyCameraConstraints();
+        _lastAppliedSize = null;
+        syncGlobeSize('init');
+        applyActiveState();
+
+        try {
+          const renderer = _globe.renderer();
+          const theme = GLOBE_THEMES[_theme] || GLOBE_THEMES.day;
+          renderer.setClearColor(theme.clearColor, 1);
+          renderer.domElement.style.touchAction = 'none';
+          if (typeof renderer.compile === 'function') {
+            renderer.compile(_globe.scene(), _globe.camera());
+          }
+          console.info('[MM] setGeoJson renderer ready');
+          requestAnimationFrame(function () {
+            requestAnimationFrame(function () {
+              try {
+                renderer.render(_globe.scene(), _globe.camera());
+              } catch (e) { }
+              emitBridge('onGlobeFirstFrame', { viewportRevision: _viewportRevision });
+            });
+          });
+        } catch (e) {
+          console.error('[MM] renderer init failed: ' + e);
+        }
+      },
+      setStatuses: function (statuses) {
+        _statuses = statuses;
+        console.info('[MM] setStatuses count=' + Object.keys(_statuses).length);
+        refreshColors();
+      },
+      setCountryNames: function (countryNames) {
+        _countryNames = countryNames || {};
+        console.info('[MM] setCountryNames count=' + Object.keys(_countryNames).length);
+      },
+      setViewportSize: function (width, height, revision) {
+        const nextRevision = Number(revision);
+        if (!Number.isSafeInteger(nextRevision) || nextRevision <= 0) return false;
+        if (nextRevision < _viewportRevision) {
+          console.info('[MM] stale viewport revision ' + nextRevision + ' ignored');
+          return false;
+        }
+        _viewportRevision = nextRevision;
+        _forcedViewportSize = {
+          width: Number(width) || 0,
+          height: Number(height) || 0
+        };
+        console.info('[MM] viewport size ' + _forcedViewportSize.width + 'x' + _forcedViewportSize.height + ' revision=' + _viewportRevision);
+        syncGlobeSize('flutter');
+        return true;
+      },
+      setActive: function (isActive) {
+        _isActive = !!isActive;
+        document.body.classList.toggle('atlas-active', _isActive);
+        if (_isActive && !_hasPlayedAtlasEntrance) {
+          _hasPlayedAtlasEntrance = true;
+          document.body.classList.add('atlas-first-entrance');
+          const entranceOwner = document.getElementById('stats-row');
+          if (entranceOwner) {
+            entranceOwner.addEventListener('animationend', function () {
+              document.body.classList.remove('atlas-first-entrance');
+            }, { once: true });
+          }
+        }
+        console.info('[MM] setActive=' + _isActive);
+        applyActiveState();
+      },
+      setRenderPixelRatio: function (value) {
+        if (_globe) return false;
+        const requested = Number(value);
+        if (!ATLAS_RENDER_PIXEL_RATIOS.includes(requested)) {
+          _atlasRenderPixelRatio = 1.50;
+          return false;
+        }
+        _atlasRenderPixelRatio = requested;
+        return true;
+      },
+      setDiagnosticsEnabled: function (enabled) {
+        if (_globe) return false;
+        _atlasDiagnosticsEnabled = !!enabled;
+        return true;
+      },
+      beginFlutterDrag: function (clientX, clientY) {
+        beginManualDrag(Number(clientX) || 0, Number(clientY) || 0, 'flutter', null);
+      },
+      dragFromFlutter: function (deltaX, deltaY) {
+        if (!_manualDragState) return;
+        updateManualDrag(
+          _manualDragState.startX + (Number(deltaX) || 0),
+          _manualDragState.startY + (Number(deltaY) || 0),
+          'flutter',
+          null
+        );
+      },
+      endFlutterDrag: function () {
+        endManualDrag('flutter');
+      },
+      setTheme: function (theme) {
+        _theme = theme === 'night' ? 'night' : 'day';
+        console.info('[MM] setTheme=' + _theme);
+        applyDocumentThemeClass();
+        applyTheme();
+      },
+      getRuntimeState: function () {
+        const rect = _globeElement ? _globeElement.getBoundingClientRect() : null;
+        const canvas = _globeElement ? _globeElement.querySelector('canvas') : null;
+        return {
+          runtimeReady: typeof Globe === 'function',
+          globeReady: !!_globe,
+          active: _isActive,
+          theme: _theme,
+          viewportRevision: _viewportRevision,
+          forcedWidth: _forcedViewportSize ? _forcedViewportSize.width : 0,
+          forcedHeight: _forcedViewportSize ? _forcedViewportSize.height : 0,
+          globeWidth: rect ? Math.round(rect.width) : 0,
+          globeHeight: rect ? Math.round(rect.height) : 0,
+          canvasWidth: canvas ? canvas.width : 0,
+          canvasHeight: canvas ? canvas.height : 0,
+          canvasCssWidth: canvas ? canvas.style.width : '',
+          canvasCssHeight: canvas ? canvas.style.height : '',
+          quality: this.getPerformanceSnapshot()
+        };
+      },
+      getPerformanceSnapshot: function () {
+        const quality = _performanceMonitor.snapshot();
+        try {
+          const renderer = _globe && _globe.renderer ? _globe.renderer() : null;
+          const info = renderer && renderer.info ? renderer.info : null;
+          const canvas = renderer && renderer.domElement ? renderer.domElement : null;
+          quality.drawingBufferWidth = canvas ? canvas.width : 0;
+          quality.drawingBufferHeight = canvas ? canvas.height : 0;
+          quality.renderCalls = info && info.render ? info.render.calls : 0;
+          quality.triangles = info && info.render ? info.render.triangles : 0;
+          quality.geometries = info && info.memory ? info.memory.geometries : 0;
+          quality.textures = info && info.memory ? info.memory.textures : 0;
+        } catch (e) {
+          quality.instrumentationError = String(e);
+        }
+        return quality;
+      },
+      getRenderProbe: function () {
+        const canvas = _globeElement ? _globeElement.querySelector('canvas') : null;
+        const result = {
+          hasCanvas: !!canvas,
+          width: canvas ? canvas.width : 0,
+          height: canvas ? canvas.height : 0,
+          renderedFrame: false,
+          preserveDrawingBuffer: null,
+          alphaSamples: 0,
+          minColor: 999,
+          maxColor: 0,
+          samples: [],
+          error: ''
+        };
+        if (!canvas) return result;
+
+        try {
+          const renderer = _globe && _globe.renderer ? _globe.renderer() : null;
+          if (renderer) {
+            renderer.render(_globe.scene(), _globe.camera());
+            result.renderedFrame = true;
+          }
+          const gl = renderer && renderer.getContext
+            ? renderer.getContext()
+            : (canvas.getContext('webgl2') || canvas.getContext('webgl'));
+          if (!gl) {
+            result.error = 'no webgl context';
+            return result;
+          }
+          const attrs = gl.getContextAttributes ? gl.getContextAttributes() : null;
+          result.preserveDrawingBuffer = attrs ? !!attrs.preserveDrawingBuffer : null;
+          if (gl.finish) gl.finish();
+
+          const width = canvas.width;
+          const height = canvas.height;
+          const coords = [
+            [Math.floor(width / 2), Math.floor(height / 2)],
+            [Math.floor(width / 4), Math.floor(height / 2)],
+            [Math.floor(width * 3 / 4), Math.floor(height / 2)],
+            [Math.floor(width / 2), Math.floor(height / 4)],
+            [Math.floor(width / 2), Math.floor(height * 3 / 4)],
+            [Math.floor(width / 3), Math.floor(height / 3)],
+            [Math.floor(width * 2 / 3), Math.floor(height * 2 / 3)]
+          ];
+
+          for (const coord of coords) {
+            const pixel = new Uint8Array(4);
+            gl.readPixels(coord[0], coord[1], 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, pixel);
+            const color = pixel[0] + pixel[1] + pixel[2];
+            result.minColor = Math.min(result.minColor, color);
+            result.maxColor = Math.max(result.maxColor, color);
+            if (pixel[3] > 0) result.alphaSamples += 1;
+            result.samples.push([pixel[0], pixel[1], pixel[2], pixel[3]]);
+          }
+        } catch (e) {
+          result.error = String(e);
+        }
+
+        return result;
+      },
+      setStats: function (stats) {
+        _statsItems = Array.isArray(stats) ? stats : [];
+        renderStats();
+      },
+
+      setLegend: function (items) {
+        _legendItems = Array.isArray(items) ? items : [];
+        renderLegend();
+      },
+
+      showCountryCard: function (data) {
+        _activeCardData = data || {};
+        renderCountryCard();
+        const card = document.getElementById('country-card');
+        if (!card) return;
+        document.body.classList.add('country-card-open');
+        document.documentElement.classList.add('country-card-open');
+        card.style.display = 'block';
+        requestAnimationFrame(function () {
+          card.classList.add('visible');
+        });
+      },
+
+      hideCountryCard: function () {
+        var card = document.getElementById('country-card');
+        if (!card) return;
+        card.classList.remove('visible');
+        document.body.classList.remove('country-card-open');
+        document.documentElement.classList.remove('country-card-open');
+        setTimeout(function () {
+          if (!card.classList.contains('visible')) {
+            card.style.display = 'none';
+            _activeCardData = null;
+            applyStatusCssVariables('default');
+          }
+        }, _spatialStandardDurationMs);
+      },
+
+      setTopPadding: function (px) {
+        document.documentElement.style.setProperty('--safe-top', (Number(px) || 0) + 'px');
+      },
+
+      setBottomPadding: function (px) {
+        document.documentElement.style.setProperty('--safe-bottom', (Number(px) || 0) + 'px');
+      }
+    };
+
+    // Close button handler
+    document.getElementById('card-close-btn').addEventListener('click', function () {
+      window.MM.hideCountryCard();
+      emitBridge('onCountryCardClose', {});
+    });
+
+    window.clearSelection = function () {
+      _selectedId = null;
+      _selectedCoordinates = null;
+      window.MM.hideCountryCard();
+      if (!_globe) return;
+      _globe
+        .polygonAltitude(0.006)
+        .polygonCapColor(d => getColor(d))
+        .polygonStrokeColor(d => getBorderColor(d));
+      _globe.controls().autoRotate = _isActive && _allowAutoRotate && !_reduceMotion;
+      setFrameRateMode(_globe.controls().autoRotate ? 'autoRotate' : 'idle');
+    };
+    window.setCountryStatuses = function (s) { window.MM.setStatuses(s); };
+
+    window.addEventListener('resize', () => {
+      if (!_forcedViewportSize) syncGlobeSize('window-fallback');
+    });
+
+    (async function initRuntime() {
+      try {
+        await loadScript('./vendor/globe.gl.min.js');
+        console.info('[MM] runtime ready');
+
+        if (_pendingGeoJson) {
+          const queuedGeoJson = _pendingGeoJson;
+          _pendingGeoJson = null;
+          console.info('[MM] replay queued geojson');
+          window.MM.setGeoJson(queuedGeoJson);
+        }
+      } catch (error) {
+        console.error('[MM] runtime init failed: ' + error);
+      }
+    })();
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,54 @@
+{
+  "format": "memory-map-fsq-candidate-admission-v1",
+  "policy": "category_first_destination_bounded",
+  "forbidden": [
+    "bulk_ingest_of_review_categories",
+    "limit_offset_pagination",
+    "unbounded_countrywide_foursquare_place_mirror",
+    "full_column_projection_before_candidate_admission"
+  ],
+  "initial_projection_columns": [
+    "fsq_place_id",
+    "fsq_category_ids",
+    "latitude",
+    "longitude",
+    "country"
+  ],
+  "filter_only_columns": [
+    "date_closed"
+  ],
+  "preconditions": [
+    "frozen_foursquare_snapshot_manifest",
+    "approved_destination_polygon",
+    "frozen_category_policy_audit"
+  ],
+  "hard_include_rule": "country=TR AND point_in_destination_polygon AND date_closed IS NULL AND intersects_hard_include_category_ids",
+  "conditional_include_rule": "country=TR AND point_in_destination_polygon AND date_closed IS NULL AND intersects_conditional_include_category_ids AND has_rescue_evidence",
+  "rescue_evidence": [
+    "osm_tourism_historic_heritage_or_significant_natural",
+    "wikidata_entity",
+    "wikipedia_sitelink",
+    "wikivoyage_mention",
+    "independent_multi_source_match",
+    "mandatory_tourism_benchmark"
+  ],
+  "after_admission_columns": [
+    "name",
+    "locality",
+    "region",
+    "date_closed",
+    "date_refreshed",
+    "website"
+  ],
+  "required_report_metrics": [
+    "remote_bytes_read",
+    "raw_tr_rows",
+    "category_filtered_rows",
+    "rescued_rows",
+    "rejected_rows",
+    "rows_per_destination",
+    "rejection_reason_counts",
+    "rows_per_category"
+  ],
+  "ordering": "snapshot_id, source_file_path, fsq_place_id"
+}

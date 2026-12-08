@@ -1,0 +1,36 @@
+{
+  "format": "memory-map-destination-execution-contract-v1",
+  "model": "seed_first_bounded_enrichment",
+  "destination_wall_clock_budget_seconds": 1200,
+  "fsq": {
+    "direct_destination_discovery": "forbidden",
+    "iceberg_destination_scan": "forbidden",
+    "allowed_use": "enrichment_only_for_preselected_destination_candidates",
+    "max_enrichment_candidates": 150,
+    "max_enrichment_wall_clock_seconds": 120,
+    "quota_or_network_failure": "record_unavailable_and_continue_without_negative_inference"
+  },
+  "candidate_budgets": {
+    "raw_seed_max": 600,
+    "enrichment_shortlist_max": 150,
+    "published_poi_max": 150,
+    "published_poi_min": 10,
+    "low_quality_padding": "forbidden"
+  },
+  "phases": [
+    "approved_geometry",
+    "local_osm_and_wikidata_seed_collection",
+    "bounded_independent_source_enrichment",
+    "deterministic_preselection",
+    "optional_fsq_enrichment_of_preselected_only",
+    "score_dedupe_qa"
+  ],
+  "fail_closed": [
+    "unapproved_geometry",
+    "wall_clock_budget_exceeded",
+    "raw_seed_budget_exceeded_without_deterministic_preselection",
+    "fsq_only_candidate_admission",
+    "automatic_name_or_qid_merge",
+    "final_release_without_qa"
+  ]
+}

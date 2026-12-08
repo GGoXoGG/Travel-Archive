@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a problem you can reproduce in Travel Archive
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: App version, device, and operating system
+      placeholder: Travel Archive version, Android or iOS version, device model
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Use sample data where possible. Remove personal addresses, photos, and archive details.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true

@@ -1,0 +1,34 @@
+{
+  "contractId": "openfreemap-openmaptiles-v1",
+  "schemaVersion": 1,
+  "capturedAtUtc": "2026-08-28T00:00:00Z",
+  "upstream": {
+    "light": "https://tiles.openfreemap.org/styles/liberty",
+    "dark": "https://tiles.openfreemap.org/styles/dark"
+  },
+  "artifacts": {
+    "light": {
+      "asset": "assets/map_styles/memorymap_openfreemap_liberty_v1.json",
+      "sha256": "cb5938a0fa258097dc36dbbce401b09f7c8c694fd60e24fbbfda15a78194bb15",
+      "requiredLayerIds": [
+        "building-3d",
+        "poi_r20",
+        "poi_r7",
+        "poi_r1",
+        "poi_transit",
+        "highway-name-path",
+        "label_other"
+      ]
+    },
+    "dark": {
+      "asset": "assets/map_styles/memorymap_openfreemap_dark_v1.json",
+      "sha256": "72e31c2853a05a994c575328879fd558788a229278bd04e0faa4ac52bd659410",
+      "requiredLayerIds": [
+        "highway_name_other",
+        "highway_name_motorway",
+        "place_city",
+        "place_country_major"
+      ]
+    }
+  }
+}

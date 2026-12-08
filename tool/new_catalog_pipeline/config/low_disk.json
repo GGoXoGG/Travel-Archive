@@ -1,0 +1,15 @@
+{
+  "version": "low-disk-v1",
+  "workspace": {
+    "hard_limit_gb": 10,
+    "stop_if_free_below_gb": 1,
+    "single_partition_target_gb": 6,
+    "duckdb_temp_max_gb": 4,
+    "outputs_and_reports_reserve_gb": 1
+  },
+  "processing": {
+    "max_concurrent_partitions": 1,
+    "cleanup_after_verified_stage": true,
+    "delete_unverified_input": false
+  }
+}

@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Use a câmera para adicionar fotos às suas memórias.";
+"NSLocationWhenInUseUsageDescription" = "Use sua localização para colocar memórias no mapa e encontrar lugares próximos.";
+"NSPhotoLibraryUsageDescription" = "Escolha as fotos para adicionar às suas memórias. As fotos selecionadas são processadas neste dispositivo.";
+"NSPhotoLibraryAddUsageDescription" = "Salve na fototeca as imagens exportadas do Travel Archive.";

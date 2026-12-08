@@ -1,0 +1,58 @@
+{
+  "package_contract_version": 3,
+  "schema_revision": "memory-map-geodb-vnext-final-v3",
+  "catalog_revision": "<build-generated>",
+  "build_id": "<build-generated>",
+  "supported_locales": [
+    "tr",
+    "en",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "ru",
+    "ja",
+    "zh",
+    "ko",
+    "pt"
+  ],
+  "required_seed": {
+    "android_delivery": "fast-follow",
+    "asset_pack": "geo_seed",
+    "files": [
+      "geo_core.db",
+      "geo_locale_en.db"
+    ]
+  },
+  "optional_locale_asset_packs": {
+    "tr": "geo_locale_tr",
+    "de": "geo_locale_de",
+    "fr": "geo_locale_fr",
+    "es": "geo_locale_es",
+    "it": "geo_locale_it",
+    "ru": "geo_locale_ru",
+    "ja": "geo_locale_ja",
+    "zh": "geo_locale_zh",
+    "ko": "geo_locale_ko",
+    "pt": "geo_locale_pt"
+  },
+  "coverage_gates": {
+    "countries_per_locale": "100%",
+    "destinations_per_locale": "~3700/3700 exact final count",
+    "admin_regions_per_locale": "100% of user-visible regions",
+    "english_poi_baseline": "100%",
+    "other_poi_locales": "best-effort; report only",
+    "commons_hints_per_poi": "0..5"
+  },
+  "cache_policy": {
+    "positive_text_ttl_days": 30,
+    "negative_retry_hours": 24,
+    "text_budget_mib": 16,
+    "commons_metadata_ttl_days": 30,
+    "image_ttl_days": 30,
+    "image_budget_mib": 64,
+    "image_width_px": 960,
+    "fullscreen_uses_same_cached_image": true
+  },
+  "catalog_update": "Play Store app update; immutable new revision; no in-place reference SQL patch"
+}

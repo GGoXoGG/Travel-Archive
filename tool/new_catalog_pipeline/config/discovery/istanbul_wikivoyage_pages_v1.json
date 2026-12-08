@@ -1,0 +1,21 @@
+{
+  "format": "memory-map-wikivoyage-destination-pages-v1",
+  "destination_id": "dst:tr:istanbul",
+  "language": "en",
+  "pages": [
+    "Istanbul/Historical Peninsula",
+    "Istanbul/Galata",
+    "Istanbul/European Bosphorus",
+    "Istanbul/Golden Horn",
+    "Istanbul/New City",
+    "Istanbul/Western Suburbs",
+    "Istanbul/Asian Bosphorus",
+    "Istanbul/Kadıköy",
+    "Istanbul/Princes' Islands",
+    "Istanbul/Eastern Suburbs",
+    "Istanbul/Sile",
+    "Istanbul/Rural"
+  ],
+  "accepted_listing_templates": ["see", "do"],
+  "exclusions": ["sleep", "eat", "drink", "buy", "listing", "mapshape"]
+}

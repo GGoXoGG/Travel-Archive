@@ -1,0 +1,22 @@
+{
+  "format": "memory-map-editorial-geometry-decision-v1",
+  "destination_id": "dst:tr:istanbul",
+  "canonical_entity_key": "editorial_area:fener_balat_historic_area",
+  "status": "blocked_requires_reviewer_approved_editorial_multipolygon",
+  "identity_anchors": {
+    "fener": {"wikidata_qid": "Q985842", "coordinate": [28.951944444444, 41.028888888889]},
+    "balat": {"wikidata_qid": "Q48796", "official_ibb_layer": "İstanbul_Mahalle_Sınırları/FeatureServer/0", "official_ibb_feature_id": 54, "osm_relation_id": 2463371}
+  },
+  "validated_negative_results": [
+    {
+      "source": "OpenStreetMap exact Q48796 relation 2463371",
+      "result": "Fener Q985842 coordinate is outside the Balat MultiPolygon by approximately 67 m; cannot substitute Balat geometry for Fener–Balat."
+    },
+    {
+      "source": "İBB İstanbul Mahalle Sınırları FeatureServer, BALAT / FATİH, feature 54",
+      "result": "Fener Q985842 coordinate is outside the official Balat polygon by approximately 78 m; cannot substitute the official Balat boundary for Fener–Balat."
+    }
+  ],
+  "allowed_next_step": "Create and review an explicitly editorial Fener–Balat MultiPolygon from documented source boundary evidence. Do not derive it from proximity, a Balat-only polygon, or a generic buffer around Fener.",
+  "forbidden_next_steps": ["buffer around Fener point", "Balat-only substitution", "nearest OSM geometry", "name-only geometry match"]
+}

@@ -1,0 +1,15 @@
+name: Feature request
+description: Describe a workflow you would like to improve
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would help?
+    validations:
+      required: true

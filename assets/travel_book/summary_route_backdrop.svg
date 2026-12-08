@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="520" viewBox="0 0 2400 520">
+  <defs>
+    <linearGradient id="paperVeil" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#F8F4EE" stop-opacity="0.18"/>
+      <stop offset="0.5" stop-color="#F8F4EE" stop-opacity="0"/>
+      <stop offset="1" stop-color="#F8F4EE" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <g fill="#B1A08F" fill-opacity="0.085" stroke="#80685E" stroke-opacity="0.055" stroke-width="2" stroke-linejoin="round">
+    <path d="M-120 160 Q20 70 160 72 Q310 76 410 105 Q520 150 545 220 Q440 305 350 310 Q190 320 70 285 Q-40 240 -120 160Z"/>
+    <path d="M735 120 Q900 52 1030 60 Q1190 72 1330 130 Q1360 210 1300 260 Q1170 318 1000 315 Q820 300 720 235 Q700 165 735 120Z"/>
+    <path d="M1475 145 Q1640 80 1785 86 Q2060 88 2260 130 Q2440 175 2510 245 Q2350 326 2110 340 Q1830 348 1630 285 Q1505 245 1475 145Z"/>
+    <path d="M480 360 Q655 300 820 310 Q990 320 1100 370 Q1080 455 1010 475 Q795 502 590 485 Q495 455 480 360Z"/>
+    <path d="M1310 360 Q1480 300 1650 310 Q1820 324 1930 375 Q1910 455 1830 480 Q1615 498 1410 475 Q1320 445 1310 360Z"/>
+  </g>
+  <g stroke="#968274" stroke-opacity="0.035" stroke-width="2" fill="none">
+    <path d="M0 118 C560 96 1140 148 2400 96"/>
+    <path d="M0 255 C700 236 1360 287 2400 232"/>
+    <path d="M0 392 C640 370 1260 420 2400 374"/>
+  </g>
+  <rect width="2400" height="520" fill="url(#paperVeil)"/>
+</svg>

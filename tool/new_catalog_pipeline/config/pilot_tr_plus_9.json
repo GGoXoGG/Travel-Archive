@@ -1,0 +1,66 @@
+{
+  "pilot_id": "tr-plus-9-v1",
+  "status": "challenge_scope_proposed_before_data_acquisition",
+  "country_seed": {
+    "country_id": "TR",
+    "english_name": "Türkiye",
+    "purpose": "country-wide acquisition and Destination-selection calibration"
+  },
+  "challenge_destinations": [
+    {
+      "candidate_key": "tr:istanbul",
+      "display_name": "İstanbul",
+      "country_id": "TR",
+      "challenge_reasons": ["dense multi-provider dedupe", "transcontinental metropolitan scope", "Turkish localization"]
+    },
+    {
+      "candidate_key": "tr:cappadocia",
+      "display_name": "Cappadocia",
+      "country_id": "TR",
+      "challenge_reasons": ["non-city tourism region", "multi-settlement membership", "editorial coverage polygon"]
+    },
+    {
+      "candidate_key": "jp:tokyo",
+      "display_name": "Tokyo",
+      "country_id": "JP",
+      "challenge_reasons": ["CJK two-character search", "dense POI candidate set", "metro versus Destination scope"]
+    },
+    {
+      "candidate_key": "hk:hong-kong",
+      "display_name": "Hong Kong",
+      "country_id": "HK",
+      "challenge_reasons": ["special-administrative territory policy", "CJK localization", "islands and dense urban geometry"]
+    },
+    {
+      "candidate_key": "us:new-york-city",
+      "display_name": "New York City",
+      "country_id": "US",
+      "challenge_reasons": ["large metropolitan scope", "duplicate-heavy global names", "multi-borough coverage"]
+    },
+    {
+      "candidate_key": "it:venice",
+      "display_name": "Venice",
+      "country_id": "IT",
+      "challenge_reasons": ["lagoon islands and multipolygon", "high tourist density", "historic complex relations"]
+    },
+    {
+      "candidate_key": "ps:jerusalem",
+      "display_name": "Jerusalem",
+      "country_id": "PS",
+      "challenge_reasons": ["territory claim separation", "multilingual exact-name handling", "sensitive parent assignment"]
+    },
+    {
+      "candidate_key": "fj:taveuni",
+      "display_name": "Taveuni",
+      "country_id": "FJ",
+      "challenge_reasons": ["near-antimeridian geometry", "island Destination", "sparse-source calibration"]
+    },
+    {
+      "candidate_key": "no:longyearbyen",
+      "display_name": "Longyearbyen",
+      "country_id": "NO",
+      "challenge_reasons": ["high-latitude camera", "territory policy", "sparse-source calibration"]
+    }
+  ],
+  "acceptance_rule": "No challenge candidate receives a canonical Destination ID until its scope, territory assignment, geometry, source/license manifest and QA evidence pass review."
+}

@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Anılarına fotoğraf eklemek için kamerayı kullan.";
+"NSLocationWhenInUseUsageDescription" = "Anıları haritaya yerleştirmek ve yakındaki yerleri bulmak için konumunu kullan.";
+"NSPhotoLibraryUsageDescription" = "Anılarına ekleyeceğin fotoğrafları seç. Seçtiğin fotoğraflar bu cihazda işlenir.";
+"NSPhotoLibraryAddUsageDescription" = "Travel Archive’ten dışa aktardığın görselleri fotoğraf arşivine kaydet.";

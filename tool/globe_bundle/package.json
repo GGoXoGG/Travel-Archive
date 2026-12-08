@@ -1,0 +1,53 @@
+{
+  "name": "travel-archive-globe-bundle",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "globe.gl": "2.45.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  },
+  "overrides": {
+    "@babel/runtime": "7.28.4",
+    "@turf/boolean-point-in-polygon": "7.2.0",
+    "@turf/invariant": "7.2.0",
+    "@tweenjs/tween.js": "25.0.0",
+    "accessor-fn": "1.5.3",
+    "d3-array": "3.2.4",
+    "d3-color": "3.1.0",
+    "d3-delaunay": "6.0.4",
+    "d3-format": "3.1.0",
+    "d3-geo": "3.1.1",
+    "d3-geo-voronoi": "2.1.0",
+    "d3-interpolate": "3.0.1",
+    "d3-octree": "1.1.0",
+    "d3-scale": "4.0.2",
+    "d3-scale-chromatic": "3.1.0",
+    "d3-selection": "3.0.0",
+    "data-bind-mapper": "1.0.3",
+    "delaunator": "5.0.1",
+    "earcut": "3.0.2",
+    "float-tooltip": "1.7.5",
+    "frame-ticker": "1.0.3",
+    "h3-js": "4.3.0",
+    "index-array-by": "1.4.2",
+    "kapsule": "1.16.3",
+    "lodash-es": "4.18.1",
+    "point-in-polygon-hao": "1.2.4",
+    "polished": "4.3.1",
+    "preact": "10.27.3",
+    "robust-predicates": "3.0.2",
+    "style-inject": "0.3.0",
+    "three": "0.181.0",
+    "three-conic-polygon-geometry": "2.1.2",
+    "three-geojson-geometry": "2.1.1",
+    "three-globe": "2.45.0",
+    "three-render-objects": "1.40.4",
+    "three-slippy-map-globe": "1.0.4",
+    "tinycolor2": "1.6.0"
+  }
+}

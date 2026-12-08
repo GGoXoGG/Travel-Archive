@@ -1,0 +1,4 @@
+"NSCameraUsageDescription" = "Используйте камеру, чтобы добавлять фотографии к воспоминаниям.";
+"NSLocationWhenInUseUsageDescription" = "Используйте геопозицию, чтобы отмечать воспоминания на карте и находить места поблизости.";
+"NSPhotoLibraryUsageDescription" = "Выберите фотографии для воспоминаний. Выбранные фотографии обрабатываются на этом устройстве.";
+"NSPhotoLibraryAddUsageDescription" = "Сохраняйте изображения, экспортированные из Travel Archive, в медиатеку.";
