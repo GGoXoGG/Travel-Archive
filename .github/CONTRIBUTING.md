@@ -1,6 +1,6 @@
 # Contributing to Travel Archive
 
-[Set up the app](docs/building.md) and follow the [architecture overview](docs/architecture.md) to find the relevant code. For a substantial change, open an issue with the user-facing problem and the behavior you propose.
+[Set up the app](../docs/building.md) and follow the [architecture overview](../docs/architecture.md) to find the relevant code. For a substantial change, open an issue with the user-facing problem and the behavior you propose.
 
 ## Code and tests
 
@@ -21,4 +21,4 @@ flutter test --no-pub --concurrency=2
 
 Describe the behavior change, the platforms you checked, and how you verified it. Include screenshots for UI changes and identify any new or changed dependencies or asset sources. By submitting a contribution, you agree to make it available under the license that applies to the affected code.
 
-For releases, follow the [source release checks](docs/releasing.md).
+For releases, follow the [source release checks](../docs/releasing.md).

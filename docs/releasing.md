@@ -5,7 +5,7 @@ Start from a clean Git checkout. Follow the [build guide](building.md) to instal
 ## Check the package
 
 - Run the format, analysis, localization, catalog and test checks from the [quality workflow](../.github/workflows/quality.yml).
-- Run the credential and source hygiene checks against the files in Git. Review notices when adding a dependency, changing a provider, or adding an image or dataset. [Third-party notices](../THIRD_PARTY_NOTICES.md)
+- Run the credential and source hygiene checks against the files in Git. Review notices when adding a dependency, changing a provider, or adding an image or dataset. [Third-party notices](THIRD_PARTY_NOTICES.md)
 - Check that the README commands work from a new checkout with the same Flutter version. Exercise geographical search with the full catalog, photo import, Travel Book export, and backup and restore.
 
 ## Verify Android and iOS

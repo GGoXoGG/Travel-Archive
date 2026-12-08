@@ -1,6 +1,6 @@
 <p align="center">
-  <strong lang="en"><img src="assets/travel_book/flags/gb.png" width="18" align="absmiddle" alt="">&nbsp;English</strong> &nbsp; <a href="README_TR.md" lang="tr"><img src="assets/travel_book/flags/tr.png" width="18" align="absmiddle" alt="">&nbsp;Türkçe</a> &nbsp; <a href="README_DE.md" lang="de"><img src="assets/travel_book/flags/de.png" width="18" align="absmiddle" alt="">&nbsp;Deutsch</a> &nbsp; <a href="README_ES.md" lang="es"><img src="assets/travel_book/flags/es.png" width="18" align="absmiddle" alt="">&nbsp;Español</a> &nbsp; <a href="README_FR.md" lang="fr"><img src="assets/travel_book/flags/fr.png" width="18" align="absmiddle" alt="">&nbsp;Français</a> &nbsp; <a href="README_IT.md" lang="it"><img src="assets/travel_book/flags/it.png" width="18" align="absmiddle" alt="">&nbsp;Italiano</a><br>
-  <a href="README_PT.md" lang="pt-BR"><img src="assets/travel_book/flags/br.png" width="18" align="absmiddle" alt="">&nbsp;Português</a> &nbsp; <a href="README_RU.md" lang="ru"><img src="assets/travel_book/flags/ru.png" width="18" align="absmiddle" alt="">&nbsp;Русский</a> &nbsp; <a href="README_JA.md" lang="ja"><img src="assets/travel_book/flags/jp.png" width="18" align="absmiddle" alt="">&nbsp;日本語</a> &nbsp; <a href="README_KO.md" lang="ko"><img src="assets/travel_book/flags/kr.png" width="18" align="absmiddle" alt="">&nbsp;한국어</a> &nbsp; <a href="README_ZH.md" lang="zh-CN"><img src="assets/travel_book/flags/cn.png" width="18" align="absmiddle" alt="">&nbsp;中文</a>
+  <strong lang="en"><img src="assets/travel_book/flags/gb.png" width="18" align="absmiddle" alt="">&nbsp;English</strong> &nbsp; <a href="docs/languages/tr.md" lang="tr"><img src="assets/travel_book/flags/tr.png" width="18" align="absmiddle" alt="">&nbsp;Türkçe</a> &nbsp; <a href="docs/languages/de.md" lang="de"><img src="assets/travel_book/flags/de.png" width="18" align="absmiddle" alt="">&nbsp;Deutsch</a> &nbsp; <a href="docs/languages/es.md" lang="es"><img src="assets/travel_book/flags/es.png" width="18" align="absmiddle" alt="">&nbsp;Español</a> &nbsp; <a href="docs/languages/fr.md" lang="fr"><img src="assets/travel_book/flags/fr.png" width="18" align="absmiddle" alt="">&nbsp;Français</a> &nbsp; <a href="docs/languages/it.md" lang="it"><img src="assets/travel_book/flags/it.png" width="18" align="absmiddle" alt="">&nbsp;Italiano</a><br>
+  <a href="docs/languages/pt.md" lang="pt-BR"><img src="assets/travel_book/flags/br.png" width="18" align="absmiddle" alt="">&nbsp;Português</a> &nbsp; <a href="docs/languages/ru.md" lang="ru"><img src="assets/travel_book/flags/ru.png" width="18" align="absmiddle" alt="">&nbsp;Русский</a> &nbsp; <a href="docs/languages/ja.md" lang="ja"><img src="assets/travel_book/flags/jp.png" width="18" align="absmiddle" alt="">&nbsp;日本語</a> &nbsp; <a href="docs/languages/ko.md" lang="ko"><img src="assets/travel_book/flags/kr.png" width="18" align="absmiddle" alt="">&nbsp;한국어</a> &nbsp; <a href="docs/languages/zh.md" lang="zh-CN"><img src="assets/travel_book/flags/cn.png" width="18" align="absmiddle" alt="">&nbsp;中文</a>
 </p>
 
 # [![Travel Archive — a 3D globe, a travel photograph and a page from a Travel Book](docs/showcase/media/en/store/overview.webp)](https://travelarchive.app/)
@@ -109,13 +109,13 @@ Flutter and Riverpod connect the app to a Drift/SQLite archive. Maps render with
 
 ## Contribute
 
-To report a bug or propose a change, start with the [contribution guide](CONTRIBUTING.md). For vulnerabilities, use the [private security reporting instructions](SECURITY.md).
+To report a bug or propose a change, start with the [contribution guide](.github/CONTRIBUTING.md). For vulnerabilities, use the [private security reporting instructions](.github/SECURITY.md).
 
 Travel Archive’s original source code is licensed under [MPL 2.0](LICENSE).
 
 <details>
 <summary>Community and usage guidelines</summary>
 
-[Code of conduct](CODE_OF_CONDUCT.md) · [Support](https://travelarchive.app/support/) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Brand usage](TRADEMARK.md)
+[Code of conduct](.github/CODE_OF_CONDUCT.md) · [Support](https://travelarchive.app/support/) · [Third-party notices](docs/THIRD_PARTY_NOTICES.md) · [Brand usage](docs/TRADEMARK.md)
 
 </details>

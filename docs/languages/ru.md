@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="README.md" lang="en"><img src="assets/travel_book/flags/gb.png" width="18" align="absmiddle" alt="">&nbsp;English</a> &nbsp; <a href="README_TR.md" lang="tr"><img src="assets/travel_book/flags/tr.png" width="18" align="absmiddle" alt="">&nbsp;Türkçe</a> &nbsp; <a href="README_DE.md" lang="de"><img src="assets/travel_book/flags/de.png" width="18" align="absmiddle" alt="">&nbsp;Deutsch</a> &nbsp; <a href="README_ES.md" lang="es"><img src="assets/travel_book/flags/es.png" width="18" align="absmiddle" alt="">&nbsp;Español</a> &nbsp; <a href="README_FR.md" lang="fr"><img src="assets/travel_book/flags/fr.png" width="18" align="absmiddle" alt="">&nbsp;Français</a> &nbsp; <a href="README_IT.md" lang="it"><img src="assets/travel_book/flags/it.png" width="18" align="absmiddle" alt="">&nbsp;Italiano</a><br>
-  <a href="README_PT.md" lang="pt-BR"><img src="assets/travel_book/flags/br.png" width="18" align="absmiddle" alt="">&nbsp;Português</a> &nbsp; <strong lang="ru"><img src="assets/travel_book/flags/ru.png" width="18" align="absmiddle" alt="">&nbsp;Русский</strong> &nbsp; <a href="README_JA.md" lang="ja"><img src="assets/travel_book/flags/jp.png" width="18" align="absmiddle" alt="">&nbsp;日本語</a> &nbsp; <a href="README_KO.md" lang="ko"><img src="assets/travel_book/flags/kr.png" width="18" align="absmiddle" alt="">&nbsp;한국어</a> &nbsp; <a href="README_ZH.md" lang="zh-CN"><img src="assets/travel_book/flags/cn.png" width="18" align="absmiddle" alt="">&nbsp;中文</a>
+  <a href="../../README.md" lang="en"><img src="../../assets/travel_book/flags/gb.png" width="18" align="absmiddle" alt="">&nbsp;English</a> &nbsp; <a href="tr.md" lang="tr"><img src="../../assets/travel_book/flags/tr.png" width="18" align="absmiddle" alt="">&nbsp;Türkçe</a> &nbsp; <a href="de.md" lang="de"><img src="../../assets/travel_book/flags/de.png" width="18" align="absmiddle" alt="">&nbsp;Deutsch</a> &nbsp; <a href="es.md" lang="es"><img src="../../assets/travel_book/flags/es.png" width="18" align="absmiddle" alt="">&nbsp;Español</a> &nbsp; <a href="fr.md" lang="fr"><img src="../../assets/travel_book/flags/fr.png" width="18" align="absmiddle" alt="">&nbsp;Français</a> &nbsp; <a href="it.md" lang="it"><img src="../../assets/travel_book/flags/it.png" width="18" align="absmiddle" alt="">&nbsp;Italiano</a><br>
+  <a href="pt.md" lang="pt-BR"><img src="../../assets/travel_book/flags/br.png" width="18" align="absmiddle" alt="">&nbsp;Português</a> &nbsp; <strong lang="ru"><img src="../../assets/travel_book/flags/ru.png" width="18" align="absmiddle" alt="">&nbsp;Русский</strong> &nbsp; <a href="ja.md" lang="ja"><img src="../../assets/travel_book/flags/jp.png" width="18" align="absmiddle" alt="">&nbsp;日本語</a> &nbsp; <a href="ko.md" lang="ko"><img src="../../assets/travel_book/flags/kr.png" width="18" align="absmiddle" alt="">&nbsp;한국어</a> &nbsp; <a href="zh.md" lang="zh-CN"><img src="../../assets/travel_book/flags/cn.png" width="18" align="absmiddle" alt="">&nbsp;中文</a>
 </p>
 
-# [![Travel Archive · Личный атлас · Дневник путешествий · Книга путешествий](docs/showcase/media/ru/store/overview.webp)](https://travelarchive.app/ru/)
+# [![Travel Archive · Личный атлас · Дневник путешествий · Книга путешествий](../showcase/media/ru/store/overview.webp)](https://travelarchive.app/ru/)
 
 **Бесплатный дневник путешествий с открытым исходным кодом для Android и iPhone.** Смотрите посещённые места на карте. Создайте дневник путешествий из старых фотографий и заметок, оформите свою книгу и сохраните её в PDF или поделитесь ею.
 
@@ -19,12 +19,12 @@
 
 Географический каталог
 
-![206 стран и территорий, 3 724 направления, 67 994 мест](docs/showcase/media/ru/catalog.svg)
+![206 стран и территорий, 3 724 направления, 67 994 мест](../showcase/media/ru/catalog.svg)
 
 Смотрите свои путешествия на 3D-глобусе и подробных картах. Откройте место, чтобы найти сохранённые там фотографии и заметки.
 
 <p align="center">
-  <a href="docs/showcase/media/ru/store/atlas.webp"><img src="docs/showcase/media/ru/store/atlas.webp" width="43%" alt="Личный атлас"></a><a href="docs/showcase/media/ru/store/map.webp"><img src="docs/showcase/media/ru/store/map.webp" width="43%" alt="Вернитесь к тому, что было здесь."></a>
+  <a href="../showcase/media/ru/store/atlas.webp"><img src="../showcase/media/ru/store/atlas.webp" width="43%" alt="Личный атлас"></a><a href="../showcase/media/ru/store/map.webp"><img src="../showcase/media/ru/store/map.webp" width="43%" alt="Вернитесь к тому, что было здесь."></a>
 </p>
 
 **Посещено · Запланировано · Хочу побывать**<br>
@@ -33,7 +33,7 @@
 <details>
 <summary>Посмотреть путь от глобуса до Пантеона</summary>
 
-<img src="docs/showcase/media/shared/atlas-motion.webp" width="270" alt="Посмотреть путь от глобуса до Пантеона">
+<img src="../showcase/media/shared/atlas-motion.webp" width="270" alt="Посмотреть путь от глобуса до Пантеона">
 
 </details>
 
@@ -42,7 +42,7 @@
 Импортируйте фотографии с телефона. Если есть подходящие данные о местоположении, приложение может предложить место. Вы проверяете и подтверждаете его. Место можно выбрать и вручную. Добавьте дату и заметку о том, что произошло.
 
 <p align="center">
-  <a href="docs/showcase/media/ru/import.webp"><img src="docs/showcase/media/ru/import.webp" width="32%" alt="Прошлые поездки тоже найдут место."></a><a href="docs/showcase/media/ru/memories.webp"><img src="docs/showcase/media/ru/memories.webp" width="32%" alt="Воспоминания"></a><a href="docs/showcase/media/ru/gallery.webp"><img src="docs/showcase/media/ru/gallery.webp" width="32%" alt="Дневник путешествий"></a>
+  <a href="../showcase/media/ru/import.webp"><img src="../showcase/media/ru/import.webp" width="32%" alt="Прошлые поездки тоже найдут место."></a><a href="../showcase/media/ru/memories.webp"><img src="../showcase/media/ru/memories.webp" width="32%" alt="Воспоминания"></a><a href="../showcase/media/ru/gallery.webp"><img src="../showcase/media/ru/gallery.webp" width="32%" alt="Дневник путешествий"></a>
 </p>
 
 Объединяйте остановки в поездки и фильтруйте галерею по месту или поездке. В разделе «В этот день» появляются записи за ту же дату в прошлые годы. Статистика показывает активность по месяцам, число фотографий и самую длинную серию записей.
@@ -50,7 +50,7 @@
 <details>
 <summary>Посмотреть статистику и карту для публикации</summary>
 
-<img src="docs/showcase/media/ru/statistics.webp" width="44%" alt="Статистика"> <img src="docs/showcase/media/ru/share-map.webp" width="44%" alt="Поделиться картой">
+<img src="../showcase/media/ru/statistics.webp" width="44%" alt="Статистика"> <img src="../showcase/media/ru/share-map.webp" width="44%" alt="Поделиться картой">
 
 </details>
 
@@ -59,7 +59,7 @@
 Начните с поездки, места, периода или выбранных воспоминаний. Выберите оформление страниц и цвета, затем сохраните или отправьте готовую книгу в PDF.
 
 <p align="center">
-  <a href="docs/showcase/media/ru/store/book.webp"><img src="docs/showcase/media/ru/store/book.webp" width="33%" alt="Книга путешествий"></a><a href="docs/showcase/media/ru/store/layouts.webp"><img src="docs/showcase/media/ru/store/layouts.webp" width="33%" alt="Оформите страницы"></a><a href="docs/showcase/media/ru/store/colors.webp"><img src="docs/showcase/media/ru/store/colors.webp" width="33%" alt="Выберите цвета"></a>
+  <a href="../showcase/media/ru/store/book.webp"><img src="../showcase/media/ru/store/book.webp" width="33%" alt="Книга путешествий"></a><a href="../showcase/media/ru/store/layouts.webp"><img src="../showcase/media/ru/store/layouts.webp" width="33%" alt="Оформите страницы"></a><a href="../showcase/media/ru/store/colors.webp"><img src="../showcase/media/ru/store/colors.webp" width="33%" alt="Выберите цвета"></a>
 </p>
 
 Перемещайте фотографию влево или вправо на странице либо на предыдущую или следующую страницу. Настройте фон и цвет текста с помощью палитры или собственного цвета.
@@ -67,7 +67,7 @@
 <details>
 <summary>Посмотреть, как менять макет и цвета в редакторе</summary>
 
-<img src="docs/showcase/media/shared/book-motion.webp" width="270" alt="Посмотреть, как менять макет и цвета в редакторе">
+<img src="../showcase/media/shared/book-motion.webp" width="270" alt="Посмотреть, как менять макет и цвета в редакторе">
 
 </details>
 
@@ -76,7 +76,7 @@
 Ищите места поблизости на карте или в списке. Маршрут можно открыть в картографическом приложении. Узнайте о месте, отметьте посещение и найдите связанные с ним воспоминания. Фотографии остаются рядом с местом, где были сделаны.
 
 <p align="center">
-  <a href="docs/showcase/media/ru/store/nearby.webp"><img src="docs/showcase/media/ru/store/nearby.webp" width="43%" alt="Рядом"></a><a href="docs/showcase/media/ru/store/place.webp"><img src="docs/showcase/media/ru/store/place.webp" width="43%" alt="Места"></a>
+  <a href="../showcase/media/ru/store/nearby.webp"><img src="../showcase/media/ru/store/nearby.webp" width="43%" alt="Рядом"></a><a href="../showcase/media/ru/store/place.webp"><img src="../showcase/media/ru/store/place.webp" width="43%" alt="Места"></a>
 </p>
 
 ## В поездке и дома
@@ -89,7 +89,7 @@
 
 Картографические данные · OpenFreeMap · OpenMapTiles · [© OpenStreetMap](https://www.openstreetmap.org/copyright)
 
-[Политика конфиденциальности](https://travelarchive.app/ru/privacy/) · [Географический каталог](docs/data-sources.md)
+[Политика конфиденциальности](https://travelarchive.app/ru/privacy/) · [Географический каталог](../data-sources.md)
 
 ## Сборка из исходного кода
 
@@ -103,17 +103,17 @@ flutter run -d <device-id>
 
 Приложение использует Flutter и Riverpod, Drift/SQLite для архива и MapLibre для карт.
 
-[Настройка платформы](docs/building.md) · [Архитектура](docs/architecture.md) · [Проверки перед выпуском](docs/releasing.md)
+[Настройка платформы](../building.md) · [Архитектура](../architecture.md) · [Проверки перед выпуском](../releasing.md)
 
 ## Участие в проекте
 
-[Руководство для участников](CONTRIBUTING.md) · [Сообщения об уязвимостях](SECURITY.md)
+[Руководство для участников](../../.github/CONTRIBUTING.md) · [Сообщения об уязвимостях](../../.github/SECURITY.md)
 
-Оригинальный исходный код Travel Archive распространяется по лицензии [MPL 2.0](LICENSE).
+Оригинальный исходный код Travel Archive распространяется по лицензии [MPL 2.0](../../LICENSE).
 
 <details>
 <summary>Дополнительная информация</summary>
 
-[Правила поведения](CODE_OF_CONDUCT.md) · [Контакты](https://travelarchive.app/ru/support/) · [Сведения о сторонних компонентах](THIRD_PARTY_NOTICES.md) · [Использование бренда](TRADEMARK.md)
+[Правила поведения](../../.github/CODE_OF_CONDUCT.md) · [Контакты](https://travelarchive.app/ru/support/) · [Сведения о сторонних компонентах](../THIRD_PARTY_NOTICES.md) · [Использование бренда](../TRADEMARK.md)
 
 </details>

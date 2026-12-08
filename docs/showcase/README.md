@@ -1,6 +1,6 @@
 # Travel Archive screenshots
 
-[English README](../../README.md) · [Türkçe README](../../README_TR.md)
+[English README](../../README.md) · [Türkçe README](../languages/tr.md)
 
 Open an image to view the complete screenshot. The Atlas, Paris map, Nearby, photo import, and book editor are shown as captured on Android. The editorial compositions use pages exported by Travel Archive.
 
@@ -76,4 +76,4 @@ The PDF previews above are pages exported by the app. To refresh a preview, rend
 
 ### Image credits
 
-The Atlas and editor clips use original Travel Archive recordings. The store artwork in the media archive is supplied by [Apple](https://developer.apple.com/app-store/marketing/guidelines/) and [Google Play](https://partnermarketinghub.withgoogle.com/brands/google-play/google-play/lockups-icons-badges/). See the [source code notice](../../NOTICE) and [brand usage](../../TRADEMARK.md).
+The Atlas and editor clips use original Travel Archive recordings. The store artwork in the media archive is supplied by [Apple](https://developer.apple.com/app-store/marketing/guidelines/) and [Google Play](https://partnermarketinghub.withgoogle.com/brands/google-play/google-play/lockups-icons-badges/). See the [source code notice](../../NOTICE) and [brand usage](../TRADEMARK.md).
