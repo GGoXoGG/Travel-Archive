@@ -99,6 +99,23 @@ Hesap açmadan başlayabilirsin. Fotoğrafların ve günlüğün cihazında sakl
 
 [Gizlilik politikası](https://travelarchive.app/tr/privacy/) · [Harita verileri ve kaynakları](../data-sources.md)
 
+## Seyahat uygulamalarını karşılaştır
+
+| Özellik | Travel Archive | Polarsteps | FindPenguins | Journi Blog | Pin Traveler | Visited |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Etkileşimli 3D küre | **✓** | ✓ | — | — | ✓ | — |
+| Yakındaki gezilecek yerleri keşfetme | **✓** | ✓ | — | — | — | — |
+| Ülke, destinasyon ve yer ziyaret takibi | **✓** | ✓ | ✓ | Kısmen | ✓ | ✓ |
+| GPS etiketli fotoğraflardan yer önerisi | **✓** | Kısmen | Kısmen | Kısmen | Kısmen | ✗ |
+| Arka planda otomatik rota kaydı | **✗** | ✓ | ✓ | — | ✗ | ✗ |
+| Seyahat kitabı çıktısı | **Kitap editörü + PDF** | Basılı kitap | Basılı + PDF | Basılı kitap | — | — |
+| Çevrimdışı harita indirme | **✓** | — | — | — | — | — |
+| Hesap açmadan yerel arşiv | **✓** | ✗ | ✗ | Kısmen | ✗ | ✗ |
+
+✓ Doğrulandı · ✗ Yok · — Doğrulanamadı
+
+[Karşılaştırma notları ve resmî kaynaklar](../compare-travel-apps.md)
+
 ## Kaynak koddan çalıştır
 
 **Flutter 3.47.6** ve hedef platformun geliştirme araçlarıyla başla. Depo, Android ve iOS için coğrafya kataloğunu ve 11 dil paketini içerir.

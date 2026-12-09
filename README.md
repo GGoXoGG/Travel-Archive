@@ -99,6 +99,23 @@ Start without an account. Your photos and journal live on your device. Photo imp
 
 [Privacy policy](https://travelarchive.app/privacy/) · [Map data and sources](docs/data-sources.md)
 
+## Compare travel apps
+
+| Feature | Travel Archive | Polarsteps | FindPenguins | Journi Blog | Pin Traveler | Visited |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Interactive 3D globe | **✓** | ✓ | — | — | ✓ | — |
+| Nearby places to visit | **✓** | ✓ | — | — | — | — |
+| Visit tracking for countries, destinations and places | **✓** | ✓ | ✓ | Partial | ✓ | ✓ |
+| Place suggestions from geotagged photos | **✓** | Partial | Partial | Partial | Partial | ✗ |
+| Automatic route recording in the background | **✗** | ✓ | ✓ | — | ✗ | ✗ |
+| Travel book output | **Book editor + PDF** | Printed book | Print + PDF | Printed book | — | — |
+| Offline map downloads | **✓** | — | — | — | — | — |
+| Local archive without signing up | **✓** | ✗ | ✗ | Partial | ✗ | ✗ |
+
+✓ Confirmed · ✗ Unavailable · — Unverified
+
+[Comparison notes and official sources](docs/compare-travel-apps.md)
+
 ## Build from source
 
 Use **Flutter 3.47.6** and the toolchain for your target platform. The checkout includes the geographic catalog and 11 language packs for both Android and iOS.

@@ -95,6 +95,23 @@ Données cartographiques · OpenFreeMap · OpenMapTiles · [© OpenStreetMap](ht
 
 [Politique de confidentialité](https://travelarchive.app/fr/privacy/) · [Catalogue géographique](../data-sources.md)
 
+## Comparatif des applications de voyage
+
+| Fonction | Travel Archive | Polarsteps | FindPenguins | Journi Blog | Pin Traveler | Visited |
+| --- | :---: | :---: | :---: | :---: | :---: | :---: |
+| Globe 3D interactif | **✓** | ✓ | — | — | ✓ | — |
+| Lieux autour de toi | **✓** | ✓ | — | — | — | — |
+| Pays, destinations et lieux visités | **✓** | ✓ | ✓ | Partiel | ✓ | ✓ |
+| Noms de lieux à partir de photos GPS | **✓** | Partiel | Partiel | Partiel | Partiel | ✗ |
+| Suivi automatique du trajet en arrière-plan | **✗** | ✓ | ✓ | — | ✗ | ✗ |
+| Format du livre de voyage | **Éditeur de livre + PDF** | Livre imprimé | Imprimé + PDF | Livre imprimé | — | — |
+| Cartes hors ligne à télécharger | **✓** | — | — | — | — | — |
+| Archives locales sans compte | **✓** | ✗ | ✗ | Partiel | ✗ | ✗ |
+
+✓ Confirmé · ✗ Indisponible · — Non vérifié
+
+[Notes et sources officielles (en anglais)](../compare-travel-apps.md)
+
 ## Compiler depuis le code source
 
 Utilisez Flutter 3.47.6 et les outils de la plateforme cible. Le dépôt contient le catalogue géographique et onze packs de langue pour Android et iOS.
