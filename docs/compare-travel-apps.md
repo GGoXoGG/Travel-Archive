@@ -1,6 +1,6 @@
 # Travel app comparison
 
-[Back to the comparison table](../README.md#compare-travel-apps) · [Türkçe tablo](languages/tr.md#seyahat-uygulamalarını-karşılaştır) · [Travel Archive feature inventory](features.md)
+[Back to the comparison table](../README.md#compare-travel-apps) · [Türkçe tablo](https://github.com/GGoXoGG/Travel-Archive/tree/main/docs/languages/tr#seyahat-uygulamalarını-karşılaştır) · [Travel Archive feature inventory](features.md)
 
 Reviewed December 9, 2026 using official product pages, help centers, store listings and applicable release notes. Travel Archive’s implementation was also checked against the source tree. The table records documented capabilities for mobile users, including paid features and web workflows where noted. Availability can vary by platform, version and plan.
 
